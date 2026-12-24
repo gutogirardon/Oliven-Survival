@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/items/page.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 133
+kind = 1
+is_story = false
+giver = &"citadel"
+count = 28
+min_level = 73
+reward_experience = 88000
+reward_materials = Dictionary[StringName, int]({&"coins": 1800, &"essence": 30})
+area_id = &"citadel"
+floor_number = 1
+target_id = &"acolyte"
+collect_icon = ExtResource("e2")
+collect_name_key = &"QUEST_CITADEL_COLLECT_ITEM"
+collect_chance = 0.25
+id = &"citadel_collect"
+name_key = &"QUEST_CITADEL_COLLECT_NAME"
+description_key = &"QUEST_CITADEL_COLLECT_DESC"

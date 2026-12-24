@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+is_skill = true
+attack_kind = 4
+tags = Array[StringName]([&"area", &"skill"])
+damage_type = 1
+base_damage = 30.0
+interval = 5.5
+attack_range = 420.0
+radius = 70.0
+knockback = 90.0
+color = Color(1, 0.55, 0.2, 1)
+attack_sound = &"cast_fire"
+projectile_count = 3
+id = &"meteor_rain"
+name_key = &"CARD_METEOR_RAIN_NAME"
+description_key = &"WEAPON_METEOR_RAIN_DESC"

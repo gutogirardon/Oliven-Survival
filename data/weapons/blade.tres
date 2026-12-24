@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_sound = &"swing_light"
+tags = Array[StringName]([&"area"])
+attack_kind = 0
+damage_type = 0
+base_damage = 14.0
+interval = 0.75
+attack_range = 115.0
+knockback = 90.0
+color = Color(1, 0.72, 0.66, 1)
+arc_degrees = 120.0
+id = &"blade"
+name_key = &"WEAPON_BLADE_NAME"
+description_key = &"WEAPON_BLADE_DESC"

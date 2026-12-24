@@ -1,0 +1,155 @@
+[gd_resource type="Resource" script_class="BossDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/boss/hazard_ability.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/boss/charge_ability.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_ability.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_phase.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/boss/card_drop.gd" id="e5"]
+[ext_resource type="Texture2D" path="res://assets/bosses/horned_king_portrait.png" id="e6"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_definition.gd" id="e7"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+id = &"cleave"
+weight = 3.0
+cooldown = 2.5
+max_range = 190.0
+windup = 0.8
+recovery = 0.6
+damage = 16.0
+shape = 3
+pattern = 2
+count = 1
+radius = 180.0
+arc_degrees = 110.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e2")
+id = &"rush"
+weight = 2.0
+cooldown = 5.0
+min_range = 110.0
+windup = 0.85
+recovery = 0.7
+damage = 18.0
+speed = 560.0
+distance = 480.0
+width = 76.0
+repeats = 1
+stun_time = 1.8
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e1")
+id = &"axes"
+weight = 2.0
+cooldown = 5.0
+windup = 0.95
+recovery = 0.5
+damage = 14.0
+shape = 2
+pattern = 2
+count = 3
+fan_degrees = 30.0
+length = 460.0
+width = 52.0
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e4")
+from_health = 1.0
+speed_multiplier = 1.0
+pause = 1.4
+is_enraged = false
+abilities = Array[ExtResource("e3")]([SubResource("r1"), SubResource("r2"), SubResource("r3")])
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e1")
+id = &"cleave"
+weight = 3.0
+cooldown = 2.5
+max_range = 190.0
+windup = 0.8
+recovery = 0.6
+damage = 16.0
+shape = 3
+pattern = 2
+count = 1
+radius = 180.0
+arc_degrees = 110.0
+
+[sub_resource type="Resource" id="r6"]
+script = ExtResource("e2")
+id = &"rush"
+weight = 2.0
+cooldown = 5.0
+min_range = 110.0
+windup = 0.85
+recovery = 0.7
+damage = 18.0
+speed = 560.0
+distance = 480.0
+width = 76.0
+repeats = 1
+stun_time = 1.8
+
+[sub_resource type="Resource" id="r7"]
+script = ExtResource("e1")
+id = &"axes"
+weight = 2.0
+cooldown = 5.0
+windup = 0.95
+recovery = 0.5
+damage = 14.0
+shape = 2
+pattern = 2
+count = 3
+fan_degrees = 30.0
+length = 460.0
+width = 52.0
+
+[sub_resource type="Resource" id="r8"]
+script = ExtResource("e1")
+id = &"quake"
+weight = 2.0
+cooldown = 6.0
+windup = 1.0
+recovery = 0.5
+damage = 16.0
+shape = 1
+pattern = 0
+count = 2
+stagger = 0.5
+inner_radius = 0.0
+radius = 120.0
+radius_step = 120.0
+
+[sub_resource type="Resource" id="r9"]
+script = ExtResource("e4")
+from_health = 0.5
+speed_multiplier = 1.2
+pause = 1.0
+is_enraged = false
+abilities = Array[ExtResource("e3")]([SubResource("r5"), SubResource("r6"), SubResource("r7"), SubResource("r8")])
+
+[resource]
+script = ExtResource("e7")
+max_health = 4200.0
+move_speed = 92.0
+contact_damage = 10.0
+contact_interval = 1.0
+body_radius = 38.0
+experience = 220
+knockback_resistance = 1.0
+style = 2
+accent = Color(1, 0.82, 0.3, 1)
+portrait = ExtResource("e6")
+sheet = "res://assets/bosses/horned_king.webp"
+rage_sheet = "res://assets/bosses/horned_king.webp"
+sprite_scale = 0.62
+music = "res://assets/audio/music/boss_guardian.ogg"
+roar_sound = &"roar_guardian"
+phases = Array[ExtResource("e4")]([SubResource("r4"), SubResource("r9")])
+drops = Array[ExtResource("e5")]([])
+id = &"horned_king"
+name_key = &"BOSS_HORNED_KING_NAME"
+epithet_key = &"BOSS_HORNED_KING_EPITHET"
+category_key = &"CATEGORY_MONSTER_ANCIENT"

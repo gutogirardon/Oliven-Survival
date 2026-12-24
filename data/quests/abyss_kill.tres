@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/gloves_3.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 134
+kind = 0
+is_story = false
+giver = &"abyss"
+count = 300
+min_level = 80
+reward_experience = 110000
+reward_materials = Dictionary[StringName, int]({&"coins": 3000, &"core": 6})
+target_id = &"ghost_abyss"
+reward_item = ExtResource("e2")
+id = &"abyss_kill"
+name_key = &"QUEST_ABYSS_KILL_NAME"
+description_key = &"QUEST_ABYSS_KILL_DESC"

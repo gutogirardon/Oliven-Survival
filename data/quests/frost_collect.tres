@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/items/icicle.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 129
+kind = 1
+is_story = false
+giver = &"frost"
+count = 24
+min_level = 53
+reward_experience = 36000
+reward_materials = Dictionary[StringName, int]({&"coins": 800, &"core": 3})
+area_id = &"frost"
+floor_number = 1
+target_id = &"ghost_frost"
+collect_icon = ExtResource("e2")
+collect_name_key = &"QUEST_FROST_COLLECT_ITEM"
+collect_chance = 0.25
+id = &"frost_collect"
+name_key = &"QUEST_FROST_COLLECT_NAME"
+description_key = &"QUEST_FROST_COLLECT_DESC"

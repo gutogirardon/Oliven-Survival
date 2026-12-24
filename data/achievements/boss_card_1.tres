@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 15
+metric = &"boss_cards"
+target = 1
+reward_coins = 60
+id = &"boss_card_1"
+name_key = &"ACH_BOSS_CARD_1_NAME"
+description_key = &"ACH_BOSS_CARD_1_DESC"

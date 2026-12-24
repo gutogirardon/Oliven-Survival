@@ -1,0 +1,158 @@
+[gd_resource type="Resource" script_class="TutorialDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/tutorial_definition.gd" id="1"]
+[ext_resource type="Script" path="res://src/definitions/tutorial_step.gd" id="2"]
+
+[sub_resource type="Resource" id="s0"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_WELCOME_TITLE"
+text_key = &"TUTORIAL_WELCOME_TEXT"
+place = -1
+count = 1
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("2")
+where = 0
+goal = 1
+title_key = &"TUTORIAL_MOVE_TITLE"
+text_key = &"TUTORIAL_MOVE_TEXT"
+touch_text_key = &"TUTORIAL_MOVE_TOUCH"
+place = -1
+count = 100
+
+[sub_resource type="Resource" id="s2"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_PORTAL_TITLE"
+text_key = &"TUTORIAL_PORTAL_TEXT"
+place = 3
+count = 1
+
+[sub_resource type="Resource" id="s3"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_HUNT_TITLE"
+text_key = &"TUTORIAL_HUNT_TEXT"
+place = 5
+count = 1
+
+[sub_resource type="Resource" id="s4"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_LIBRARY_TITLE"
+text_key = &"TUTORIAL_LIBRARY_TEXT"
+place = 0
+count = 1
+
+[sub_resource type="Resource" id="s5"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_MERCHANT_TITLE"
+text_key = &"TUTORIAL_MERCHANT_TEXT"
+place = 1
+count = 1
+
+[sub_resource type="Resource" id="s6"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_FORGE_TITLE"
+text_key = &"TUTORIAL_FORGE_TEXT"
+place = 4
+count = 1
+
+[sub_resource type="Resource" id="s7"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_MONUMENT_TITLE"
+text_key = &"TUTORIAL_MONUMENT_TEXT"
+place = 2
+count = 1
+
+[sub_resource type="Resource" id="s8"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_CHARACTER_TITLE"
+text_key = &"TUTORIAL_CHARACTER_TEXT"
+place = -1
+controls = Array[NodePath]([NodePath("HUD/VillageHud/SafeArea/TopButtons/CharacterButton")])
+count = 1
+
+[sub_resource type="Resource" id="s9"]
+script = ExtResource("2")
+where = 0
+goal = 0
+title_key = &"TUTORIAL_JOURNAL_TITLE"
+text_key = &"TUTORIAL_JOURNAL_TEXT"
+place = -1
+controls = Array[NodePath]([NodePath("HUD/VillageHud/SafeArea/TopButtons/JournalButton")])
+count = 1
+
+[sub_resource type="Resource" id="s10"]
+script = ExtResource("2")
+where = 0
+goal = 2
+title_key = &"TUTORIAL_TALK_TITLE"
+text_key = &"TUTORIAL_TALK_TEXT"
+touch_text_key = &"TUTORIAL_TALK_TOUCH"
+place = 5
+count = 1
+
+[sub_resource type="Resource" id="s11"]
+script = ExtResource("2")
+where = 0
+goal = 3
+title_key = &"TUTORIAL_ACCEPT_TITLE"
+text_key = &"TUTORIAL_ACCEPT_TEXT"
+place = 5
+controls = Array[NodePath]([NodePath("HUD/HuntPanel/SafeArea/Page/Header/OpenQuests")])
+count = 1
+
+[sub_resource type="Resource" id="s12"]
+script = ExtResource("2")
+where = 0
+goal = 4
+title_key = &"TUTORIAL_DEPART_TITLE"
+text_key = &"TUTORIAL_DEPART_TEXT"
+place = 5
+controls = Array[NodePath]([NodePath("HUD/HuntPanel/SafeArea/Page/Body/Side/Bottom/GoHunt")])
+count = 1
+
+[sub_resource type="Resource" id="s13"]
+script = ExtResource("2")
+where = 1
+goal = 5
+title_key = &"TUTORIAL_KILL_TITLE"
+text_key = &"TUTORIAL_KILL_TEXT"
+place = -1
+count = 5
+
+[sub_resource type="Resource" id="s14"]
+script = ExtResource("2")
+where = 1
+goal = 6
+title_key = &"TUTORIAL_LOOT_TITLE"
+text_key = &"TUTORIAL_LOOT_TEXT"
+place = -1
+count = 1
+
+[sub_resource type="Resource" id="s15"]
+script = ExtResource("2")
+where = 1
+goal = 0
+title_key = &"TUTORIAL_RETURN_TITLE"
+text_key = &"TUTORIAL_RETURN_TEXT"
+place = -1
+count = 1
+
+[resource]
+script = ExtResource("1")
+steps = Array[ExtResource("2")]([SubResource("s0"), SubResource("s1"), SubResource("s2"), SubResource("s3"), SubResource("s4"), SubResource("s5"), SubResource("s6"), SubResource("s7"), SubResource("s8"), SubResource("s9"), SubResource("s10"), SubResource("s11"), SubResource("s12"), SubResource("s13"), SubResource("s14"), SubResource("s15")])

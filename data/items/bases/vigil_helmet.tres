@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/items/helmet_vigil.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/items/item_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+slot = 0
+icon = ExtResource("e1")
+stat = 13
+base_value = 6.0
+value_per_level = 1.5
+set_id = &"vigil"
+arena_id = &"ruins"
+min_rarity = 2
+weight = 3.0
+id = &"vigil_helmet"
+name_key = &"ITEM_VIGIL_HELMET_NAME"

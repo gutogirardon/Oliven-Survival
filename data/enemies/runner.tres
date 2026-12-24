@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/runner.png" id="2"]
+[ext_resource type="Resource" path="res://data/cards/monster/runner.tres" id="c"]
+
+[resource]
+script = ExtResource("1")
+max_health = 9.0
+move_speed = 175.0
+contact_damage = 5.0
+contact_interval = 0.7
+body_radius = 13.0
+experience = 1
+wave_cost = 2
+fps = 14.0
+texture = ExtResource("2")
+frame_count = 6
+id = &"runner"
+name_key = &"ENEMY_RUNNER_NAME"
+description_key = &"ENEMY_RUNNER_DESC"
+category_key = &"CATEGORY_MONSTER_BEAST"
+card = ExtResource("c")

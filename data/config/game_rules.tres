@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="GameRules" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/game_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+max_active_enemies = 200
+max_resistance = 0.75
+character_slots = 3
+max_cooldown_reduction = 0.6
+max_decks = 6
+starting_coins = 50
+coins_per_wave = 7
+kills_per_coin = 10
+victory_coins = 90
+difficulty_coin_bonus = 0.25
+card_break_values = Array[int]([10, 25, 60, 150])
+max_damage_reduction = 0.8
+boss_heal_ratio = 0.3
+deck_base_slots = 12
+levels_per_deck_slot = 5
+deck_max_slots = 20
+collection_min_cards = 12
+card_copies = Array[int]([1, 2, 3, 5, 8])
+card_upgrade_coins = Array[int]([20, 45, 110, 260])
+max_level = 100
+health_per_level = 4.0
+damage_per_level = 0.02
+max_dungeon_level = 100
+dungeon_unlock_step = 3
+monster_health_linear = 0.14
+monster_health_cubic = 0.0005
+monster_damage_linear = 0.12
+dungeon_challenge = 0.04
+dungeon_health = Vector2(1.25, 1.8)
+dungeon_damage = Vector2(1.5, 2.6)
+dungeon_full_level = 20
+hunt_health = Vector2(1.2, 2)
+hunt_damage = Vector2(1.3, 2.7)
+hunt_full_level = 30
+dungeon_reward_growth = 0.08

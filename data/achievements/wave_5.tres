@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+sort_order = 2
+metric = &"best_wave"
+target = 5
+reward_coins = 20
+id = &"wave_5"
+name_key = &"ACH_WAVE_5_NAME"
+description_key = &"ACH_WAVE_5_DESC"

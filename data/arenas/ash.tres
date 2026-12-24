@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/arena_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://data/waves/ash.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/arenas/thumbs/ash.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+sort_order = 2
+difficulty = 3
+base_level = 8
+scene = "res://src/run/arena/arena_ash.tscn"
+wave_rules = ExtResource("2")
+thumbnail = ExtResource("3")
+tint = Color(1, 0.93, 0.9, 1)
+atmosphere = 3
+music = "res://assets/audio/music/ash.ogg"
+ambience = "res://assets/audio/ambience/ash.ogg"
+id = &"ash"
+name_key = &"ARENA_ASH_NAME"
+description_key = &"ARENA_ASH_DESC"
+step_sound = &"step_dirt"
+ambient_sounds = Array[StringName]([&"amb_ember", &"amb_ember", &"amb_rocks"])

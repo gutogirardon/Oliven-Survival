@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 21
+metric = &"legendary_found"
+target = 1
+reward_coins = 120
+id = &"legendary"
+name_key = &"ACH_LEGENDARY_NAME"
+description_key = &"ACH_LEGENDARY_DESC"

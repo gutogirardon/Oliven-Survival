@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ObjectiveDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/objectives/purify.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/objective_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+kind = 4
+min_wave = 3
+weight = 1.0
+duration = 7.0
+count = 3
+horde = 0.7
+reward_rolls = 2
+color = Color(0.56, 0.94, 0.75, 1)
+icon = ExtResource("e1")
+id = &"purify"
+name_key = &"OBJECTIVE_PURIFY_NAME"
+description_key = &"OBJECTIVE_PURIFY_DESC"

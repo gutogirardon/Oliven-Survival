@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_kind = 0
+tags = Array[StringName]([&"area"])
+damage_type = 0
+base_damage = 11.0
+interval = 0.5
+attack_range = 130.0
+knockback = 90.0
+color = Color(1, 0.72, 0.34, 1)
+attack_sound = &"swing_fist"
+arc_degrees = 90.0
+id = &"chi_fists"
+name_key = &"WEAPON_CHI_FISTS_NAME"
+description_key = &"WEAPON_CHI_FISTS_DESC"

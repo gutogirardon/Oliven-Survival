@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/card_tile.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/village/lock.png" id="2"]
+
+[node name="CardTile" type="Button"]
+script = ExtResource("1")
+custom_minimum_size = Vector2(146, 178)
+mouse_filter = 1
+theme_type_variation = &"CardFrameButton"
+
+[node name="Frame" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -41
+offset_right = 41
+offset_top = 11
+offset_bottom = 93
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Lock" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -22
+offset_right = 22
+offset_top = 32
+offset_bottom = 76
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+texture = ExtResource("2")
+
+[node name="TileName" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 8
+offset_right = -8
+offset_top = 94
+offset_bottom = 146
+theme_override_font_sizes/font_size = 20
+theme_override_constants/line_spacing = -5
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Caption" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -34
+offset_bottom = -7
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1

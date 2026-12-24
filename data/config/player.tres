@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PlayerDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/player_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+max_health = 100.0
+health_regen = 0.0
+crit_chance = 0.05
+crit_damage = 1.5
+body_radius = 14.0
+move_speed = 260.0
+idle_fps = 4.0
+walk_fps = 10.0

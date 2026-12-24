@@ -1,0 +1,168 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/portal_panel.gd" id="1"]
+[ext_resource type="Script" path="res://src/ui/widgets/safe_area_container.gd" id="2"]
+
+[node name="PortalPanel" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.085, 0.095, 0.985)
+
+[node name="SafeArea" type="MarginContainer" parent="."]
+script = ExtResource("2")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+minimum_margin = 26
+
+[node name="Page" type="VBoxContainer" parent="SafeArea"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Header" type="HBoxContainer" parent="SafeArea/Page"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="SafeArea/Page/Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "PORTAL_TITLE"
+theme_type_variation = &"DisplayLabel"
+
+[node name="LevelBox" type="HBoxContainer" parent="SafeArea/Page/Header"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="LowerLevel" type="Button" parent="SafeArea/Page/Header/LevelBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+custom_minimum_size = Vector2(58, 56)
+text = "−"
+
+[node name="DungeonLevel" type="Label" parent="SafeArea/Page/Header/LevelBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(130, 0)
+horizontal_alignment = 1
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 34
+
+[node name="RaiseLevel" type="Button" parent="SafeArea/Page/Header/LevelBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+custom_minimum_size = Vector2(58, 56)
+text = "+"
+
+[node name="DungeonNote" type="Label" parent="SafeArea/Page/Header/LevelBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+size_flags_horizontal = 3
+autowrap_mode = 3
+vertical_alignment = 1
+
+[node name="Space" type="Control" parent="SafeArea/Page/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MapRow" type="HBoxContainer" parent="SafeArea/Page"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_constants/separation = 22
+
+[node name="BossRow" type="PanelContainer" parent="SafeArea/Page"]
+layout_mode = 2
+theme_type_variation = &"RowPanel"
+
+[node name="Row" type="HBoxContainer" parent="SafeArea/Page/BossRow"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="BossPortrait" type="TextureRect" parent="SafeArea/Page/BossRow/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(76, 76)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Names" type="VBoxContainer" parent="SafeArea/Page/BossRow/Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="BossName" type="Label" parent="SafeArea/Page/BossRow/Row/Names"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 32
+
+[node name="BossEpithet" type="Label" parent="SafeArea/Page/BossRow/Row/Names"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+
+[node name="Drops" type="HBoxContainer" parent="SafeArea/Page/BossRow/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="Bottom" type="HBoxContainer" parent="SafeArea/Page"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="DeckChoice" type="Button" parent="SafeArea/Page/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(260, 70)
+
+[node name="DeckReadiness" type="Label" parent="SafeArea/Page/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+size_flags_vertical = 4
+size_flags_horizontal = 3
+
+[node name="StartBoss" type="Button" parent="SafeArea/Page/Bottom"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(230, 80)
+text = "PORTAL_START_BOSS"
+
+[node name="StartRun" type="Button" parent="SafeArea/Page/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+custom_minimum_size = Vector2(300, 80)
+text = "PORTAL_START"
+theme_type_variation = &"PrimaryButton"
+
+[node name="ClosePanel" type="Button" parent="SafeArea/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(130, 58)
+text = "PANEL_CLOSE"
+size_flags_vertical = 4

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 23
+metric = &"kills_elite"
+target = 25
+reward_coins = 80
+id = &"elite_25"
+name_key = &"ACH_ELITE_25_NAME"
+description_key = &"ACH_ELITE_25_DESC"

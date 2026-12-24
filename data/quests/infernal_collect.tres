@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/items/volcanic.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 131
+kind = 1
+is_story = false
+giver = &"infernal"
+count = 30
+min_level = 61
+reward_experience = 52000
+reward_materials = Dictionary[StringName, int]({&"coins": 1000, &"core": 4})
+area_id = &"infernal"
+floor_number = 1
+target_id = &"horned_infernal"
+collect_icon = ExtResource("e2")
+collect_name_key = &"QUEST_INFERNAL_COLLECT_ITEM"
+collect_chance = 0.25
+id = &"infernal_collect"
+name_key = &"QUEST_INFERNAL_COLLECT_NAME"
+description_key = &"QUEST_INFERNAL_COLLECT_DESC"

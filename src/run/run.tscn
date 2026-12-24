@@ -1,0 +1,350 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/run/run_controller.gd" id="1"]
+[ext_resource type="PackedScene" path="res://src/run/player/player.tscn" id="3"]
+[ext_resource type="Script" path="res://src/run/camera/arena_camera.gd" id="4"]
+[ext_resource type="Script" path="res://src/ui/hud/touch_controls.gd" id="5"]
+[ext_resource type="Script" path="res://src/ui/widgets/safe_area_container.gd" id="6"]
+[ext_resource type="Script" path="res://src/run/enemies/enemy_manager.gd" id="7"]
+[ext_resource type="Script" path="res://src/run/waves/wave_director.gd" id="8"]
+[ext_resource type="Script" path="res://src/run/effects/combat_effects.gd" id="10"]
+[ext_resource type="Script" path="res://src/ui/hud/run_hud.gd" id="11"]
+[ext_resource type="PackedScene" path="res://src/ui/screens/run_end_panel.tscn" id="12"]
+[ext_resource type="Script" path="res://src/run/projectiles/projectile_manager.gd" id="13"]
+[ext_resource type="Script" path="res://src/ui/hud/wave_banner.gd" id="14"]
+[ext_resource type="Script" path="res://src/run/arena/atmosphere_particles.gd" id="20"]
+[ext_resource type="Script" path="res://src/run/audio/run_audio.gd" id="21"]
+[ext_resource type="Script" path="res://src/ui/hud/hurt_overlay.gd" id="22"]
+[ext_resource type="PackedScene" path="res://src/ui/screens/pause_panel.tscn" id="23"]
+[ext_resource type="Script" path="res://src/run/weapons/zone_manager.gd" id="24"]
+[ext_resource type="Script" path="res://src/run/hazards/hazard_manager.gd" id="27"]
+[ext_resource type="PackedScene" path="res://src/ui/hud/boss_bar.tscn" id="28"]
+[ext_resource type="Script" path="res://src/ui/hud/objective_pointer.gd" id="29"]
+[ext_resource type="Script" path="res://src/run/loot/loot_manager.gd" id="40"]
+[ext_resource type="Script" path="res://src/run/objectives/objective_layer.gd" id="41"]
+[ext_resource type="Script" path="res://src/ui/hud/loot_feed.gd" id="42"]
+
+[sub_resource type="Gradient" id="red"]
+offsets = PackedFloat32Array(0.62, 1)
+colors = PackedColorArray(0.8, 0.08, 0.06, 0, 0.8, 0.08, 0.06, 0.9)
+
+[sub_resource type="GradientTexture2D" id="red_tex"]
+gradient = SubResource("red")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1.12, 0.5)
+
+[sub_resource type="Gradient" id="dark"]
+offsets = PackedFloat32Array(0.5, 1)
+colors = PackedColorArray(0.04, 0.06, 0.08, 0, 0.04, 0.06, 0.08, 0.5)
+
+[sub_resource type="GradientTexture2D" id="dark_tex"]
+gradient = SubResource("dark")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1.15, 0.5)
+
+[node name="Run" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1")
+
+[node name="Player" parent="." instance=ExtResource("3")]
+unique_name_in_owner = true
+
+[node name="Camera" type="Camera2D" parent="Player"]
+unique_name_in_owner = true
+position = Vector2(0, -20)
+process_callback = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+script = ExtResource("4")
+
+[node name="Atmosphere" type="CPUParticles2D" parent="Player/Camera"]
+unique_name_in_owner = true
+script = ExtResource("20")
+
+[node name="Tint" type="CanvasModulate" parent="."]
+unique_name_in_owner = true
+
+[node name="RunAudio" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("21")
+
+[node name="Enemies" type="Node2D" parent="."]
+unique_name_in_owner = true
+y_sort_enabled = true
+script = ExtResource("7")
+
+[node name="ObjectiveLayer" type="Node2D" parent="."]
+unique_name_in_owner = true
+z_index = -5
+script = ExtResource("41")
+
+[node name="Loot" type="Node2D" parent="."]
+unique_name_in_owner = true
+z_index = 3
+script = ExtResource("40")
+
+[node name="Hazards" type="Node2D" parent="."]
+unique_name_in_owner = true
+z_index = -4
+script = ExtResource("27")
+
+[node name="Front" type="Node2D" parent="Hazards"]
+unique_name_in_owner = true
+z_as_relative = false
+z_index = 6
+
+[node name="Zones" type="Node2D" parent="."]
+unique_name_in_owner = true
+z_index = -5
+script = ExtResource("24")
+
+[node name="Projectiles" type="Node2D" parent="."]
+unique_name_in_owner = true
+z_index = 5
+physics_interpolation_mode = 2
+script = ExtResource("13")
+
+[node name="Effects" type="Node2D" parent="."]
+unique_name_in_owner = true
+z_index = 10
+physics_interpolation_mode = 2
+script = ExtResource("10")
+
+[node name="Waves" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("8")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Vignette" type="TextureRect" parent="HUD"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("dark_tex")
+expand_mode = 1
+
+[node name="HurtOverlay" type="TextureRect" parent="HUD"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("red_tex")
+expand_mode = 1
+script = ExtResource("22")
+
+[node name="TouchControls" type="Control" parent="HUD"]
+unique_name_in_owner = true
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("5")
+
+[node name="Joystick" type="VirtualJoystick" parent="HUD/TouchControls"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+joystick_mode = 2
+joystick_size = 190.0
+tip_size = 84.0
+initial_offset_ratio = Vector2(0.14, 0.76)
+action_left = &"move_left"
+action_right = &"move_right"
+action_up = &"move_up"
+action_down = &"move_down"
+
+[node name="SafeArea" type="MarginContainer" parent="HUD"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("6")
+
+[node name="MenuButton" type="Button" parent="HUD/SafeArea"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 72)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+focus_mode = 0
+theme_override_font_sizes/font_size = 24
+text = "RUN_PAUSE"
+
+[node name="Left" type="VBoxContainer" parent="HUD/SafeArea"]
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="RunHud" type="HBoxContainer" parent="HUD/SafeArea/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 24
+script = ExtResource("11")
+
+[node name="HealthBar" type="ProgressBar" parent="HUD/SafeArea/Left/RunHud"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 36)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+show_percentage = false
+
+[node name="HealthLabel" type="Label" parent="HUD/SafeArea/Left/RunHud/HealthBar"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WaveLabel" type="Label" parent="HUD/SafeArea/Left/RunHud"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+
+[node name="LevelLabel" type="Label" parent="HUD/SafeArea/Left/RunHud"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.86, 1, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+
+[node name="KillsLabel" type="Label" parent="HUD/SafeArea/Left/RunHud"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+
+[node name="ObjectiveBox" type="HBoxContainer" parent="HUD/SafeArea/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="ObjectiveIcon" type="TextureRect" parent="HUD/SafeArea/Left/ObjectiveBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 2
+size_flags_vertical = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Texts" type="VBoxContainer" parent="HUD/SafeArea/Left/ObjectiveBox"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = -2
+
+[node name="ObjectiveName" type="Label" parent="HUD/SafeArea/Left/ObjectiveBox/Texts"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 7
+
+[node name="ObjectiveText" type="Label" parent="HUD/SafeArea/Left/ObjectiveBox/Texts"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 7
+
+[node name="LootFeed" type="VBoxContainer" parent="HUD/SafeArea"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_constants/separation = 4
+script = ExtResource("42")
+
+[node name="Experience" type="ProgressBar" parent="HUD"]
+unique_name_in_owner = true
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 12.0
+mouse_filter = 2
+show_percentage = false
+
+[node name="WaveBanner" type="Label" parent="HUD"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 120.0
+offset_bottom = 200.0
+mouse_filter = 2
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 12
+theme_override_constants/line_spacing = -10
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 64
+horizontal_alignment = 1
+script = ExtResource("14")
+
+[node name="BannerDetail" type="Label" parent="HUD/WaveBanner"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 84.0
+offset_bottom = 124.0
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 9
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+
+[node name="Pointer" type="Control" parent="HUD"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("29")
+
+[node name="BossBar" parent="HUD" instance=ExtResource("28")]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -310.0
+offset_top = -92.0
+offset_right = 310.0
+offset_bottom = -22.0
+
+[node name="RunEndPanel" parent="HUD" instance=ExtResource("12")]
+unique_name_in_owner = true
+visible = false
+
+[node name="PausePanel" parent="HUD" instance=ExtResource("23")]
+unique_name_in_owner = true
+visible = false

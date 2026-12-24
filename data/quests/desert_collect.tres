@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/items/amber.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 121
+kind = 1
+is_story = false
+giver = &"desert"
+count = 18
+min_level = 23
+reward_experience = 6000
+reward_materials = Dictionary[StringName, int]({&"coins": 260, &"scrap": 30})
+area_id = &"desert"
+floor_number = 1
+target_id = &"mummy"
+collect_icon = ExtResource("e2")
+collect_name_key = &"QUEST_DESERT_COLLECT_ITEM"
+collect_chance = 0.25
+id = &"desert_collect"
+name_key = &"QUEST_DESERT_COLLECT_NAME"
+description_key = &"QUEST_DESERT_COLLECT_DESC"

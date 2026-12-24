@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+is_skill = true
+attack_kind = 5
+tags = Array[StringName]([&"area"])
+damage_type = 1
+base_damage = 14.0
+interval = 1.0
+attack_range = 10.0
+radius = 62.0
+knockback = 60.0
+color = Color(1, 0.5, 0.16, 1)
+id = &"ember_heart"
+name_key = &"CARD_EMBER_HEART_NAME"
+description_key = &"WEAPON_EMBER_HEART_DESC"

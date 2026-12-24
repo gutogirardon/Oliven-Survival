@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/attack_param_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e4"]
+[ext_resource type="Texture2D" path="res://assets/cards/area_expansion.png" id="e5"]
+
+[sub_resource type="Resource" id="curve0"]
+script = ExtResource("e1")
+values = PackedFloat32Array(1.12, 1.24, 1.36, 1.48, 1.6)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="fx1"]
+script = ExtResource("e2")
+from_level = 1
+param = 2
+target_id = &""
+target_tag = &"area"
+curve = SubResource("curve0")
+
+[resource]
+script = ExtResource("e4")
+icon = ExtResource("e5")
+category = 3
+rarity = 1
+max_level = 5
+required_tags = Array[StringName]([&"area"])
+effects = Array[ExtResource("e3")]([SubResource("fx1")])
+id = &"area_expansion"
+name_key = &"CARD_AREA_EXPANSION_NAME"

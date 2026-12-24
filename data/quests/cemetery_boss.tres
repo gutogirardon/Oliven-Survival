@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 136
+kind = 5
+is_story = false
+giver = &"cemetery"
+count = 1
+min_level = 28
+reward_experience = 14000
+reward_materials = Dictionary[StringName, int]({&"coins": 500, &"core": 2})
+area_id = &"cemetery"
+floor_number = 1
+target_id = &"devourer"
+required_quest = &"cemetery_kill"
+id = &"cemetery_boss"
+name_key = &"QUEST_CEMETERY_BOSS_NAME"
+description_key = &"QUEST_CEMETERY_BOSS_DESC"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MapPropDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/map_prop_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/hunt/rock_meadow.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+texture = ExtResource("e2")
+scale = 0.5
+half_width = 20.0
+radius = 25.0
+foot_margin = 16.0
+is_tall = false
+weight = 1.4

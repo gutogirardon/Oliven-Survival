@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/arena_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://data/waves/ruins.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/arenas/thumbs/ruins.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+sort_order = 0
+difficulty = 1
+base_level = 1
+scene = "res://src/run/arena/arena_ruins.tscn"
+wave_rules = ExtResource("2")
+thumbnail = ExtResource("3")
+tint = Color(1, 1, 1, 1)
+atmosphere = 1
+music = "res://assets/audio/music/ruins.ogg"
+ambience = "res://assets/audio/ambience/ruins.ogg"
+id = &"ruins"
+name_key = &"ARENA_RUINS_NAME"
+description_key = &"ARENA_RUINS_DESC"
+step_sound = &"step_stone"
+ambient_sounds = Array[StringName]([&"amb_drip", &"amb_rocks", &"amb_crow", &"amb_metal"])

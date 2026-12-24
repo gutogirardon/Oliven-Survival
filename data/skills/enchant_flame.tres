@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+is_skill = true
+attack_kind = 5
+tags = Array[StringName]([&"area"])
+damage_type = 1
+base_damage = 9.0
+interval = 1.0
+attack_range = 10.0
+radius = 55.0
+knockback = 40.0
+color = Color(1, 0.62, 0.25, 1)
+id = &"enchant_flame"
+name_key = &"SKILL_ITEM"
+description_key = &"SKILL_ITEM"

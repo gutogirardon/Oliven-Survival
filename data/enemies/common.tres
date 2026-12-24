@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/common.png" id="2"]
+[ext_resource type="Resource" path="res://data/cards/monster/common.tres" id="c"]
+
+[resource]
+script = ExtResource("1")
+max_health = 20.0
+move_speed = 95.0
+contact_damage = 8.0
+contact_interval = 0.8
+body_radius = 16.0
+experience = 1
+wave_cost = 2
+fps = 9.0
+texture = ExtResource("2")
+frame_count = 6
+id = &"common"
+name_key = &"ENEMY_COMMON_NAME"
+description_key = &"ENEMY_COMMON_DESC"
+category_key = &"CATEGORY_MONSTER_DEMON"
+card = ExtResource("c")

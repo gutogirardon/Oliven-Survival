@@ -1,0 +1,58 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/ask_dialog.gd" id="1"]
+
+[node name="AskDialog" type="ColorRect"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.03, 0.05, 0.06, 0.88)
+
+[node name="Box" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340
+offset_right = 340
+offset_top = -280
+offset_bottom = 180
+alignment = 1
+theme_override_constants/separation = 26
+
+[node name="Question" type="Label" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AnswerField" type="LineEdit" parent="Box"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+custom_minimum_size = Vector2(420, 62)
+alignment = 1
+theme_override_font_sizes/font_size = 28
+
+[node name="Buttons" type="HBoxContainer" parent="Box"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 20
+
+[node name="Cancel" type="Button" parent="Box/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+custom_minimum_size = Vector2(190, 74)
+text = "CREATE_CANCEL"
+
+[node name="Confirm" type="Button" parent="Box/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+custom_minimum_size = Vector2(220, 74)

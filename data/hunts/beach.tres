@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="HuntAreaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/hunt_area_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/enemies/crab.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/enemies/slime_tide.tres" id="e3"]
+[ext_resource type="Resource" path="res://data/enemies/sailor.tres" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e6"]
+[ext_resource type="Texture2D" path="res://assets/hunt/tiles_beach.png" id="e7"]
+[ext_resource type="Resource" path="res://data/hunts/props/palm.tres" id="e8"]
+[ext_resource type="Resource" path="res://data/hunts/props/shell.tres" id="e9"]
+[ext_resource type="Resource" path="res://data/hunts/props/rock_beach.tres" id="e10"]
+[ext_resource type="Resource" path="res://data/hunts/props/wreck.tres" id="e11"]
+[ext_resource type="Script" path="res://src/definitions/hunt/map_prop_definition.gd" id="e12"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e6")
+coin_amount = 1
+items = 1.8
+coin_chance = 0.12
+
+[resource]
+script = ExtResource("e1")
+sort_order = 1
+base_level = 5
+tint = Color(1, 1, 1, 1)
+atmosphere = 0
+music = "res://assets/audio/music/hunt_fields.ogg"
+ambience = "res://assets/audio/ambience/beach.ogg"
+step_sound = &"step_sand"
+ambient_sounds = Array[StringName]([&"amb_surf", &"amb_surf", &"amb_gull"])
+music_breathes = true
+floor_levels = PackedInt32Array(5, 8, 11)
+monsters = Array[ExtResource("e5")]([ExtResource("e2"), ExtResource("e3"), ExtResource("e4")])
+monster_weights = PackedFloat32Array(3, 2, 3)
+loot = SubResource("s1")
+specialty_key = &"HUNT_BEACH_SPECIALTY"
+tiles = ExtResource("e7")
+props = Array[ExtResource("e12")]([ExtResource("e8"), ExtResource("e9"), ExtResource("e10"), ExtResource("e11")])
+map_seed = 1296
+map_size = Vector2i(66, 44)
+prop_count = 100
+wall_blocks = 4
+id = &"beach"
+name_key = &"HUNT_BEACH_NAME"
+description_key = &"HUNT_BEACH_DESC"

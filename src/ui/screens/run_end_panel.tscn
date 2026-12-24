@@ -1,0 +1,115 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/screens/run_end_panel.gd" id="1"]
+[ext_resource type="Script" path="res://src/ui/items/cost_row.gd" id="2"]
+
+[node name="RunEndPanel" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.06, 0.07, 0.86)
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+theme_override_constants/separation = 11
+
+[node name="Title" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 70
+theme_type_variation = &"DisplayLabel"
+horizontal_alignment = 1
+
+[node name="Summary" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+
+[node name="ExperienceText" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.62, 0.84, 1, 1)
+
+[node name="ExperienceBar" type="ProgressBar" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+custom_minimum_size = Vector2(460, 12)
+show_percentage = false
+
+[node name="LootScroll" type="ScrollContainer" parent="Content"]
+layout_mode = 2
+size_flags_horizontal = 4
+custom_minimum_size = Vector2(920, 178)
+horizontal_scroll_mode = 0
+
+[node name="LootRow" type="HFlowContainer" parent="Content/LootScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="LootNote" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+horizontal_alignment = 1
+custom_minimum_size = Vector2(1000, 0)
+size_flags_horizontal = 4
+autowrap_mode = 3
+theme_override_colors/font_color = Color(0.8, 0.84, 0.8, 1)
+
+[node name="Earned" type="HBoxContainer" parent="Content"]
+unique_name_in_owner = true
+script = ExtResource("2")
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="Unlocked" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+horizontal_alignment = 1
+visible = false
+custom_minimum_size = Vector2(900, 0)
+size_flags_horizontal = 4
+autowrap_mode = 3
+theme_override_colors/font_color = Color(0.95, 0.82, 0.42, 1)
+
+[node name="Buttons" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 24
+
+[node name="Retry" type="Button" parent="Content/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+custom_minimum_size = Vector2(260, 74)
+text = "RUN_RETRY"
+theme_type_variation = &"PrimaryButton"
+
+[node name="Menu" type="Button" parent="Content/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+custom_minimum_size = Vector2(260, 74)
+text = "RUN_TO_VILLAGE"

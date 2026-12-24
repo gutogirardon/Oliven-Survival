@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_frost.png" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e5"]
+
+[sub_resource type="AtlasTexture" id="s1"]
+atlas = ExtResource("e2")
+region = Rect2(0, 0, 217, 217)
+
+[sub_resource type="Resource" id="s2"]
+script = ExtResource("e3")
+values = PackedFloat32Array(0.012, 0.024, 0.036, 0.048, 0.06)
+step_beyond_last = 0.012
+
+[sub_resource type="Resource" id="s3"]
+script = ExtResource("e4")
+stat = 10
+operation = 0
+curve = SubResource("s2")
+
+[sub_resource type="Resource" id="s4"]
+script = ExtResource("e3")
+values = PackedFloat32Array(0.03, 0.06, 0.09, 0.12, 0.15)
+step_beyond_last = 0.03
+
+[sub_resource type="Resource" id="s5"]
+script = ExtResource("e4")
+stat = 8
+operation = 1
+curve = SubResource("s4")
+
+[resource]
+script = ExtResource("e1")
+icon = SubResource("s1")
+category = 0
+rarity = 1
+max_level = 5
+is_exclusive = true
+effects = Array[ExtResource("e5")]([SubResource("s3"), SubResource("s5")])
+id = &"monster_ghost_frost"
+name_key = &"CARD_MONSTER_GHOST_FROST"

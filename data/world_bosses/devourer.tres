@@ -1,0 +1,245 @@
+[gd_resource type="Resource" script_class="BossDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/boss/hazard_ability.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_ability.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_phase.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/boss/volley_ability.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/boss/card_drop.gd" id="e6"]
+[ext_resource type="Texture2D" path="res://assets/bosses/devourer_portrait.png" id="e8"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_definition.gd" id="e9"]
+[ext_resource type="Resource" path="res://data/cards/monster/soul_harvest.tres" id="wc"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+id = &"breath"
+weight = 2.5
+cooldown = 4.0
+max_range = 330.0
+windup = 1.0
+recovery = 0.7
+damage = 24.0
+shape = 3
+pattern = 2
+count = 1
+radius = 320.0
+arc_degrees = 66.0
+linger = 1.6
+linger_damage = 7.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e1")
+id = &"meteors"
+weight = 2.0
+cooldown = 5.0
+windup = 1.0
+recovery = 0.5
+damage = 16.0
+shape = 0
+pattern = 1
+count = 4
+stagger = 0.35
+radius = 70.0
+scatter = 130.0
+falls = true
+linger = 3.0
+linger_damage = 7.0
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e1")
+id = &"hammer"
+weight = 2.5
+cooldown = 3.5
+max_range = 190.0
+windup = 0.95
+recovery = 0.7
+damage = 26.0
+shape = 0
+pattern = 0
+count = 1
+radius = 150.0
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e3")
+from_health = 1.0
+speed_multiplier = 1.0
+pause = 1.4
+is_enraged = false
+abilities = Array[ExtResource("e2")]([SubResource("r1"), SubResource("r2"), SubResource("r3")])
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e4")
+id = &"spiral"
+weight = 2.0
+cooldown = 6.0
+windup = 0.85
+recovery = 0.5
+damage = 10.0
+count = 4
+waves = 14
+wave_interval = 0.17
+spin_degrees = 13.0
+speed = 185.0
+projectile_radius = 11.0
+
+[sub_resource type="Resource" id="r6"]
+script = ExtResource("e1")
+id = &"cross"
+weight = 2.0
+cooldown = 5.0
+windup = 1.0
+recovery = 0.5
+damage = 22.0
+shape = 2
+pattern = 3
+count = 4
+spin_degrees = 90.0
+length = 620.0
+width = 74.0
+linger = 2.2
+linger_damage = 7.0
+
+[sub_resource type="Resource" id="r7"]
+script = ExtResource("e1")
+id = &"hammer_waves"
+weight = 2.0
+cooldown = 6.0
+max_range = 300.0
+windup = 1.0
+recovery = 0.6
+damage = 20.0
+shape = 1
+pattern = 0
+count = 3
+stagger = 0.5
+inner_radius = 0.0
+radius = 140.0
+radius_step = 120.0
+
+[sub_resource type="Resource" id="r8"]
+script = ExtResource("e1")
+id = &"breath"
+weight = 1.5
+cooldown = 5.0
+max_range = 330.0
+windup = 0.95
+recovery = 0.6
+damage = 24.0
+shape = 3
+pattern = 2
+count = 1
+radius = 330.0
+arc_degrees = 72.0
+linger = 1.6
+linger_damage = 7.0
+
+[sub_resource type="Resource" id="r9"]
+script = ExtResource("e3")
+from_health = 0.66
+speed_multiplier = 1.1
+pause = 1.15
+is_enraged = false
+abilities = Array[ExtResource("e2")]([SubResource("r5"), SubResource("r6"), SubResource("r7"), SubResource("r8")])
+
+[sub_resource type="Resource" id="r10"]
+script = ExtResource("e1")
+id = &"wheel"
+weight = 2.5
+cooldown = 8.0
+windup = 1.0
+recovery = 0.6
+damage = 20.0
+shape = 2
+pattern = 3
+count = 14
+stagger = 0.17
+spin_degrees = 26.0
+length = 620.0
+width = 62.0
+
+[sub_resource type="Resource" id="r11"]
+script = ExtResource("e1")
+id = &"storm"
+weight = 2.5
+cooldown = 6.5
+windup = 1.0
+recovery = 0.5
+damage = 16.0
+shape = 0
+pattern = 1
+count = 10
+stagger = 0.2
+radius = 70.0
+scatter = 210.0
+falls = true
+linger = 2.5
+linger_damage = 7.0
+
+[sub_resource type="Resource" id="r12"]
+script = ExtResource("e4")
+id = &"spiral"
+weight = 2.0
+cooldown = 7.0
+windup = 0.8
+recovery = 0.4
+damage = 10.0
+count = 5
+waves = 16
+wave_interval = 0.16
+spin_degrees = -11.0
+speed = 190.0
+projectile_radius = 11.0
+
+[sub_resource type="Resource" id="r13"]
+script = ExtResource("e1")
+id = &"hammer_waves"
+weight = 1.5
+cooldown = 7.0
+max_range = 300.0
+windup = 0.95
+recovery = 0.5
+damage = 20.0
+shape = 1
+pattern = 0
+count = 4
+stagger = 0.45
+inner_radius = 0.0
+radius = 140.0
+radius_step = 120.0
+
+[sub_resource type="Resource" id="r14"]
+script = ExtResource("e3")
+from_health = 0.33
+speed_multiplier = 1.22
+pause = 0.9
+is_enraged = true
+abilities = Array[ExtResource("e2")]([SubResource("r10"), SubResource("r11"), SubResource("r12"), SubResource("r13")])
+
+[sub_resource type="Resource" id="wd"]
+script = ExtResource("e6")
+card = ExtResource("wc")
+chance = 0.2
+
+[resource]
+script = ExtResource("e9")
+max_health = 5800.0
+move_speed = 72.0
+contact_damage = 14.0
+contact_interval = 1.0
+body_radius = 46.0
+experience = 220
+knockback_resistance = 1.0
+style = 0
+accent = Color(0.56, 0.91, 1, 1)
+portrait = ExtResource("e8")
+sheet = "res://assets/bosses/devourer.webp"
+rage_sheet = "res://assets/bosses/devourer.webp"
+sprite_scale = 0.62
+music = "res://assets/audio/music/boss_stag.ogg"
+roar_sound = &"roar_stag"
+phases = Array[ExtResource("e3")]([SubResource("r4"), SubResource("r9"), SubResource("r14")])
+drops = Array[ExtResource("e6")]([SubResource("wd")])
+id = &"devourer"
+name_key = &"BOSS_DEVOURER_NAME"
+epithet_key = &"BOSS_DEVOURER_EPITHET"
+magic_resistance = 0.1
+category_key = &"CATEGORY_MONSTER_ANCIENT"

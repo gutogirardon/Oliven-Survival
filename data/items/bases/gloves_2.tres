@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/items/gloves_t2.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/items/item_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+slot = 2
+icon = ExtResource("e1")
+stat = 13
+base_value = 4.0
+value_per_level = 1.0
+min_level = 8
+weight = 3.0
+id = &"gloves_2"
+name_key = &"ITEM_GLOVES_2_NAME"

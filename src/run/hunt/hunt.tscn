@@ -1,0 +1,118 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://src/run/run.tscn" id="1"]
+[ext_resource type="Script" path="res://src/run/hunt/hunt_controller.gd" id="2"]
+[ext_resource type="Script" path="res://src/run/hunt/hunt_director.gd" id="3"]
+[ext_resource type="Script" path="res://src/ui/hunt/hunt_hud.gd" id="4"]
+[ext_resource type="PackedScene" path="res://src/ui/hunt/quest_panel.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://src/ui/tutorial/tutorial_guide.tscn" id="tg"]
+
+[sub_resource type="Gradient" id="g"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.55, 0.55, 0.55, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="light"]
+gradient = SubResource("g")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Hunt" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Lantern" type="PointLight2D" parent="Player" index="10"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(0, -20)
+color = Color(1, 0.9, 0.72, 1)
+energy = 1.1
+texture = SubResource("light")
+texture_scale = 2.3
+
+[node name="Director" type="Node" parent="." index="12"]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="HuntInfo" type="VBoxContainer" parent="HUD/SafeArea/Left"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="BagLabel" type="Label" parent="HUD/SafeArea/Left/HuntInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 21
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 7
+
+[node name="ChargeLabel" type="Label" parent="HUD/SafeArea/Left/HuntInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 7
+theme_override_colors/font_color = Color(1, 0.72, 0.42, 1)
+
+[node name="QuestTracker" type="Label" parent="HUD/SafeArea/Left/HuntInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 7
+theme_override_colors/font_color = Color(1, 0.88, 0.55, 1)
+
+[node name="HuntHud" type="Control" parent="HUD"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("4")
+
+[node name="RiftTimer" type="Label" parent="HUD/HuntHud"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90
+offset_right = 90
+offset_top = 24
+offset_bottom = 84
+horizontal_alignment = 1
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 48
+theme_override_colors/font_outline_color = Color(0.08, 0.1, 0.11, 1)
+theme_override_constants/outline_size = 10
+
+[node name="HuntPrompt" type="Button" parent="HUD/HuntHud"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -160
+offset_right = 160
+offset_top = -190
+offset_bottom = -114
+grow_horizontal = 2
+focus_mode = 0
+theme_type_variation = &"PrimaryButton"
+theme_override_font_sizes/font_size = 25
+
+[node name="QuestPanel" parent="HUD" instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+
+[node name="TutorialGuide" parent="HUD" instance=ExtResource("tg")]
+unique_name_in_owner = true
+visible = false
+

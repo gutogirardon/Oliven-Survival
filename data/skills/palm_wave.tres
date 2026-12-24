@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_kind = 1
+is_skill = true
+tags = Array[StringName]([&"projectile", &"skill"])
+damage_type = 0
+base_damage = 19.0
+interval = 2.2
+attack_range = 300.0
+knockback = 120.0
+color = Color(1, 0.76, 0.36, 1)
+attack_sound = &"cast_palm"
+projectile_speed = 360.0
+projectile_radius = 18.0
+pierce = 3
+id = &"palm_wave"
+name_key = &"WEAPON_PALM_WAVE_NAME"
+description_key = &"WEAPON_PALM_WAVE_DESC"

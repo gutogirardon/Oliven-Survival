@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RiftDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/rift_definition.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e2"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e2")
+coin_amount = 1
+items = 2.5
+luck = 2.0
+
+[resource]
+script = ExtResource("e1")
+color = Color(0.55, 1, 0.6, 1)
+loot = SubResource("s1")
+enemy_health = 1.3
+id = &"treasure"
+name_key = &"RIFT_TREASURE_NAME"
+description_key = &"RIFT_TREASURE_DESC"

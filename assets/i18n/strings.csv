@@ -1,0 +1,960 @@
+keys,pt_BR,en,es
+CLASS_DRUID_NAME,Druida,Druid,Druida
+CLASS_DRUID_DESC,Domina a natureza: envenena e invoca aliados.,Commands nature: poisons foes and summons allies.,Domina la naturaleza: envenena e invoca aliados.
+CLASS_SORCERER_NAME,Feiticeiro,Sorcerer,Hechicero
+CLASS_SORCERER_DESC,"Destrói de longe, mas precisa manter distância.","Destroys from afar, but must keep its distance.","Destruye desde lejos, pero necesita mantener la distancia."
+CLASS_PALADIN_NAME,Paladino,Paladin,Paladín
+CLASS_PALADIN_DESC,Aguenta a pressão e empurra a horda para trás.,Holds the line and pushes the horde back.,Aguanta la presión y empuja a la horda hacia atrás.
+CLASS_KNIGHT_NAME,Cavaleiro,Knight,Caballero
+CLASS_KNIGHT_DESC,"Corta vários inimigos de uma vez, frente a frente.","Cuts through several enemies at once, face to face.","Corta a varios enemigos de una vez, cara a cara."
+CLASS_MONK_NAME,Monge,Monk,Monje
+CLASS_MONK_DESC,Ataca sem parar e vive de golpes críticos.,Never stops striking and lives for critical hits.,Ataca sin parar y vive de los golpes críticos.
+RUN_MENU,Menu,Menu,Menú
+WEAPON_SPROUT_NAME,Broto,Sprout,Brote
+WEAPON_SPROUT_DESC,Semente mágica que voa até o alvo.,A magic seed that flies to the target.,Semilla mágica que vuela hasta el objetivo.
+WEAPON_SPARK_NAME,Faísca,Spark,Chispa
+WEAPON_SPARK_DESC,Projétil mágico rápido e de longo alcance.,"A fast, long-range magic bolt.",Proyectil mágico rápido y de largo alcance.
+WEAPON_MACE_NAME,Maça,Mace,Maza
+WEAPON_MACE_DESC,Golpe lento e amplo que empurra os inimigos.,"A slow, wide blow that pushes enemies back.",Golpe lento y amplio que empuja a los enemigos.
+WEAPON_BLADE_NAME,Lâmina,Blade,Hoja
+WEAPON_BLADE_DESC,Corte frontal que atinge vários inimigos.,A frontal slash that hits several enemies.,Corte frontal que alcanza a varios enemigos.
+WEAPON_FISTS_NAME,Punhos,Fists,Puños
+WEAPON_FISTS_DESC,Golpes curtos e muito rápidos.,"Short, very fast strikes.",Golpes cortos y muy rápidos.
+ENEMY_COMMON_NAME,Chifrudo,Hornling,Cornudo
+ENEMY_COMMON_DESC,Monstro básico que persegue o jogador.,A basic monster that chases the player.,Monstruo básico que persigue al jugador.
+HUD_KILLS,Abates: {count},Kills: {count},Bajas: {count}
+RUN_DEFEAT,Você caiu,You fell,Has caído
+RUN_RETRY,Tentar de novo,Try again,Intentar de nuevo
+ENEMY_RUNNER_NAME,Espinhoso,Spinetail,Espinoso
+ENEMY_RUNNER_DESC,"Muito rápido, mas frágil.",Very fast but fragile.,"Muy rápido, pero frágil."
+ENEMY_TANK_NAME,Colosso,Colossus,Coloso
+ENEMY_TANK_DESC,"Lento, resistente e perigoso de perto.","Slow, tough and dangerous up close.","Lento, resistente y peligroso de cerca."
+ENEMY_RANGED_NAME,Vela-bruxa,Candlewitch,Vela Bruja
+ENEMY_RANGED_DESC,Mantém distância e atira.,Keeps its distance and shoots.,Mantiene la distancia y dispara.
+HUD_WAVE,Wave {number}/{total},Wave {number}/{total},Oleada {number}/{total}
+HUD_REMAINING,Restam {count},{count} left,Quedan {count}
+HUD_NEXT_WAVE,Prepare-se,Get ready,Prepárate
+RUN_VICTORY,Vitória!,Victory!,¡Victoria!
+BENCH_BUTTON,Teste de desempenho,Performance test,Prueba de rendimiento
+BENCH_RUNNING,Medindo: {left} s  |  {fps} FPS,Measuring: {left} s  |  {fps} FPS,Midiendo: {left} s  |  {fps} FPS
+BENCH_RESULT,"Resultado: {fps} FPS em média, {low} FPS nos piores momentos\nMonstros: {enemies}  |  Lógica: {physics} ms\n{verdict}","Result: {fps} FPS average, {low} FPS at worst\nMonsters: {enemies}  |  Logic: {physics} ms\n{verdict}","Resultado: {fps} FPS de media, {low} FPS en los peores momentos\nMonstruos: {enemies}  |  Lógica: {physics} ms\n{verdict}"
+BENCH_PASS,Aprovado,Passed,Aprobado
+BENCH_FAIL,Abaixo da meta de 60 FPS,Below the 60 FPS target,Por debajo de la meta de 60 FPS
+WAVE_PATROL_NAME,Patrulha,Patrol,Patrulla
+WAVE_SWARM_NAME,Enxame,Swarm,Enjambre
+WAVE_ARTILLERY_NAME,Artilharia,Artillery,Artillería
+WAVE_WALL_NAME,Muralha,Wall,Muralla
+WAVE_MIXED_NAME,Mista,Mixed,Mixta
+WAVE_FINAL_NAME,Última defesa,Last stand,Última defensa
+LOGIN_EMAIL,E-mail,Email,Correo electrónico
+LOGIN_EMAIL_HINT,voce@exemplo.com,you@example.com,tu@ejemplo.com
+LOGIN_PASSWORD,Senha,Password,Contraseña
+LOGIN_SHOW_PASSWORD,Mostrar,Show,Mostrar
+LOGIN_HIDE_PASSWORD,Ocultar,Hide,Ocultar
+LOGIN_ENTER,Entrar,Sign in,Entrar
+LOGIN_CREATE_ACCOUNT,Criar conta,Create account,Crear cuenta
+SELECT_EXIT,Sair,Sign out,Salir
+SELECT_PLAY,Jogar,Play,Jugar
+STAT_DAMAGE,Dano,Damage,Daño
+STAT_SPEED,Velocidade,Speed,Velocidad
+STAT_RANGE,Alcance,Range,Alcance
+ROSTER_TITLE,Seus personagens,Your characters,Tus personajes
+ROSTER_EMPTY_CAPTION,Vaga livre,Open slot,Espacio libre
+ROSTER_EMPTY_TITLE,Vaga livre,Open slot,Espacio libre
+ROSTER_EMPTY_HINT,Crie um personagem para jogar.,Create a character to play.,Crea un personaje para jugar.
+ROSTER_CREATE,Criar personagem,Create character,Crear personaje
+ROSTER_DELETE,Excluir,Delete,Eliminar
+DELETE_QUESTION,Excluir {name}?,Delete {name}?,¿Eliminar a {name}?
+DELETE_WARNING,O personagem será apagado e não poderá ser recuperado.,The character will be erased and cannot be recovered.,El personaje se borrará y no podrá recuperarse.
+DELETE_CANCEL,Cancelar,Cancel,Cancelar
+CREATE_TITLE,Novo personagem,New character,Nuevo personaje
+CREATE_CANCEL,Voltar,Back,Volver
+CREATE_CONFIRM,Criar personagem,Create character,Crear personaje
+CREATE_NAME_HINT,Nome do personagem,Character name,Nombre del personaje
+NAME_EMPTY,Digite um nome para o personagem.,Enter a name for the character.,Escribe un nombre para el personaje.
+NAME_TOO_SHORT,O nome precisa de pelo menos {min} letras.,The name needs at least {min} letters.,El nombre necesita al menos {min} letras.
+NAME_TOO_LONG,O nome pode ter até {max} letras.,The name can have up to {max} letters.,El nombre puede tener hasta {max} letras.
+NAME_INVALID,"Use apenas letras, números, espaço, hífen ou apóstrofo.","Use only letters, numbers, spaces, hyphens or apostrophes.","Usa solo letras, números, espacios, guiones o apóstrofos."
+NAME_TAKEN,Você já tem um personagem com esse nome.,You already have a character with that name.,Ya tienes un personaje con ese nombre.
+SAVE_FAILED,Não foi possível salvar. Tente de novo.,Could not save. Try again.,No se pudo guardar. Inténtalo de nuevo.
+ARENA_RUINS_NAME,Ruínas de Oliven,Oliven Ruins,Ruinas de Oliven
+ARENA_RUINS_DESC,Pátio de pedra com pilares para se proteger. Bom para começar.,A stone court with pillars for cover. A good place to start.,Patio de piedra con pilares para protegerse. Bueno para empezar.
+ARENA_GROVE_NAME,Olival Noturno,Night Grove,Olivar Nocturno
+ARENA_GROVE_DESC,"Mata fechada, com enxames velozes e emboscadas.","Dense woods, with fast swarms and ambushes.","Bosque cerrado, con enjambres veloces y emboscadas."
+ARENA_ASH_NAME,Campo de Cinzas,Ashen Field,Campo de Cenizas
+ARENA_ASH_DESC,"Terreno aberto, onde os Colossos marcham em peso.","Open ground, where the Colossi march in force.","Terreno abierto, donde los Colosos marchan en masa."
+WAVE_AMBUSH_NAME,Emboscada,Ambush,Emboscada
+WAVE_SIEGE_NAME,Cerco,Siege,Asedio
+SOUND_TITLE,Configurações,Settings,Ajustes
+SOUND_MUSIC,Música,Music,Música
+SOUND_EFFECTS,Efeitos,Effects,Efectos
+SOUND_CLOSE,Pronto,Done,Listo
+PAUSE_TITLE,Pausa,Paused,Pausa
+PAUSE_RESUME,Continuar,Resume,Continuar
+PAUSE_LEAVE,Voltar para a cidade,Return to town,Volver a la ciudad
+RUN_PAUSE,Pausa,Pause,Pausa
+WEAPON_THORN_STAFF_NAME,Cajado de Espinhos,Thorn Staff,Bastón de Espinas
+WEAPON_THORN_STAFF_DESC,Dispara espinhos que atravessam um inimigo.,Fires thorns that pierce one enemy.,Dispara espinas que atraviesan a un enemigo.
+WEAPON_FIRE_STAFF_NAME,Cajado de Fogo,Fire Staff,Bastón de Fuego
+WEAPON_FIRE_STAFF_DESC,Dispara chamas fortes e lentas.,"Fires strong, slow flames.",Dispara llamas fuertes y lentas.
+WEAPON_WAR_HAMMER_NAME,Martelo de Guerra,War Hammer,Martillo de Guerra
+WEAPON_WAR_HAMMER_DESC,Pancada enorme e lenta que arremessa inimigos.,"A huge, slow blow that hurls enemies away.",Golpe enorme y lento que lanza a los enemigos.
+WEAPON_SWORD_NAME,Espada Longa,Long Sword,Espada Larga
+WEAPON_SWORD_DESC,"Um segundo corte, mais longo e amplo.","A second slash, longer and wider.","Un segundo corte, más largo y amplio."
+WEAPON_CHI_FISTS_NAME,Punhos de Chi,Chi Fists,Puños de Chi
+WEAPON_CHI_FISTS_DESC,Socos de energia que alcançam mais longe.,Energy punches that reach further.,Puñetazos de energía que llegan más lejos.
+WEAPON_POISON_CLOUD_NAME,Nuvem de Veneno,Poison Cloud,Nube de Veneno
+WEAPON_POISON_CLOUD_DESC,Cria uma nuvem que fere quem estiver dentro.,Creates a cloud that hurts everyone inside.,Crea una nube que hiere a quien esté dentro.
+WEAPON_FIREBALL_NAME,Bola de Fogo,Fireball,Bola de Fuego
+WEAPON_FIREBALL_DESC,Lança uma bola de fogo que explode.,Throws a fireball that explodes.,Lanza una bola de fuego que explota.
+WEAPON_HOLY_NOVA_NAME,Nova Sagrada,Holy Nova,Nova Sagrada
+WEAPON_HOLY_NOVA_DESC,Onda de luz em volta do personagem.,A wave of light around the character.,Onda de luz alrededor del personaje.
+WEAPON_WHIRLWIND_NAME,Redemoinho,Whirlwind,Torbellino
+WEAPON_WHIRLWIND_DESC,Gira e atinge todos em volta.,Spins and hits everyone around.,Gira y golpea a todos alrededor.
+WEAPON_PALM_WAVE_NAME,Onda da Palma,Palm Wave,Onda de la Palma
+WEAPON_PALM_WAVE_DESC,Onda de chi que atravessa vários inimigos.,A wave of chi that pierces several enemies.,Onda de chi que atraviesa a varios enemigos.
+CARD_MAX_HEALTH_NAME,Vida Máxima,Maximum Health,Vida Máxima
+CARD_MOVEMENT_SPEED_NAME,Velocidade,Movement Speed,Velocidad
+CARD_ATTACK_SPEED_NAME,Velocidade de Ataque,Attack Speed,Velocidad de Ataque
+CARD_CRITICAL_CHANCE_NAME,Chance de Crítico,Critical Chance,Probabilidad de Crítico
+CARD_PHYSICAL_DAMAGE_NAME,Dano Físico,Physical Damage,Daño Físico
+CARD_MAGIC_DAMAGE_NAME,Dano Mágico,Magic Damage,Daño Mágico
+CARD_HEALTH_REGENERATION_NAME,Regeneração,Health Regeneration,Regeneración
+CARD_CRITICAL_DAMAGE_NAME,Dano Crítico,Critical Damage,Daño Crítico
+CARD_ATTACK_RANGE_NAME,Alcance,Attack Range,Alcance
+CARD_COOLDOWN_REDUCTION_NAME,Recarga Rápida,Cooldown Reduction,Recarga Rápida
+CARD_LIFE_STEAL_NAME,Roubo de Vida,Life Steal,Robo de Vida
+CARD_AREA_EXPANSION_NAME,Expansão de Área,Area Expansion,Expansión de Área
+CARD_EXTRA_PROJECTILE_NAME,Projétil Extra,Extra Projectile,Proyectil Extra
+CARD_PROJECTILE_PIERCE_NAME,Perfuração,Projectile Pierce,Perforación
+CARD_THORN_STAFF_NAME,Rajada de Espinhos,Thorn Burst,Ráfaga de Espinas
+CARD_FIRE_STAFF_NAME,Dardo de Fogo,Fire Dart,Dardo de Fuego
+CARD_WAR_HAMMER_NAME,Golpe Pesado,Heavy Blow,Golpe Pesado
+CARD_SWORD_NAME,Corte Amplo,Wide Slash,Corte Amplio
+CARD_CHI_FISTS_NAME,Golpes de Chi,Chi Strikes,Golpes de Chi
+CARD_POISON_CLOUD_NAME,Nuvem de Veneno,Poison Cloud,Nube de Veneno
+CARD_FIREBALL_NAME,Bola de Fogo,Fireball,Bola de Fuego
+CARD_HOLY_NOVA_NAME,Nova Sagrada,Holy Nova,Nova Sagrada
+CARD_WHIRLWIND_NAME,Redemoinho,Whirlwind,Torbellino
+CARD_PALM_WAVE_NAME,Onda da Palma,Palm Wave,Onda de la Palma
+STAT_MAX_HEALTH,Vida máxima,Maximum health,Vida máxima
+STAT_HEALTH_REGEN,Vida por segundo,Health per second,Vida por segundo
+STAT_MOVE_SPEED,Velocidade de movimento,Movement speed,Velocidad de movimiento
+STAT_ATTACK_SPEED,Velocidade de ataque,Attack speed,Velocidad de ataque
+STAT_PHYSICAL_DAMAGE,Dano físico,Physical damage,Daño físico
+STAT_MAGIC_DAMAGE,Dano mágico,Magic damage,Daño mágico
+STAT_CRIT_CHANCE,Chance de crítico,Critical chance,Probabilidad de crítico
+STAT_CRIT_DAMAGE,Dano crítico,Critical damage,Daño crítico
+STAT_ATTACK_RANGE,Alcance dos ataques,Attack range,Alcance de los ataques
+STAT_LIFE_STEAL,Vida ao causar dano,Health from damage dealt,Vida al causar daño
+STAT_COOLDOWN_REDUCTION,Recarga de habilidades mais rápida,Faster skill cooldown,Recarga de habilidades más rápida
+PARAM_DAMAGE,Dano,Damage,Daño
+PARAM_INTERVAL,Tempo de recarga,Cooldown,Tiempo de recarga
+PARAM_AREA,Tamanho da área,Area size,Tamaño del área
+PARAM_COUNT,Projéteis,Projectiles,Proyectiles
+PARAM_PIERCE,Inimigos atravessados,Enemies pierced,Enemigos atravesados
+PARAM_EXPLOSION,Raio da explosão,Explosion radius,Radio de la explosión
+PARAM_EXPLOSION_NEW,Agora explode ao atingir.,Now explodes on hit.,Ahora explota al impactar.
+CATEGORY_ATTRIBUTE,Atributo,Attribute,Atributo
+CATEGORY_WEAPON,Ataque,Attack,Ataque
+CATEGORY_SKILL,Habilidade,Skill,Habilidad
+CATEGORY_MODIFIER,Modificador,Modifier,Modificador
+RARITY_COMMON,comum,common,común
+RARITY_RARE,rara,rare,rara
+RARITY_EPIC,épica,epic,épica
+RARITY_LEGENDARY,lendária,legendary,legendaria
+CARD_NEW,Nova,New,Nueva
+CARD_LEVEL,Nível {from} → {to},Level {from} → {to},Nivel {from} → {to}
+CARD_TITLE,Nível {level}: escolha uma carta,Level {level}: choose a card,Nivel {level}: elige una carta
+CARD_HEAL,Vida recuperada,Health restored,Vida recuperada
+HUD_LEVEL,Nível {level},Level {level},Nivel {level}
+ACH_FIRST_RUN_NAME,Primeiros passos,First steps,Primeros pasos
+ACH_FIRST_RUN_DESC,Termine uma partida.,Finish a run.,Termina una partida.
+ACH_KILLS_100_NAME,Caçador,Hunter,Cazador
+ACH_KILLS_100_DESC,Derrote 100 monstros.,Defeat 100 monsters.,Derrota a 100 monstruos.
+ACH_WAVE_5_NAME,Fôlego,Stamina,Aguante
+ACH_WAVE_5_DESC,Chegue à wave 5.,Reach wave 5.,Llega a la oleada 5.
+ACH_LEVEL_15_NAME,Em ascensão,Rising,En ascenso
+ACH_FIRST_CARD_NAME,Primeira aquisição,First purchase,Primera compra
+ACH_FIRST_CARD_DESC,Compre um equipamento do mercador.,Buy a piece of gear from the merchant.,Compra una pieza de equipo al mercader.
+ACH_WIN_RUINS_NAME,Senhor das ruínas,Lord of the ruins,Señor de las ruinas
+ACH_WIN_RUINS_DESC,Vença nas Ruínas de Oliven.,Win in the Ruins of Oliven.,Gana en las Ruinas de Oliven.
+ACH_WIN_GROVE_NAME,Guardião do olival,Keeper of the grove,Guardián del olivar
+ACH_WIN_GROVE_DESC,Vença no Olival Noturno.,Win in the Night Grove.,Gana en el Olivar Nocturno.
+ACH_WIN_ASH_NAME,Forjado na cinza,Forged in ash,Forjado en ceniza
+ACH_WIN_ASH_DESC,Vença no Campo de Cinzas.,Win in the Ash Field.,Gana en el Campo de Cenizas.
+ACH_KILLS_RUN_300_NAME,Ceifador,Reaper,Segador
+ACH_KILLS_RUN_300_DESC,Derrote 300 monstros em uma partida.,Defeat 300 monsters in one run.,Derrota a 300 monstruos en una partida.
+ACH_CARDS_18_NAME,Colecionador,Collector,Coleccionista
+ACH_CARDS_18_DESC,Tenha 18 cartas na coleção.,Own 18 cards.,Ten 18 cartas en la colección.
+ACH_KILLS_1000_NAME,Flagelo,Scourge,Azote
+ACH_KILLS_1000_DESC,Derrote 1.000 monstros.,"Defeat 1,000 monsters.",Derrota a 1.000 monstruos.
+ACH_TANKS_100_NAME,Derruba-gigantes,Giant slayer,Matagigantes
+ACH_TANKS_100_DESC,Derrote 100 Colossos.,Defeat 100 Colossi.,Derrota a 100 Colosos.
+ACH_DAMAGE_100K_NAME,Força bruta,Brute force,Fuerza bruta
+ACH_DAMAGE_100K_DESC,Cause 100.000 de dano ao todo.,"Deal 100,000 total damage.",Causa 100.000 de daño en total.
+ACH_VICTORIES_10_NAME,Lenda da vila,Village legend,Leyenda de la aldea
+ACH_VICTORIES_10_DESC,Vença 10 partidas.,Win 10 runs.,Gana 10 partidas.
+ACH_KILLS_10000_NAME,Fim da horda,End of the horde,Fin de la horda
+ACH_KILLS_10000_DESC,Derrote 10.000 monstros.,"Defeat 10,000 monsters.",Derrota a 10.000 monstruos.
+PANEL_CLOSE,Voltar,Back,Volver
+RUN_TO_VILLAGE,Voltar para a cidade,Return to town,Volver a la ciudad
+VILLAGE_LEAVE,Trocar personagem,Change character,Cambiar personaje
+LIBRARY_TITLE,Biblioteca de cartas,Card library,Biblioteca de cartas
+LIBRARY_PROMPT,Entrar na biblioteca,Enter the library,Entrar en la biblioteca
+LIBRARY_COUNT,{owned} de {total} cartas,{owned} of {total} cards,{owned} de {total} cartas
+LIBRARY_SEARCH,Buscar pelo nome,Search by name,Buscar por nombre
+LIBRARY_EMPTY,Nenhuma carta com esses filtros.,No cards match these filters.,Ninguna carta con esos filtros.
+LIBRARY_ONLY_DECK,Só deste deck,This deck only,Solo de este mazo
+LIBRARY_LOCKED,Cai dos monstros,Dropped by monsters,Cae de los monstruos
+FILTER_ALL,Todas,All,Todas
+FILTER_0,Atributos,Attributes,Atributos
+FILTER_1,Ataques,Attacks,Ataques
+FILTER_2,Habilidades,Skills,Habilidades
+FILTER_3,Modificadores,Modifiers,Modificadores
+FILTER_ANY_RARITY,Raridade: todas,Rarity: any,Rareza: todas
+FILTER_RARITY,Raridade: {rarity},Rarity: {rarity},Rareza: {rarity}
+TILE_LOCKED,Bloqueada,Locked,Bloqueada
+TILE_IN_DECK,No deck,In deck,En el mazo
+TAG_PROJECTILE,Só aparece se você tiver um ataque de projétil.,Only appears if you have a projectile attack.,Solo aparece si tienes un ataque de proyectil.
+TAG_AREA,Só aparece se você tiver um ataque em área.,Only appears if you have an area attack.,Solo aparece si tienes un ataque de área.
+TAG_SKILL,Só aparece se você tiver uma habilidade.,Only appears if you have a skill.,Solo aparece si tienes una habilidad.
+DECK_DEFAULT_NAME,Deck inicial,Starting deck,Mazo inicial
+DECK_NEW_NAME,Deck {number},Deck {number},Mazo {number}
+DECK_INCOMPLETE,{count} cartas: faltam {missing} para poder jogar,{count} cards: {missing} more needed to play,{count} cartas: faltan {missing} para poder jugar
+DECK_NEW,Novo,New,Nuevo
+DECK_RENAME,Renomear,Rename,Renombrar
+DECK_DELETE,Excluir,Delete,Eliminar
+DECK_CREATE,Criar,Create,Crear
+DECK_SAVE,Salvar,Save,Guardar
+DECK_NEW_QUESTION,Nome do novo deck. Ele começa como cópia do atual.,Name of the new deck. It starts as a copy of the current one.,Nombre del nuevo mazo. Empieza como copia del actual.
+DECK_RENAME_QUESTION,Novo nome do deck,New deck name,Nuevo nombre del mazo
+DECK_DELETE_QUESTION,"Excluir o deck ""{name}""? As cartas continuam na sua coleção.","Delete the deck ""{name}""? The cards stay in your collection.","¿Eliminar el mazo ""{name}""? Las cartas siguen en tu colección."
+DECK_ADD,Ativar passiva,Activate passive,Activar pasiva
+DECK_REMOVE,Desativar passiva,Deactivate passive,Desactivar pasiva
+MERCHANT_TITLE,Mercador,Merchant,Mercader
+MERCHANT_PROMPT,Falar com o mercador,Talk to the merchant,Hablar con el mercader
+MERCHANT_TAB_BUY,Comprar,Buy,Comprar
+MERCHANT_BUY,Comprar,Buy,Comprar
+MERCHANT_MISSING,Faltam {count} olivas. Você ganha olivas nas masmorras.,You need {count} more olives. Earn olives in the dungeons.,Faltan {count} olivas. Ganas olivas en las mazmorras.
+MONUMENT_TITLE,Monumento,Monument,Monumento
+MONUMENT_PROMPT,Ver o monumento,View the monument,Ver el monumento
+MONUMENT_STATS,Estatísticas,Statistics,Estadísticas
+MONUMENT_ACHIEVEMENTS,Conquistas,Achievements,Logros
+MONUMENT_COUNT,{count} de {total},{count} of {total},{count} de {total}
+MONUMENT_DONE,Conquistada,Unlocked,Conseguido
+MONUMENT_RUNS,Partidas,Runs,Partidas
+MONUMENT_VICTORIES,Vitórias,Victories,Victorias
+MONUMENT_BEST_WAVE,Maior wave,Highest wave,Mayor oleada
+MONUMENT_BEST_LEVEL,Maior nível,Highest level,Mayor nivel
+MONUMENT_KILLS,Monstros derrotados,Monsters defeated,Monstruos derrotados
+MONUMENT_BEST_KILLS,Recorde em uma partida,Most in one run,Récord en una partida
+MONUMENT_DAMAGE,Dano causado,Damage dealt,Daño causado
+MONUMENT_TIME,Tempo nas masmorras,Time in dungeons,Tiempo en mazmorras
+MONUMENT_COINS,Olivas ganhas,Olives earned,Olivas ganadas
+MONUMENT_CARDS,Cartas na coleção,Cards owned,Cartas en la colección
+MONUMENT_KILLS_OF,Abates: {enemy},Kills: {enemy},Bajas: {enemy}
+PORTAL_TITLE,Masmorras,Dungeons,Mazmorras
+PORTAL_PROMPT,Entrar no portal,Enter the portal,Entrar en el portal
+PORTAL_START,Partir,Set out,Partir
+PORTAL_DECK,Deck: {name},Deck: {name},Mazo: {name}
+ACHIEVEMENT_NOTICE,Conquista: {name} (+{coins} olivas),Achievement: {name} (+{coins} olives),Logro: {name} (+{coins} olivas)
+NPC_MERCHANT_1,"Equipamento simples, preço justo!","Simple gear, fair prices!","¡Equipo sencillo, precio justo!"
+NPC_MERCHANT_3,As peças boas mesmo estão lá nas masmorras.,The truly good gear is down in the dungeons.,Las piezas buenas de verdad están en las mazmorras.
+NPC_LIBRARIAN_3,Você pode guardar até seis decks aqui.,You can keep up to six decks here.,Puedes guardar hasta seis mazos aquí.
+ACH_BOSS_CARD_1_NAME,Troféu raro,Rare trophy,Trofeo raro
+ACH_BOSS_CARD_1_DESC,Consiga uma carta exclusiva de boss.,Get a boss-exclusive card.,Consigue una carta exclusiva de un jefe.
+ACH_BOSS_CARDS_6_NAME,Três coroas,Three crowns,Tres coronas
+ACH_BOSS_CARDS_6_DESC,Consiga as seis cartas exclusivas dos bosses.,Get all six boss-exclusive cards.,Consigue las seis cartas exclusivas de los jefes.
+BOSS_GUARDIAN_NAME,Guardião Partido,Broken Guardian,Guardián Quebrado
+BOSS_GUARDIAN_EPITHET,A última estátua de Oliven ainda cumpre seu dever,Oliven's last statue still keeps its vow,La última estatua de Oliven aún cumple su deber
+BOSS_STAG_NAME,Cervo Oco,Hollow Stag,Ciervo Hueco
+BOSS_STAG_EPITHET,A mata lembra de tudo o que perdeu,The grove remembers all it has lost,El bosque recuerda todo lo que perdió
+BOSS_KING_NAME,Rei das Cinzas,King of Ashes,Rey de las Cenizas
+BOSS_KING_EPITHET,Queimou o próprio reino para não perdê-lo,He burned his own realm rather than lose it,Quemó su propio reino para no perderlo
+BOSS_PHASE,Fase {number},Phase {number},Fase {number}
+CARD_STONE_SKIN_NAME,Pele de Pedra,Stone Skin,Piel de Piedra
+CARD_GUARDIAN_FIST_NAME,Punho do Guardião,Guardian's Fist,Puño del Guardián
+CARD_HUNGRY_ROOTS_NAME,Raízes Famintas,Hungry Roots,Raíces Hambrientas
+CARD_SPIRIT_STAG_NAME,Cervo Espectral,Spectral Stag,Ciervo Espectral
+CARD_METEOR_RAIN_NAME,Chuva de Meteoros,Meteor Rain,Lluvia de Meteoros
+CARD_EMBER_HEART_NAME,Coração em Brasa,Ember Heart,Corazón en Brasa
+WEAPON_GUARDIAN_FIST_DESC,Esmaga o chão em volta e atordoa os monstros.,Smashes the ground around you and stuns monsters.,Aplasta el suelo alrededor y aturde a los monstruos.
+WEAPON_HUNGRY_ROOTS_DESC,Raízes prendem uma área: ferem e deixam os monstros na metade da velocidade.,"Roots seize an area, hurting monsters and halving their speed.",Las raíces atrapan un área: hieren y reducen a la mitad la velocidad de los monstruos.
+WEAPON_SPIRIT_STAG_DESC,Um espírito dispara em linha reta e atravessa tudo.,A spirit charges in a straight line through everything.,Un espíritu embiste en línea recta y lo atraviesa todo.
+WEAPON_METEOR_RAIN_DESC,Meteoros caem sobre monstros próximos.,Meteors fall on nearby monsters.,Caen meteoros sobre los monstruos cercanos.
+WEAPON_EMBER_HEART_DESC,Monstros derrotados explodem e ferem os que estão perto.,Defeated monsters explode and hurt those nearby.,Los monstruos derrotados explotan y hieren a los que están cerca.
+STAT_DAMAGE_REDUCTION,Dano recebido a menos,Less damage taken,Reducción del daño recibido
+CARD_SOURCE,Só cai do {boss} ({arena}): {chance}% por vitória.,Only drops from the {boss} ({arena}): {chance}% per victory.,Solo cae de {boss} ({arena}): {chance}% por victoria.
+TILE_BOSS,Só do boss,Boss only,Solo del jefe
+LIBRARY_BOSS,Derrote o boss para conseguir,Defeat the boss to get it,Derrota al jefe para conseguirla
+DROP_CHANCE,{chance}% de chance,{chance}% chance,{chance}% de probabilidad
+DROP_OWNED,Já é sua,Owned,Ya es tuya
+LOOT_NEW,Nova!,New!,¡Nueva!
+LOOT_DUPLICATE,Repetida: +{coins},Duplicate: +{coins},Repetida: +{coins}
+LOOT_FOUND,O boss deixou cartas exclusivas,The boss left exclusive cards,El jefe dejó cartas exclusivas
+RUN_ACHIEVEMENTS,Conquistas: {names} (+{coins} olivas),Achievements: {names} (+{coins} olives),Logros: {names} (+{coins} olivas)
+PORTAL_START_BOSS,Direto ao boss,Straight to boss,Directo al jefe
+ITEM_HELMET_1_NAME,Capuz de Couro,Leather Hood,Capucha de Cuero
+ITEM_HELMET_2_NAME,Elmo de Ferro,Iron Helm,Yelmo de Hierro
+ITEM_HELMET_3_NAME,Elmo Real,Royal Helm,Yelmo Real
+ITEM_ARMOR_1_NAME,Gibão de Couro,Leather Jerkin,Jubón de Cuero
+ITEM_ARMOR_2_NAME,Cota de Ferro,Iron Mail,Cota de Hierro
+ITEM_ARMOR_3_NAME,Armadura Real,Royal Plate,Armadura Real
+ITEM_GLOVES_1_NAME,Luvas de Couro,Leather Gloves,Guantes de Cuero
+ITEM_GLOVES_2_NAME,Manoplas de Ferro,Iron Gauntlets,Guanteletes de Hierro
+ITEM_GLOVES_3_NAME,Manoplas Reais,Royal Gauntlets,Guanteletes Reales
+ITEM_BOOTS_1_NAME,Botas de Couro,Leather Boots,Botas de Cuero
+ITEM_BOOTS_2_NAME,Grevas de Ferro,Iron Greaves,Grebas de Hierro
+ITEM_BOOTS_3_NAME,Grevas Reais,Royal Greaves,Grebas Reales
+ITEM_BELT_1_NAME,Cinto de Couro,Leather Belt,Cinturón de Cuero
+ITEM_BELT_2_NAME,Cinturão de Ferro,Iron Girdle,Cinturón de Hierro
+ITEM_BELT_3_NAME,Cinturão Real,Royal Girdle,Cinturón Real
+ITEM_AMULET_1_NAME,Amuleto de Oliva,Olive Amulet,Amuleto de Oliva
+ITEM_AMULET_2_NAME,Amuleto de Safira,Sapphire Amulet,Amuleto de Zafiro
+ITEM_AMULET_3_NAME,Amuleto de Ametista,Amethyst Amulet,Amuleto de Amatista
+ITEM_RING_1_NAME,Anel de Oliva,Olive Ring,Anillo de Oliva
+ITEM_RING_2_NAME,Anel de Safira,Sapphire Ring,Anillo de Zafiro
+ITEM_RING_3_NAME,Anel de Ametista,Amethyst Ring,Anillo de Amatista
+ITEM_SWORD_1_NAME,Espada Gasta,Worn Sword,Espada Gastada
+ITEM_SWORD_2_NAME,Espada de Oliven,Sword of Oliven,Espada de Oliven
+ITEM_SWORD_3_NAME,Lâmina Real,Royal Blade,Hoja Real
+ITEM_MACE_1_NAME,Maça Gasta,Worn Mace,Maza Gastada
+ITEM_MACE_2_NAME,Maça de Oliven,Mace of Oliven,Maza de Oliven
+ITEM_MACE_3_NAME,Maça Real,Royal Mace,Maza Real
+ITEM_STAFF_1_NAME,Cajado Seco,Dry Staff,Bastón Seco
+ITEM_STAFF_2_NAME,Cajado de Oliven,Staff of Oliven,Bastón de Oliven
+ITEM_STAFF_3_NAME,Cajado Ancestral,Ancient Staff,Bastón Ancestral
+ITEM_WAND_1_NAME,Varinha Gasta,Worn Wand,Varita Gastada
+ITEM_WAND_2_NAME,Varinha de Oliven,Wand of Oliven,Varita de Oliven
+ITEM_WAND_3_NAME,Varinha Estelar,Star Wand,Varita Estelar
+ITEM_FISTS_1_NAME,Faixas Gastas,Worn Wraps,Vendas Gastadas
+ITEM_FISTS_2_NAME,Faixas de Oliven,Wraps of Oliven,Vendas de Oliven
+ITEM_FISTS_3_NAME,Faixas do Mestre,Master Wraps,Vendas del Maestro
+ITEM_VIGIL_HELMET_NAME,Elmo da Vigília,Vigil Helm,Yelmo de la Vigilia
+ITEM_VIGIL_ARMOR_NAME,Couraça da Vigília,Vigil Cuirass,Coraza de la Vigilia
+ITEM_VIGIL_GLOVES_NAME,Manoplas da Vigília,Vigil Gauntlets,Guanteletes de la Vigilia
+ITEM_VIGIL_BOOTS_NAME,Grevas da Vigília,Vigil Greaves,Grebas de la Vigilia
+SET_VIGIL_2,+15% de vida máxima,+15% maximum health,+15% de vida máxima
+SET_VIGIL_3,+20% de defesa,+20% armor,+20% de defensa
+SET_VIGIL_4,Um guardião espiritual acompanha e protege você,A spirit guardian follows and protects you,Un guardián espiritual te acompaña y te protege
+SET_VIGIL_NAME,Vigília de Oliven,Vigil of Oliven,Vigilia de Oliven
+ITEM_STAG_HELMET_NAME,Galhada do Cervo,Stag Antlers,Cornamenta del Ciervo
+ITEM_STAG_ARMOR_NAME,Manto do Cervo,Stag Mantle,Manto del Ciervo
+ITEM_STAG_GLOVES_NAME,Garras do Cervo,Stag Claws,Garras del Ciervo
+ITEM_STAG_BOOTS_NAME,Cascos do Cervo,Stag Hooves,Pezuñas del Ciervo
+SET_STAG_2,+8% de velocidade de movimento,+8% movement speed,+8% de velocidad de movimiento
+SET_STAG_3,+15% de velocidade de ataque,+15% attack speed,+15% de velocidad de ataque
+SET_STAG_4,Um cervo espectral investe contra os monstros,A spectral stag charges at monsters,Un ciervo espectral embiste a los monstruos
+SET_STAG_NAME,Pele do Cervo,Stag Hide,Piel del Ciervo
+ITEM_ASH_HELMET_NAME,Coroa das Cinzas,Ashen Crown,Corona de las Cenizas
+ITEM_ASH_ARMOR_NAME,Fornalha das Cinzas,Ashen Furnace,Horno de las Cenizas
+ITEM_ASH_GLOVES_NAME,Punhos das Cinzas,Ashen Fists,Puños de las Cenizas
+ITEM_ASH_BOOTS_NAME,Passos das Cinzas,Ashen Steps,Pasos de las Cenizas
+SET_ASH_2,+12% de dano físico e mágico,+12% physical and magic damage,+12% de daño físico y mágico
+SET_ASH_3,+8% de chance de crítico,+8% critical chance,+8% de probabilidad de crítico
+SET_ASH_4,Monstros derrotados explodem em chamas,Defeated monsters burst into flames,Los monstruos derrotados estallan en llamas
+SET_ASH_NAME,Herança das Cinzas,Ashen Legacy,Herencia de las Cenizas
+ENCHANT_FLAME_NAME,Brasas,Embers,Brasas
+ENCHANT_FLAME_DESC,monstros derrotados explodem.,defeated monsters explode.,los monstruos derrotados explotan.
+ENCHANT_FROST_NAME,Geada,Frost,Escarcha
+ENCHANT_FROST_DESC,ondas de frio ferem e atrasam os monstros.,waves of cold hurt and slow monsters.,ondas de frío hieren y ralentizan a los monstruos.
+ENCHANT_THORNS_NAME,Espinhos,Thorns,Espinas
+ENCHANT_THORNS_DESC,devolve 80% do dano de contato.,returns 80% of contact damage.,devuelve el 80% del daño de contacto.
+ENCHANT_AEGIS_NAME,Égide,Aegis,Égida
+ENCHANT_AEGIS_DESC,uma barreira absorve um golpe a cada 12 segundos.,a barrier absorbs one hit every 12 seconds.,una barrera absorbe un golpe cada 12 segundos.
+ENCHANT_PHOENIX_NAME,Fênix,Phoenix,Fénix
+ENCHANT_PHOENIX_DESC,"volta à vida uma vez por partida, com metade da vida.",revive once per run with half health.,"vuelves a la vida una vez por partida, con la mitad de la vida."
+ENCHANT_FORTUNE_NAME,Fortuna,Fortune,Fortuna
+ENCHANT_FORTUNE_DESC,+25% de sorte e +25% de olivas.,+25% luck and +25% olives.,+25% de suerte y +25% de olivas.
+OBJECTIVE_EXTERMINATE_NAME,Extermínio,Extermination,Exterminio
+OBJECTIVE_EXTERMINATE_DESC,Derrote todos os monstros.,Defeat every monster.,Derrota a todos los monstruos.
+OBJECTIVE_SURVIVE_NAME,Sobrevivência,Survival,Supervivencia
+OBJECTIVE_SURVIVE_DESC,Aguente até o tempo acabar.,Hold out until time runs out.,Aguanta hasta que se acabe el tiempo.
+OBJECTIVE_HUNT_NAME,Caçada,Hunt,Cacería
+OBJECTIVE_HUNT_DESC,Encontre e derrote a elite.,Find and defeat the elite.,Encuentra y derrota al élite.
+OBJECTIVE_PROTECT_NAME,Proteção,Protection,Protección
+OBJECTIVE_PROTECT_DESC,Não deixe destruírem o cristal.,Do not let them destroy the crystal.,No dejes que destruyan el cristal.
+OBJECTIVE_PURIFY_NAME,Purificação,Purification,Purificación
+OBJECTIVE_PURIFY_DESC,Fique nas áreas marcadas até limpá-las.,Stand in the marked areas until they are clean.,Quédate en las áreas marcadas hasta limpiarlas.
+OBJECTIVE_TREASURE_NAME,Tesouro,Treasure,Tesoro
+OBJECTIVE_TREASURE_DESC,Pegue os baús antes que desapareçam.,Grab the chests before they vanish.,Toma los cofres antes de que desaparezcan.
+OBJECTIVE_AMBUSH_NAME,Emboscada,Ambush,Emboscada
+OBJECTIVE_AMBUSH_DESC,Monstros velozes cercam você!,Fast monsters surround you!,¡Monstruos veloces te rodean!
+OBJECTIVE_CURSE_NAME,Maldição,Curse,Maldición
+OBJECTIVE_CURSE_DESC,Vença com um atributo enfraquecido.,Win with one attribute weakened.,Gana con un atributo debilitado.
+OBJECTIVE_MINIBOSS_NAME,Miniboss,Miniboss,Minijefe
+OBJECTIVE_MINIBOSS_DESC,Um carrasco bloqueia o caminho.,An executioner blocks the way.,Un verdugo bloquea el camino.
+OBJECTIVE_BOSS_NAME,Boss,Boss,Jefe
+OBJECTIVE_BOSS_DESC,O guardião da masmorra desperta.,The dungeon guardian awakens.,El guardián de la mazmorra despierta.
+BOSS_BRUTE_RUINS_NAME,Carrasco das Ruínas,Executioner of the Ruins,Verdugo de las Ruinas
+BOSS_BRUTE_RUINS_EPITHET,Ninguém passa sem pagar,No one passes without paying,Nadie pasa sin pagar
+BOSS_BRUTE_GROVE_NAME,Carrasco do Olival,Executioner of the Grove,Verdugo del Olivar
+BOSS_BRUTE_GROVE_EPITHET,Ninguém passa sem pagar,No one passes without paying,Nadie pasa sin pagar
+BOSS_BRUTE_ASH_NAME,Carrasco das Cinzas,Executioner of the Ashes,Verdugo de las Cenizas
+BOSS_BRUTE_ASH_EPITHET,Ninguém passa sem pagar,No one passes without paying,Nadie pasa sin pagar
+ACH_FIRST_RARE_NAME,Bolsos cheios,Full Pockets,Bolsillos llenos
+ACH_FIRST_RARE_DESC,Encontre 10 itens.,Find 10 items.,Encuentra 10 objetos.
+ACH_LEGENDARY_NAME,Lenda viva,Living Legend,Leyenda viva
+ACH_LEGENDARY_DESC,Encontre um item lendário ou mítico.,Find a legendary or mythic item.,Encuentra un objeto legendario o mítico.
+ACH_UPGRADE_10_NAME,Obra-prima,Masterpiece,Obra maestra
+ACH_UPGRADE_10_DESC,Leve um item até +10.,Upgrade an item to +10.,Lleva un objeto a +10.
+ACH_ELITE_25_NAME,Caça-elites,Elite Hunter,Cazaélites
+ACH_ELITE_25_DESC,Derrote 25 elites.,Defeat 25 elites.,Derrota a 25 élites.
+ACH_DUNGEON_10_NAME,Fundo da masmorra,Deep Delver,Fondo de la mazmorra
+ACH_DUNGEON_10_DESC,Termine uma partida em masmorra de nível 10.,Finish a run in a level 10 dungeon.,Termina una partida en una mazmorra de nivel 10.
+ACH_LEVEL_15_DESC,Chegue ao nível 15.,Reach level 15.,Llega al nivel 15.
+SKILL_ITEM,Efeito de equipamento,Equipment effect,Efecto de equipo
+SLOT_HELMET,elmo,helmet,yelmo
+SLOT_ARMOR,armadura,armor,armadura
+SLOT_GLOVES,luvas,gloves,guantes
+SLOT_WEAPON,arma,weapon,arma
+SLOT_AMULET,amuleto,amulet,amuleto
+SLOT_BOOTS,botas,boots,botas
+SLOT_RING,anel,ring,anillo
+SLOT_BELT,cinto,belt,cinturón
+ITEM_COMMON,Comum,Common,Común
+ITEM_UNCOMMON,Incomum,Uncommon,Poco común
+ITEM_RARE,Raro,Rare,Raro
+ITEM_EPIC,Épico,Epic,Épico
+ITEM_LEGENDARY,Lendário,Legendary,Legendario
+ITEM_MYTHIC,Mítico,Mythic,Mítico
+ITEM_KIND,"{rarity}, {slot}, nível {level}","{rarity}, {slot}, level {level}","{rarity}, {slot}, nivel {level}"
+STAT_POWER,Dano,Damage,Daño
+STAT_ARMOR,Defesa,Armor,Defensa
+STAT_EXPERIENCE_GAIN,Experiência ganha,Experience gained,Experiencia ganada
+STAT_LOOT_LUCK,Sorte com itens,Item luck,Suerte con objetos
+STAT_COIN_GAIN,Olivas ganhas,Olives gained,Olivas ganadas
+STAT_THORNS,Dano de contato devolvido,Contact damage returned,Daño de contacto devuelto
+MATERIAL_COINS,Olivas,Olives,Olivas
+MATERIAL_SCRAP,Sucata,Scrap,Chatarra
+MATERIAL_ESSENCE,Essência,Essence,Esencia
+MATERIAL_CORE,Núcleo,Core,Núcleo
+SET_TITLE,Conjunto {name} ({count}/4),{name} set ({count}/4),Conjunto {name} ({count}/4)
+SET_BONUS,{count} peças: {text},{count} pieces: {text},{count} piezas: {text}
+ITEM_EQUIP,Equipar,Equip,Equipar
+ITEM_UNEQUIP,Retirar,Unequip,Quitar
+ITEM_LOCK,Proteger,Lock,Proteger
+ITEM_UNLOCK,Desproteger,Unlock,Desproteger
+ITEM_WORN_TAG,em uso,worn,en uso
+CHARACTER_TITLE,Personagem,Character,Personaje
+CHARACTER_LEVEL,"{name}, {class}, nível {level} ({current}/{required})","{name}, {class}, level {level} ({current}/{required})","{name}, {class}, nivel {level} ({current}/{required})"
+CHARACTER_BUTTON,Personagem,Character,Personaje
+BAG_TITLE,Inventário,Inventory,Inventario
+BAG_SORT,Ordenar,Sort,Ordenar
+BAG_EXPAND,+{count} espaços ({coins} olivas),+{count} slots ({coins} olives),+{count} espacios ({coins} olivas)
+STATS_TITLE,Atributos,Attributes,Atributos
+FORGE_TITLE,Ferreira,Blacksmith,Herrera
+FORGE_PROMPT,Falar com a ferreira,Talk to the blacksmith,Hablar con la herrera
+FORGE_UPGRADE,Aprimorar,Upgrade,Mejorar
+FORGE_RECYCLE,Reciclar,Recycle,Reciclar
+FORGE_REFORGE,Reforjar,Reforge,Reforjar
+FORGE_ENCHANT,Encantar,Enchant,Encantar
+FORGE_CRAFT,Fabricar,Craft,Fabricar
+FORGE_UPGRADE_HINT,Cada nível aumenta em 10% o atributo principal e em 4% os outros. Nunca falha.,Each level adds 10% to the main attribute and 4% to the others. It never fails.,Cada nivel aumenta un 10% el atributo principal y un 4% los demás. Nunca falla.
+FORGE_RECYCLE_HINT,Toque nos itens que quer destruir. Os equipados e protegidos não aparecem.,Tap the items you want to destroy. Worn and locked items are not shown.,Toca los objetos que quieras destruir. Los equipados y protegidos no aparecen.
+FORGE_REFORGE_HINT,"Escolha um atributo: ele será trocado por outro, sorteado.","Choose an attribute: it will be replaced by another, at random.","Elige un atributo: se cambiará por otro, al azar."
+FORGE_ENCHANT_HINT,Cada item aceita um encantamento. Um novo substitui o anterior.,Each item holds one enchantment. A new one replaces the old.,Cada objeto acepta un encantamiento. Uno nuevo reemplaza al anterior.
+FORGE_CRAFT_HINT,"Escolha a peça. Ela sai no seu nível, com atributos sorteados.","Choose the piece. It comes at your level, with random attributes.","Elige la pieza. Sale a tu nivel, con atributos al azar."
+FORGE_MARK,Marcar: {rarity},Mark: {rarity},Marcar: {rarity}
+FORGE_MARKED,{count} itens marcados. Você recebe:,{count} items marked. You receive:,{count} objetos marcados. Recibes:
+FORGE_MAXED,Este item já está em +10.,This item is already +10.,Este objeto ya está en +10.
+FORGE_USE_CORE,Usar um núcleo: épico ou melhor,Use a core: epic or better,Usar un núcleo: épico o mejor
+FORGE_CRAFT_PREVIEW,"Peça: {slot}. Nível {level}, raridade {rarity} ou melhor.","Piece: {slot}. Level {level}, {rarity} or better.","Pieza: {slot}. Nivel {level}, rareza {rarity} o mejor."
+FORGE_CRAFTED,Pronto: {name}. Está no seu inventário.,Done: {name}. It is in your inventory.,Listo: {name}. Está en tu inventario.
+FORGE_BAG_FULL,Seu inventário está cheio.,Your inventory is full.,Tu inventario está lleno.
+LEVEL_UP,Nível {level}!,Level {level}!,¡Nivel {level}!
+PHOENIX_REVIVED,A fênix trouxe você de volta!,The phoenix brought you back!,¡El fénix te trajo de vuelta!
+OBJECTIVE_LEFT,Restam {count},{count} left,Quedan {count}
+OBJECTIVE_TIME,Faltam {seconds} s,{seconds} s left,Faltan {seconds} s
+OBJECTIVE_HUNT,Siga a seta até a elite,Follow the arrow to the elite,Sigue la flecha hasta el élite
+OBJECTIVE_PROTECT,"Faltam {seconds} s, cristal em {health}%","{seconds} s left, crystal at {health}%","Faltan {seconds} s, cristal al {health}%"
+OBJECTIVE_PURIFY,{count} de {total} áreas limpas,{count} of {total} areas clean,{count} de {total} áreas limpias
+OBJECTIVE_TREASURE,"{count} de {total} baús, {seconds} s","{count} of {total} chests, {seconds} s","{count} de {total} cofres, {seconds} s"
+OBJECTIVE_BOSS,Desvie das áreas vermelhas,Dodge the red areas,Esquiva las áreas rojas
+OBJECTIVE_DONE,Objetivo cumprido!,Objective complete!,¡Objetivo cumplido!
+OBJECTIVE_FAILED,Objetivo perdido,Objective failed,Objetivo perdido
+CURSE_SPEED,Você está mais lento,You are slower,Eres más lento
+CURSE_ATTACK,Seus ataques estão mais lentos,Your attacks are slower,Tus ataques son más lentos
+CURSE_HEALTH,Sua vida máxima caiu,Your maximum health dropped,Tu vida máxima bajó
+CURSE_ARMOR,Sua defesa sumiu,Your armor is gone,Tu defensa desapareció
+CURSE_RANGE,Seu alcance encolheu,Your range shrank,Tu alcance se redujo
+ELITE_SWIFT,Veloz,Swift,Veloz
+ELITE_ARMORED,Blindado,Armored,Blindado
+ELITE_VOLATILE,Instável,Volatile,Inestable
+LOOT_CARD,Carta: {name},Card: {name},Carta: {name}
+LOOT_COPY,Cópia,Copy,Copia
+LOOT_NONE,Nada caiu desta vez.,Nothing dropped this time.,No cayó nada esta vez.
+LOOT_COUNT,{items} itens e {cards} cartas.,{items} items and {cards} cards.,{items} objetos y {cards} cartas.
+LOOT_NEW_CARDS,Cartas novas: {names}.,New cards: {names}.,Cartas nuevas: {names}.
+LOOT_RECYCLED,Inventário cheio: {count} itens viraram materiais.,Inventory full: {count} items became materials.,Inventario lleno: {count} objetos se volvieron materiales.
+RUN_EXPERIENCE,"+{amount} de experiência, nível {level}","+{amount} experience, level {level}","+{amount} de experiencia, nivel {level}"
+DECK_READY,{count} de {max} passivas ativas,{count} of {max} passives active,{count} de {max} pasivas activas
+DECK_EMPTY,Equipe pelo menos uma carta para jogar,Equip at least one card to play,Equipa al menos una carta para jugar
+DECK_OVERFULL,{count} cartas: o limite é {max},{count} cards: the limit is {max},{count} cartas: el límite es {max}
+TILE_LEVEL,Nv {level},Lv {level},Nv {level}
+CARD_UPGRADE,"Subir nível: {have}/{copies} cópias, {coins} olivas","Level up: {have}/{copies} copies, {coins} olives","Subir nivel: {have}/{copies} copias, {coins} olivas"
+DUNGEON_LEVEL,Nível {level},Level {level},Nivel {level}
+DUNGEON_NOTE,Itens de nível {low} a {high}. Cada wave vencida melhora a raridade. Liberado até o {limit}.,Items from level {low} to {high}. Each wave cleared improves rarity. Unlocked up to {limit}.,Objetos de nivel {low} a {high}. Cada oleada superada mejora la rareza. Disponible hasta el {limit}.
+MONUMENT_LEVEL,Nível do personagem,Character level,Nivel del personaje
+MONUMENT_BEST_DUNGEON,Masmorra mais funda,Deepest dungeon,Mazmorra más profunda
+MONUMENT_ITEMS,Itens encontrados,Items found,Objetos encontrados
+MONUMENT_LEGENDARIES,Lendários e míticos,Legendaries and mythics,Legendarios y míticos
+MONUMENT_BEST_UPGRADE,Maior aprimoramento,Highest upgrade,Mayor mejora
+MONUMENT_ELITES,Elites derrotadas,Elites defeated,Élites derrotados
+HUD_CLASS_LEVEL,"{class}, nível {level}","{class}, level {level}","{class}, nivel {level}"
+NPC_SMITH_1,Peça parada enferruja. Traga aqui que eu reciclo.,Idle gear rusts. Bring it here and I will recycle it.,"Pieza parada se oxida. Tráela, que yo la reciclo."
+NPC_SMITH_2,Aprimorar nunca falha na minha bigorna.,Upgrades never fail on my anvil.,Mejorar nunca falla en mi yunque.
+NPC_SMITH_3,Quatro peças do mesmo conjunto despertam algo antigo.,Four pieces of the same set awaken something ancient.,Cuatro piezas del mismo conjunto despiertan algo antiguo.
+NPC_MERCHANT_2,Não vai usar? Eu compro.,Not going to use it? I will buy it.,¿No lo vas a usar? Yo lo compro.
+NPC_LIBRARIAN_1,Aqui só guardo cartas. Cada uma no deck é uma passiva sua.,I only keep cards here. Each one in your deck is a passive.,Aquí solo guardo cartas. Cada una en el mazo es una pasiva tuya.
+NPC_LIBRARIAN_2,Cópias iguais deixam a carta mais forte.,Matching copies make a card stronger.,Las copias iguales hacen más fuerte la carta.
+CARD_UNLIMITED,"Continua subindo, sem nível máximo.","Keeps growing, with no maximum level.","Sigue subiendo, sin nivel máximo."
+RUN_SUMMARY,Masmorra {dungeon}  |  Wave {wave}  |  Tempo {time}  |  Abates {kills}  |  Dano {damage},Dungeon {dungeon}  |  Wave {wave}  |  Time {time}  |  Kills {kills}  |  Damage {damage},Mazmorra {dungeon}  |  Oleada {wave}  |  Tiempo {time}  |  Bajas {kills}  |  Daño {damage}
+LIBRARY_HINT,Cartas são passivas: as que estão no deck valem durante a partida toda. Elas caem dos monstros.,Cards are passives: the ones in your deck are active for the whole run. Monsters drop them.,Las cartas son pasivas: las que están en el mazo valen durante toda la partida. Caen de los monstruos.
+CARD_KIND,"Carta passiva: {category}, {rarity}","Passive card: {category}, {rarity}","Carta pasiva: {category}, {rarity}"
+CARD_BREAK,Quebrar: +{coins},Break: +{coins},Romper: +{coins}
+CARD_BREAK_CONFIRM,Quebrar,Break,Romper
+CARD_BREAK_QUESTION,Quebrar {card} por {count} olivas? Você perde a carta e o nível dela.,Break {card} for {count} olives? You lose the card and its level.,¿Romper {card} por {count} olivas? Pierdes la carta y su nivel.
+CARD_BREAK_DECKS,Ela também sai de: {decks}.,It also leaves: {decks}.,También sale de: {decks}.
+CARD_BREAK_EXCLUSIVE,Atenção: esta carta só cai do boss.,Careful: this card only drops from the boss.,Atención: esta carta solo cae del jefe.
+MERCHANT_TAB_SELL,Vender,Sell,Vender
+MERCHANT_SELL,Vender,Sell,Vender
+MERCHANT_BUY_HINT,Equipamentos simples para a sua classe. O estoque muda a cada partida; os melhores itens caem nas masmorras.,Simple gear for your class. Stock changes after every run; the best items drop in the dungeons.,Equipo sencillo para tu clase. Las existencias cambian en cada partida; los mejores objetos caen en las mazmorras.
+MERCHANT_SELL_HINT,Toque nos itens que quer vender. Os equipados e protegidos não aparecem.,Tap the items you want to sell. Worn and locked items are not shown.,Toca los objetos que quieras vender. Los equipados y protegidos no aparecen.
+MERCHANT_SOLD_OUT,Tudo vendido. O estoque volta depois da próxima partida.,Sold out. New stock arrives after your next run.,Todo vendido. Habrá más después de la próxima partida.
+MERCHANT_NOTHING,Seu inventário está vazio.,Your inventory is empty.,Tu inventario está vacío.
+MERCHANT_MARKED,Itens marcados: {count}. Você recebe:,Items marked: {count}. You receive:,Objetos marcados: {count}. Recibes:
+MERCHANT_COMPARE,Seus atributos com esta peça,Your stats with this piece,Tus atributos con esta pieza
+TUTORIAL_NEXT,Próximo,Next,Siguiente
+TUTORIAL_SKIP,Pular tutorial,Skip tutorial,Saltar tutorial
+TUTORIAL_FINISH,Começar,Start,Empezar
+TUTORIAL_PROGRESS,Feito: {count} de {total},Done: {count} of {total},Hecho: {count} de {total}
+TUTORIAL_REPLAY,Rever tutorial,Replay tutorial,Repetir tutorial
+TUTORIAL_QUESTION,Personagem criado! Quer um tour rápido pela vila para saber o que cada lugar faz?,Character created! Want a quick tour of the village to learn what each place does?,¡Personaje creado! ¿Quieres un recorrido rápido por la aldea para saber qué hace cada lugar?
+TUTORIAL_START,Fazer o tutorial,Take the tour,Hacer el tutorial
+TUTORIAL_LATER,Pular,Skip,Saltar
+TUTORIAL_WELCOME_TITLE,Boas-vindas a Oliven!,Welcome to Oliven!,¡Te damos la bienvenida a Oliven!
+TUTORIAL_WELCOME_TEXT,Eu sou a Caçadora. Em um minuto te mostro a vila e o que cada um faz aqui. Pode pular quando quiser.,I am the Huntress. In a minute I will show you the village and what everyone does. You can skip at any time.,Soy la Cazadora. En un minuto te muestro la aldea y lo que hace cada uno aquí. Puedes saltarlo cuando quieras.
+TUTORIAL_MOVE_TITLE,Andando por aí,Walking around,Dando una vuelta
+TUTORIAL_MOVE_TEXT,Use as teclas WASD ou as setas para andar.,Use WASD or the arrow keys to walk.,Usa las teclas WASD o las flechas para caminar.
+TUTORIAL_MOVE_TOUCH,Arraste o dedo em qualquer lugar da tela para andar.,Drag your finger anywhere on the screen to walk.,Arrastra el dedo en cualquier parte de la pantalla para caminar.
+TUTORIAL_PORTAL_TITLE,Masmorras,Dungeons,Mazmorras
+TUTORIAL_PORTAL_TEXT,O portal leva às masmorras: 10 waves com objetivos e um boss no fim. É onde caem os conjuntos de equipamento.,The portal leads to the dungeons: 10 waves with objectives and a boss at the end. Equipment sets drop there.,El portal lleva a las mazmorras: 10 oleadas con objetivos y un jefe al final. Ahí caen los conjuntos de equipo.
+TUTORIAL_HUNT_TITLE,Áreas de caça,Hunting grounds,Zonas de caza
+TUTORIAL_HUNT_TEXT,Comigo você sai para caçar: sem tempo nem waves. É o melhor lugar para subir de nível. Também dou as quests.,"With me you go hunting: no timer, no waves. It is the best place to level up. I also give quests.",Conmigo sales a cazar: sin tiempo ni oleadas. Es el mejor lugar para subir de nivel. También doy las misiones.
+TUTORIAL_LIBRARY_TITLE,Biblioteca de cartas,Card library,Biblioteca de cartas
+TUTORIAL_LIBRARY_TEXT,Cartas caem dos monstros e são passivas: as que estão no seu deck valem o tempo todo.,Cards drop from monsters and are passives: the ones in your deck are always active.,Las cartas caen de los monstruos y son pasivas: las que están en tu mazo valen todo el tiempo.
+TUTORIAL_MERCHANT_TITLE,Mercador,Merchant,Mercader
+TUTORIAL_MERCHANT_TEXT,Vende equipamentos simples e compra os que você não quer. As peças boas vêm dos monstros.,He sells simple gear and buys what you do not want. The good pieces come from monsters.,Vende equipo sencillo y compra el que no quieras. Las piezas buenas vienen de los monstruos.
+TUTORIAL_FORGE_TITLE,Ferreira,Blacksmith,Herrera
+TUTORIAL_FORGE_TEXT,"Aprimora, recicla, reforja, encanta e fabrica equipamentos com os materiais que você juntar.","She upgrades, recycles, reforges, enchants and crafts gear with the materials you gather.","Mejora, recicla, reforja, encanta y fabrica equipo con los materiales que reúnas."
+TUTORIAL_MONUMENT_TITLE,Monumento,Monument,Monumento
+TUTORIAL_MONUMENT_TEXT,Guarda suas conquistas e estatísticas. Cada conquista paga olivas.,It keeps your achievements and statistics. Each achievement pays olives.,Guarda tus logros y estadísticas. Cada logro paga olivas.
+TUTORIAL_CHARACTER_TITLE,Personagem,Character,Personaje
+TUTORIAL_CHARACTER_TEXT,Aqui você equipa o que encontrou e vê seus atributos.,Here you equip what you found and see your stats.,Aquí equipas lo que encontraste y ves tus atributos.
+TUTORIAL_JOURNAL_TITLE,Diário,Journal,Diario
+TUTORIAL_JOURNAL_TEXT,"Aqui ficam suas quests e o bestiário, com o que você sabe de cada monstro.","Your quests are here, and the bestiary, with what you know about each monster.","Aquí están tus misiones y el bestiario, con lo que sabes de cada monstruo."
+TUTORIAL_TALK_TITLE,Sua primeira quest,Your first quest,Tu primera misión
+TUTORIAL_TALK_TEXT,Siga a seta até mim e aperte E para conversar.,Follow the arrow to me and press E to talk.,Sigue la flecha hasta mí y pulsa E para hablar.
+TUTORIAL_TALK_TOUCH,Siga a seta até mim e toque no botão Sair para caçar.,Follow the arrow to me and tap the Go hunting button.,Sigue la flecha hasta mí y toca el botón Salir a cazar.
+TUTORIAL_ACCEPT_TITLE,Aceite a quest,Accept the quest,Acepta la misión
+TUTORIAL_ACCEPT_TEXT,"Toque em Quests e aceite ""A oliveira doente"".","Tap Quests and accept ""The sick olive tree"".","Toca Misiones y acepta ""El olivo enfermo""."
+TUTORIAL_DEPART_TITLE,Hora de caçar,Time to hunt,Hora de cazar
+TUTORIAL_DEPART_TEXT,"Fale comigo de novo e escolha Ir caçar, nos Arredores de Oliven.","Talk to me again and choose Go hunt, in the Oliven Outskirts.","Habla conmigo otra vez y elige Ir a cazar, en las Afueras de Oliven."
+TUTORIAL_KILL_TITLE,Combate,Combat,Combate
+TUTORIAL_KILL_TEXT,Você ataca sozinho. Chegue perto dos monstros e se mexa para não apanhar.,You attack automatically. Get close to the monsters and keep moving to avoid damage.,Atacas automáticamente. Acércate a los monstruos y muévete para que no te golpeen.
+TUTORIAL_LOOT_TITLE,Loot,Loot,Botín
+TUTORIAL_LOOT_TEXT,Alguém deixou uma peça cair ali. Passe por perto para recolher.,Someone dropped a piece over there. Walk by it to pick it up.,Alguien dejó caer una pieza ahí. Pasa cerca para recogerla.
+TUTORIAL_RETURN_TITLE,Agora é com você,It is up to you now,Ahora te toca a ti
+TUTORIAL_RETURN_TEXT,"Tudo o que ganhar fica salvo. As escadas levam a andares mais fortes. Para voltar à vila, use a placa do acampamento ou a Pausa, e equipe sua peça nova em Personagem.","Everything you earn is saved. Stairs lead to stronger floors. To return to the village, use the camp sign or Pause, then equip your new piece in Character.","Todo lo que ganes queda guardado. Las escaleras llevan a pisos más difíciles. Para volver a la aldea, usa el cartel del campamento o la Pausa, y equipa tu pieza nueva en Personaje."
+CATEGORY_MONSTER_DEMON,Demônio,Demon,Demonio
+CATEGORY_MONSTER_BEAST,Fera,Beast,Bestia
+CATEGORY_MONSTER_SLIME,Gosma,Slime,Baba
+CATEGORY_MONSTER_UNDEAD,Morto-vivo,Undead,No muerto
+CATEGORY_MONSTER_PLANT,Planta,Plant,Planta
+CATEGORY_MONSTER_CONSTRUCT,Construto,Construct,Constructo
+CATEGORY_MONSTER_MAGE,Bruxo,Witch,Brujo
+CATEGORY_MONSTER_ANCIENT,Lenda,Legend,Leyenda
+CARD_MONSTER_SLIME_GREEN,Alma: Gosma Verde,Soul: Green Slime,Alma: Baba Verde
+ENEMY_SLIME_GREEN_NAME,Gosma Verde,Green Slime,Baba Verde
+ENEMY_SLIME_GREEN_DESC,Lenta e teimosa.,Slow and stubborn.,Lenta y terca.
+CARD_MONSTER_COMMON,Alma: Chifrudo,Soul: Hornling,Alma: Cornudo
+CARD_MONSTER_RUNNER,Alma: Espinhoso,Soul: Spinetail,Alma: Espinoso
+CARD_MONSTER_RANGED,Alma: Vela-bruxa,Soul: Candlewitch,Alma: Vela Bruja
+CARD_MONSTER_TANK,Alma: Colosso,Soul: Colossus,Alma: Coloso
+CARD_MONSTER_HORNED_DIGGER,Alma: Chifrudo Escavador,Soul: Digging Hornling,Alma: Cornudo Excavador
+ENEMY_HORNED_DIGGER_NAME,Chifrudo Escavador,Digging Hornling,Cornudo Excavador
+ENEMY_HORNED_DIGGER_DESC,Guarda moedas nos túneis.,Hoards coins in the tunnels.,Guarda monedas en los túneles.
+CARD_MONSTER_HORNED_SHAMAN,Alma: Xamã Chifrudo,Soul: Hornling Shaman,Alma: Chamán Cornudo
+ENEMY_HORNED_SHAMAN_NAME,Xamã Chifrudo,Hornling Shaman,Chamán Cornudo
+ENEMY_HORNED_SHAMAN_DESC,Lança brasas de longe.,Hurls embers from afar.,Lanza brasas desde lejos.
+CARD_MONSTER_SPIDER_THORN,Alma: Aranha Espinhosa,Soul: Thorn Spider,Alma: Araña Espinosa
+ENEMY_SPIDER_THORN_NAME,Aranha Espinhosa,Thorn Spider,Araña Espinosa
+ENEMY_SPIDER_THORN_DESC,Corre em bando pela mata.,Hunts in packs.,Corre en grupo por el bosque.
+CARD_MONSTER_THORNLING,Alma: Espinheiro,Soul: Thornling,Alma: Zarzal
+ENEMY_THORNLING_NAME,Espinheiro,Thornling,Zarzal
+ENEMY_THORNLING_DESC,Um arbusto muito mal-humorado.,A very grumpy shrub.,Un arbusto de muy mal humor.
+CARD_MONSTER_RUNNER_THORN,Alma: Lagarto da Mata,Soul: Forest Lizard,Alma: Lagarto del Bosque
+ENEMY_RUNNER_THORN_NAME,Lagarto da Mata,Forest Lizard,Lagarto del Bosque
+ENEMY_RUNNER_THORN_DESC,Ataca pelos lados.,Strikes from the side.,Ataca por los lados.
+CARD_MONSTER_SKELETON,Alma: Esqueleto,Soul: Skeleton,Alma: Esqueleto
+ENEMY_SKELETON_NAME,Esqueleto,Skeleton,Esqueleto
+ENEMY_SKELETON_DESC,Ainda cumpre a última ordem.,Still following its last order.,Aún cumple su última orden.
+CARD_MONSTER_SKELETON_ARCHER,Alma: Arqueiro Ossudo,Soul: Bone Archer,Alma: Arquero Óseo
+ENEMY_SKELETON_ARCHER_NAME,Arqueiro Ossudo,Bone Archer,Arquero Óseo
+ENEMY_SKELETON_ARCHER_DESC,Mira melhor morto do que vivo.,Aims better dead than alive.,Apunta mejor muerto que vivo.
+CARD_MONSTER_GHOST,Alma: Assombração,Soul: Wraith,Alma: Espectro
+ENEMY_GHOST_NAME,Assombração,Wraith,Espectro
+ENEMY_GHOST_DESC,Atravessa a noite atrás de calor.,Roams the night for warmth.,Recorre la noche en busca de calor.
+CARD_MONSTER_COLOSSUS_IRON,Alma: Colosso de Ferro,Soul: Iron Colossus,Alma: Coloso de Hierro
+ENEMY_COLOSSUS_IRON_NAME,Colosso de Ferro,Iron Colossus,Coloso de Hierro
+ENEMY_COLOSSUS_IRON_DESC,Minério que aprendeu a andar.,Ore that learned to walk.,Mineral que aprendió a caminar.
+CARD_MONSTER_SPIDER_CRYSTAL,Alma: Aranha de Cristal,Soul: Crystal Spider,Alma: Araña de Cristal
+ENEMY_SPIDER_CRYSTAL_NAME,Aranha de Cristal,Crystal Spider,Araña de Cristal
+ENEMY_SPIDER_CRYSTAL_DESC,A carapaça corta como vidro.,Its shell cuts like glass.,Su caparazón corta como el vidrio.
+CARD_MONSTER_MINER,Alma: Minerador Perdido,Soul: Lost Miner,Alma: Minero Perdido
+ENEMY_MINER_NAME,Minerador Perdido,Lost Miner,Minero Perdido
+ENEMY_MINER_DESC,Não largou a vela.,Never let go of the candle.,Nunca soltó la vela.
+CARD_MONSTER_SLIME_TOXIC,Alma: Gosma Tóxica,Soul: Toxic Slime,Alma: Baba Tóxica
+ENEMY_SLIME_TOXIC_NAME,Gosma Tóxica,Toxic Slime,Baba Tóxica
+ENEMY_SLIME_TOXIC_DESC,Melhor não encostar.,Better not to touch it.,Mejor no tocarla.
+CARD_MONSTER_SPIDER_VENOM,Alma: Aranha Venenosa,Soul: Venom Spider,Alma: Araña Venenosa
+ENEMY_SPIDER_VENOM_NAME,Aranha Venenosa,Venom Spider,Araña Venenosa
+ENEMY_SPIDER_VENOM_DESC,Uma picada basta.,One bite is enough.,Una picadura basta.
+CARD_MONSTER_GHOST_SWAMP,Alma: Espírito do Brejo,Soul: Marsh Spirit,Alma: Espíritu del Pantano
+ENEMY_GHOST_SWAMP_NAME,Espírito do Brejo,Marsh Spirit,Espíritu del Pantano
+ENEMY_GHOST_SWAMP_DESC,Canta para quem se perde.,Sings to those who are lost.,Canta para quien se pierde.
+CARD_MONSTER_THORNLING_ROT,Alma: Espinheiro Podre,Soul: Rotten Thornling,Alma: Zarzal Podrido
+ENEMY_THORNLING_ROT_NAME,Espinheiro Podre,Rotten Thornling,Zarzal Podrido
+ENEMY_THORNLING_ROT_DESC,A corrupção chegou à raiz.,Corruption reached the root.,La corrupción llegó a la raíz.
+CARD_MONSTER_CRAB,Alma: Caranguejo de Rocha,Soul: Rock Crab,Alma: Cangrejo de Roca
+ENEMY_CRAB_NAME,Caranguejo de Rocha,Rock Crab,Cangrejo de Roca
+ENEMY_CRAB_DESC,"Anda de lado, mas chega.","Walks sideways, but it gets there.","Camina de lado, pero llega."
+CARD_MONSTER_SLIME_TIDE,Alma: Gosma da Maré,Soul: Tide Slime,Alma: Baba de la Marea
+ENEMY_SLIME_TIDE_NAME,Gosma da Maré,Tide Slime,Baba de la Marea
+ENEMY_SLIME_TIDE_DESC,Cospe água salgada com muita mira.,Spits salt water with great aim.,Escupe agua salada con muy buena puntería.
+CARD_MONSTER_SAILOR,Alma: Náufrago,Soul: Castaway,Alma: Náufrago
+ENEMY_SAILOR_NAME,Náufrago,Castaway,Náufrago
+ENEMY_SAILOR_DESC,Ainda espera o resgate.,Still waiting to be rescued.,Aún espera el rescate.
+CARD_MONSTER_SCORPION,Alma: Escorpião das Dunas,Soul: Dune Scorpion,Alma: Escorpión de las Dunas
+ENEMY_SCORPION_NAME,Escorpião das Dunas,Dune Scorpion,Escorpión de las Dunas
+ENEMY_SCORPION_DESC,O perigo vem de cima.,The danger comes from above.,El peligro viene de arriba.
+CARD_MONSTER_MUMMY,Alma: Múmia,Soul: Mummy,Alma: Momia
+ENEMY_MUMMY_NAME,Múmia,Mummy,Momia
+ENEMY_MUMMY_DESC,Dormia bem até você chegar.,Was sleeping fine until you came.,Dormía bien hasta que llegaste.
+CARD_MONSTER_CACTUS,Alma: Cacto Raivoso,Soul: Angry Cactus,Alma: Cactus Furioso
+ENEMY_CACTUS_NAME,Cacto Raivoso,Angry Cactus,Cactus Furioso
+ENEMY_CACTUS_DESC,Atira o que tem: espinhos.,Shoots what it has: thorns.,Dispara lo que tiene: espinas.
+CARD_MONSTER_COLOSSUS_SAND,Alma: Colosso de Areia,Soul: Sand Colossus,Alma: Coloso de Arena
+ENEMY_COLOSSUS_SAND_NAME,Colosso de Areia,Sand Colossus,Coloso de Arena
+ENEMY_COLOSSUS_SAND_DESC,Desmorona e volta a se erguer.,Falls apart and rises again.,Se derrumba y vuelve a levantarse.
+CARD_MONSTER_WOLF_FROST,Alma: Lobo do Gelo,Soul: Frost Wolf,Alma: Lobo de Hielo
+ENEMY_WOLF_FROST_NAME,Lobo do Gelo,Frost Wolf,Lobo de Hielo
+ENEMY_WOLF_FROST_DESC,A matilha já sentiu seu cheiro.,The pack already caught your scent.,La manada ya sintió tu olor.
+CARD_MONSTER_GHOST_FROST,Alma: Lamento Gelado,Soul: Frozen Wail,Alma: Lamento Helado
+ENEMY_GHOST_FROST_NAME,Lamento Gelado,Frozen Wail,Lamento Helado
+ENEMY_GHOST_FROST_DESC,O frio que sobrou de quem desistiu.,The cold left by those who gave up.,El frío que quedó de quienes se rindieron.
+CARD_MONSTER_IMP_FROST,Alma: Diabrete da Neve,Soul: Snow Imp,Alma: Diablillo de la Nieve
+ENEMY_IMP_FROST_NAME,Diabrete da Neve,Snow Imp,Diablillo de la Nieve
+ENEMY_IMP_FROST_DESC,Acha tudo muito engraçado.,Finds everything very funny.,Todo le parece muy gracioso.
+CARD_MONSTER_COLOSSUS_ICE,Alma: Colosso de Gelo,Soul: Ice Colossus,Alma: Coloso de Hielo
+ENEMY_COLOSSUS_ICE_NAME,Colosso de Gelo,Ice Colossus,Coloso de Hielo
+ENEMY_COLOSSUS_ICE_DESC,Uma geleira com opinião.,A glacier with an opinion.,Un glaciar con opinión.
+CARD_MONSTER_ACOLYTE,Alma: Acólito,Soul: Acolyte,Alma: Acólito
+ENEMY_ACOLYTE_NAME,Acólito,Acolyte,Acólito
+ENEMY_ACOLYTE_DESC,"Decorou o feitiço, não o aviso.","Memorized the spell, not the warning.","Memorizó el hechizo, no la advertencia."
+CARD_MONSTER_TOME,Alma: Tomo Faminto,Soul: Hungry Tome,Alma: Tomo Hambriento
+ENEMY_TOME_NAME,Tomo Faminto,Hungry Tome,Tomo Hambriento
+ENEMY_TOME_DESC,Livro que lê você.,A book that reads you.,Un libro que te lee a ti.
+CARD_MONSTER_GARGOYLE,Alma: Gárgula,Soul: Gargoyle,Alma: Gárgola
+ENEMY_GARGOYLE_NAME,Gárgula,Gargoyle,Gárgola
+ENEMY_GARGOYLE_DESC,Só é estátua quando convém.,Only a statue when it suits it.,Solo es estatua cuando le conviene.
+CARD_MONSTER_ARMOR_LIVING,Alma: Armadura Viva,Soul: Living Armor,Alma: Armadura Viviente
+ENEMY_ARMOR_LIVING_NAME,Armadura Viva,Living Armor,Armadura Viviente
+ENEMY_ARMOR_LIVING_DESC,Ninguém dentro. Já verificaram.,No one inside. They checked.,No hay nadie dentro. Ya lo comprobaron.
+CARD_MONSTER_IMP,Alma: Diabrete,Soul: Imp,Alma: Diablillo
+ENEMY_IMP_NAME,Diabrete,Imp,Diablillo
+ENEMY_IMP_DESC,"Pequeno, rápido e cruel.","Small, fast and cruel.","Pequeño, rápido y cruel."
+CARD_MONSTER_HORNED_INFERNAL,Alma: Chifrudo Infernal,Soul: Infernal Hornling,Alma: Cornudo Infernal
+ENEMY_HORNED_INFERNAL_NAME,Chifrudo Infernal,Infernal Hornling,Cornudo Infernal
+ENEMY_HORNED_INFERNAL_DESC,Nasceu dentro do fogo.,Born inside the fire.,Nació dentro del fuego.
+CARD_MONSTER_COLOSSUS_MAGMA,Alma: Colosso de Magma,Soul: Magma Colossus,Alma: Coloso de Magma
+ENEMY_COLOSSUS_MAGMA_NAME,Colosso de Magma,Magma Colossus,Coloso de Magma
+ENEMY_COLOSSUS_MAGMA_DESC,Cada passo racha o chão.,Every step cracks the ground.,Cada paso agrieta el suelo.
+CARD_MONSTER_GHOST_ABYSS,Alma: Sombra Faminta,Soul: Hungry Shade,Alma: Sombra Hambrienta
+ENEMY_GHOST_ABYSS_NAME,Sombra Faminta,Hungry Shade,Sombra Hambrienta
+ENEMY_GHOST_ABYSS_DESC,Come o que sobra das almas.,Eats what is left of souls.,Come lo que queda de las almas.
+CARD_MONSTER_IMP_ABYSS,Alma: Diabrete do Vazio,Soul: Void Imp,Alma: Diablillo del Vacío
+ENEMY_IMP_ABYSS_NAME,Diabrete do Vazio,Void Imp,Diablillo del Vacío
+ENEMY_IMP_ABYSS_DESC,Cospe estrelas apagadas.,Spits dead stars.,Escupe estrellas apagadas.
+CARD_MONSTER_SLIME_VOID,Alma: Gosma do Vazio,Soul: Void Slime,Alma: Baba del Vacío
+ENEMY_SLIME_VOID_NAME,Gosma do Vazio,Void Slime,Baba del Vacío
+ENEMY_SLIME_VOID_DESC,Não tem fundo.,It has no bottom.,No tiene fondo.
+CARD_MONSTER_HOUND_ABYSS,Alma: Cão do Abismo,Soul: Abyss Hound,Alma: Sabueso del Abismo
+ENEMY_HOUND_ABYSS_NAME,Cão do Abismo,Abyss Hound,Sabueso del Abismo
+ENEMY_HOUND_ABYSS_DESC,Nunca caça sozinho.,Never hunts alone.,Nunca caza solo.
+CARD_MONSTER_SKELETON_ABYSS,Alma: Guarda do Abismo,Soul: Abyss Guard,Alma: Guardia del Abismo
+ENEMY_SKELETON_ABYSS_NAME,Guarda do Abismo,Abyss Guard,Guardia del Abismo
+ENEMY_SKELETON_ABYSS_DESC,Defende uma porta que não existe mais.,Guards a door that is gone.,Defiende una puerta que ya no existe.
+ITEM_UNIQUE_CROWN_NAME,Coroa do Rei Chifrudo,Hornling King's Crown,Corona del Rey Cornudo
+ITEM_UNIQUE_NATURE_NAME,Amuleto da Natureza,Amulet of Nature,Amuleto de la Naturaleza
+ITEM_UNIQUE_DEMON_NAME,Espada Demoníaca,Demonic Sword,Espada Demoníaca
+ITEM_UNIQUE_TITAN_NAME,Armadura Titânica,Titanic Armor,Armadura Titánica
+ITEM_UNIQUE_DRAGON_NAME,Runa do Dragão,Dragon Rune,Runa del Dragón
+ITEM_UNIQUE_STING_NAME,Garras da Rainha,Queen's Claws,Garras de la Reina
+ITEM_UNIQUE_SLIME_NAME,Cinto da Mãe Gosma,Slime Mother's Belt,Cinturón de la Madre Baba
+ITEM_UNIQUE_FROST_NAME,Botas do Inverno,Boots of Winter,Botas del Invierno
+ITEM_UNIQUE_ARCANE_NAME,Elmo do Arquimago,Archmage's Helm,Yelmo del Archimago
+CARD_SOUL_HARVEST_NAME,Colheita de Almas,Soul Harvest,Cosecha de Almas
+BOSS_HORNED_KING_NAME,Rei dos Chifrudos,Hornling King,Rey de los Cornudos
+BOSS_HORNED_KING_EPITHET,Cobra pedágio até de quem foge,He charges a toll even from those who flee,Cobra peaje hasta a quien huye
+BOSS_CORRUPTED_NAME,Oliven Corrompida,Corrupted Oliven,Oliven Corrompida
+BOSS_CORRUPTED_EPITHET,A primeira oliveira esqueceu o próprio nome,The first olive tree forgot its own name,El primer olivo olvidó su propio nombre
+BOSS_DEVOURER_NAME,Devorador de Almas,Soul Devourer,Devorador de Almas
+BOSS_DEVOURER_EPITHET,Nenhum túmulo o satisfaz,No grave is ever enough,Ninguna tumba lo satisface
+BOSS_TITAN_NAME,Colosso Ancestral,Ancestral Colossus,Coloso Ancestral
+BOSS_TITAN_EPITHET,A montanha se lembra dele,The mountain remembers him,La montaña se acuerda de él
+BOSS_DRAGON_NAME,Dragão das Cinzas,Ash Dragon,Dragón de las Cenizas
+BOSS_DRAGON_EPITHET,O último incêndio ainda respira,The last wildfire still breathes,El último incendio aún respira
+BOSS_SCORPION_QUEEN_NAME,Rainha Escorpião,Scorpion Queen,Reina Escorpión
+BOSS_SCORPION_QUEEN_EPITHET,As dunas inteiras são o trono dela,The whole desert is her throne,Todas las dunas son su trono
+BOSS_SLIME_MOTHER_NAME,Mãe das Gosmas,Mother of Slimes,Madre de las Babas
+BOSS_SLIME_MOTHER_EPITHET,Toda gosma volta para casa um dia,Every slime comes home one day,Toda baba vuelve a casa algún día
+BOSS_WINTER_LORD_NAME,Senhor do Inverno,Lord of Winter,Señor del Invierno
+BOSS_WINTER_LORD_EPITHET,"Onde ele pisa, a primavera desiste","Where he steps, spring gives up","Donde él pisa, la primavera se rinde"
+BOSS_ARCHMAGE_NAME,Arquimago Partido,Broken Archmage,Archimago Quebrado
+BOSS_ARCHMAGE_EPITHET,Estudou o Abismo até o Abismo responder,He studied the Abyss until it answered,Estudió el Abismo hasta que el Abismo respondió
+HUNT_MEADOW_SPECIALTY,Experiência inicial,Early experience,Experiencia inicial
+HUNT_MEADOW_NAME,Arredores de Oliven,Oliven Outskirts,Afueras de Oliven
+HUNT_MEADOW_DESC,Campos abertos em volta da vila. Bom lugar para começar.,Open fields around the village. A good place to start.,Campos abiertos alrededor de la aldea. Buen lugar para empezar.
+HUNT_CAVE_SPECIALTY,Olivas,Olives,Olivas
+HUNT_CAVE_NAME,Caverna dos Chifrudos,Hornling Cave,Cueva de los Cornudos
+HUNT_CAVE_DESC,Túneis cheios de moedas roubadas da vila.,Tunnels full of coins stolen from the village.,Túneles llenos de monedas robadas a la aldea.
+HUNT_THORNS_SPECIALTY,Materiais da ferreira,Smithing materials,Materiales de la herrera
+HUNT_THORNS_NAME,Floresta dos Espinhos,Thorn Forest,Bosque de las Espinas
+HUNT_THORNS_DESC,A mata fechou o caminho e não quer visitas.,The woods closed the path and want no visitors.,El bosque cerró el camino y no quiere visitas.
+HUNT_CEMETERY_SPECIALTY,"Essências, núcleos e cartas","Essences, cores and cards","Esencias, núcleos y cartas"
+HUNT_CEMETERY_NAME,Cemitério Abandonado,Abandoned Cemetery,Cementerio Abandonado
+HUNT_CEMETERY_DESC,Ninguém fechou os portões. Agora eles não deixam.,No one closed the gates. Now they will not allow it.,Nadie cerró las puertas. Ahora ellos no lo permiten.
+HUNT_MINE_SPECIALTY,Equipamentos,Equipment,Equipo
+HUNT_MINE_NAME,Mina dos Colossos,Colossus Mine,Mina de los Colosos
+HUNT_MINE_DESC,O minério ganhou pernas e voltou para casa.,The ore grew legs and came back home.,Al mineral le salieron piernas y volvió a casa.
+HUNT_SWAMP_SPECIALTY,Cartas de veneno e natureza,Poison and nature cards,Cartas de veneno y naturaleza
+HUNT_SWAMP_NAME,Pântano Corrompido,Corrupted Swamp,Pantano Corrompido
+HUNT_SWAMP_DESC,O veneno sobe do chão e tem cheiro de fruta.,Poison rises from the ground and smells like fruit.,El veneno sube del suelo y huele a fruta.
+HUNT_INFERNAL_SPECIALTY,Equipamentos lendários,Legendary equipment,Equipo legendario
+HUNT_INFERNAL_NAME,Território Infernal,Infernal Territory,Territorio Infernal
+HUNT_INFERNAL_DESC,O fogo daqui já foi uma cidade.,The fire here used to be a city.,Este fuego antes era una ciudad.
+HUNT_ABYSS_SPECIALTY,"Tudo melhor, para quem aguentar","Everything better, if you can take it","Todo mejor, para quien lo aguante"
+HUNT_ABYSS_NAME,Terras do Abismo,Abyss Lands,Tierras del Abismo
+HUNT_ABYSS_DESC,"Abaixo daqui, o mapa está em branco.","Below here, the map is blank.","Más abajo, el mapa está en blanco."
+HUNT_BEACH_SPECIALTY,Olivas e equipamentos iniciais,Olives and early gear,Olivas y equipo inicial
+HUNT_BEACH_NAME,Costa dos Naufrágios,Shipwreck Coast,Costa de los Naufragios
+HUNT_BEACH_DESC,A maré devolve tudo. Inclusive quem afundou.,The tide returns everything. Even those who sank.,La marea lo devuelve todo. Incluso a quien se hundió.
+HUNT_DESERT_SPECIALTY,Experiência,Experience,Experiencia
+HUNT_DESERT_NAME,Dunas da Rainha,Queen's Dunes,Dunas de la Reina
+HUNT_DESERT_DESC,O vento apaga as pegadas de quem não volta.,The wind erases the tracks of those who never return.,El viento borra las huellas de quien no vuelve.
+HUNT_FROST_SPECIALTY,"Essências, núcleos e equipamentos","Essences, cores and gear","Esencias, núcleos y equipo"
+HUNT_FROST_NAME,Picos do Inverno,Winter Peaks,Picos del Invierno
+HUNT_FROST_DESC,Lá em cima o frio também caça.,Up there the cold hunts too.,Allá arriba el frío también caza.
+HUNT_CITADEL_SPECIALTY,Cartas raras e épicas,Rare and epic cards,Cartas raras y épicas
+HUNT_CITADEL_NAME,Cidadela Partida,Shattered Citadel,Ciudadela Quebrada
+HUNT_CITADEL_DESC,A academia dos magos. As aulas não terminaram.,The mages' academy. Classes never ended.,La academia de los magos. Las clases no han terminado.
+RIFT_FURY_NAME,Fenda da Fúria,Rift of Fury,Grieta de la Furia
+RIFT_FURY_DESC,"Monstros muito rápidos, muita experiência.","Very fast monsters, lots of experience.","Monstruos muy rápidos, mucha experiencia."
+RIFT_GOLDEN_NAME,Fenda Dourada,Golden Rift,Grieta Dorada
+RIFT_GOLDEN_DESC,Quase todo monstro deixa olivas.,Almost every monster drops olives.,Casi todos los monstruos dejan olivas.
+RIFT_ARCANE_NAME,Fenda Arcana,Arcane Rift,Grieta Arcana
+RIFT_ARCANE_DESC,Cartas caem com muito mais frequência.,Cards drop far more often.,Las cartas caen con mucha más frecuencia.
+RIFT_TREASURE_NAME,Fenda do Tesouro,Treasure Rift,Grieta del Tesoro
+RIFT_TREASURE_DESC,"Mais equipamentos, e mais raros.","More gear, and rarer.","Más equipo, y más raro."
+RIFT_DARKNESS_NAME,Fenda da Escuridão,Rift of Darkness,Grieta de la Oscuridad
+RIFT_DARKNESS_DESC,Só a sua lanterna ilumina. Bom loot de tudo.,Only your lantern lights the way. Good loot of every kind.,Solo tu linterna ilumina. Buen botín de todo.
+RIFT_CHAOS_NAME,Fenda do Caos,Rift of Chaos,Grieta del Caos
+RIFT_CHAOS_DESC,Você ganha três habilidades sorteadas.,You gain three random skills.,Ganas tres habilidades al azar.
+QUEST_STORY_1_NAME,A oliveira doente,The sick olive tree,El olivo enfermo
+QUEST_STORY_1_DESC,A grande oliveira está secando. Vá até o último andar dos Arredores e veja de onde vem a corrupção.,The great olive tree is withering. Reach the last floor of the Outskirts and see where the corruption comes from.,El gran olivo se está secando. Ve al último piso de las Afueras y descubre de dónde viene la corrupción.
+QUEST_STORY_2_NAME,O batedor desaparecido,The missing scout,El explorador desaparecido
+QUEST_STORY_2_DESC,Mandei um batedor à Caverna dos Chifrudos e ele não voltou. Procure no segundo andar.,I sent a scout to the Hornling Cave and he never returned. Look on the second floor.,Envié a un explorador a la Cueva de los Cornudos y no volvió. Busca en el segundo piso.
+QUEST_STORY_3_NAME,O pedágio do Rei,The King's toll,El peaje del Rey
+QUEST_STORY_3_DESC,O batedor viu o Rei dos Chifrudos com uma raiz negra na mão. Derrube-o.,The scout saw the Hornling King holding a black root. Bring him down.,El explorador vio al Rey de los Cornudos con una raíz negra en la mano. Derríbalo.
+QUEST_STORY_4_ITEM,Seiva negra,Black sap,Savia negra
+QUEST_STORY_4_NAME,Seiva negra,Black sap,Savia negra
+QUEST_STORY_4_DESC,A raiz veio da Floresta dos Espinhos. Colha seiva dos Espinheiros para eu estudar.,The root came from the Thorn Forest. Gather sap from Thornlings so I can study it.,La raíz vino del Bosque de las Espinas. Recoge savia de los Zarzales para que yo la estudie.
+QUEST_STORY_5_NAME,Oliven Corrompida,Corrupted Oliven,Oliven Corrompida
+QUEST_STORY_5_DESC,"A seiva é da primeira oliveira. Ela não pode ser curada, só vencida. Isso abre o caminho para o Território Infernal.","The sap belongs to the first olive tree. It cannot be healed, only defeated. This opens the way to the Infernal Territory.","La savia es del primer olivo. No se puede curar, solo vencer. Eso abre el camino al Territorio Infernal."
+QUEST_STORY_6_NAME,O último incêndio,The last wildfire,El último incendio
+QUEST_STORY_6_DESC,"O Dragão das Cinzas guarda a passagem para o Abismo, de onde a corrupção nasce.","The Ash Dragon guards the passage to the Abyss, where the corruption is born.","El Dragón de las Cenizas guarda el paso al Abismo, donde nace la corrupción."
+QUEST_STORY_7_NAME,Abaixo do mapa,Below the map,Debajo del mapa
+QUEST_STORY_7_DESC,Desça até o quarto andar do Abismo. Alguém precisa saber o que existe lá.,Descend to the fourth floor of the Abyss. Someone must know what lies there.,Baja hasta el cuarto piso del Abismo. Alguien tiene que saber qué hay ahí.
+QUEST_ELITES_1_NAME,Caça aos raros,Rare game,Caza de raros
+QUEST_ELITES_1_DESC,"Elimine 5 monstros de elite, os grandes e coloridos. Vale em qualquer lugar.","Slay 5 elite monsters, the big colorful ones. Anywhere counts.","Elimina a 5 monstruos de élite, los grandes y coloridos. Vale en cualquier lugar."
+QUEST_ELITES_2_NAME,Troféus de caça,Hunting trophies,Trofeos de caza
+QUEST_ELITES_2_DESC,"Elimine 30 monstros de elite, em qualquer lugar.","Slay 30 elite monsters, anywhere.","Elimina a 30 monstruos de élite, en cualquier lugar."
+QUEST_RIFT_1_NAME,O outro lado,The other side,El otro lado
+QUEST_RIFT_1_DESC,Fendas se abrem perto de quem caça. Entre em uma e resista até o fim.,Rifts open near those who hunt. Enter one and hold out until the end.,Las grietas se abren cerca de quien caza. Entra en una y resiste hasta el final.
+QUEST_RIFT_5_NAME,Costureiro de fendas,Rift mender,Remendador de grietas
+QUEST_RIFT_5_DESC,Resista até o fim em 5 fendas.,Hold out until the end in 5 rifts.,Resiste hasta el final en 5 grietas.
+QUEST_MEADOW_KILL_NAME,Praga de chifres,Horn plague,Plaga de cuernos
+QUEST_MEADOW_KILL_DESC,Elimine 50 monstros: Chifrudo.,Slay 50 monsters: Hornling.,Elimina a 50 monstruos: Cornudo.
+QUEST_MEADOW_COLLECT_ITEM,Geleia verde,Green jelly,Gelatina verde
+QUEST_MEADOW_COLLECT_NAME,Geleia para a sopa,Jelly for the soup,Gelatina para la sopa
+QUEST_MEADOW_COLLECT_DESC,Recolha 15x Geleia verde. Caem de: Gosma Verde.,Gather 15x Green jelly. Dropped by: Green Slime.,Recoge 15x Gelatina verde. Caen de: Baba Verde.
+QUEST_BEACH_KILL_NAME,Resgate atrasado,Late rescue,Rescate tardío
+QUEST_BEACH_KILL_DESC,Elimine 80 monstros: Náufrago.,Slay 80 monsters: Castaway.,Elimina a 80 monstruos: Náufrago.
+QUEST_BEACH_COLLECT_ITEM,Pérola de caranguejo,Crab pearl,Perla de cangrejo
+QUEST_BEACH_COLLECT_NAME,Pérolas para a vila,Pearls for the village,Perlas para la aldea
+QUEST_BEACH_COLLECT_DESC,Recolha 12x Pérola de caranguejo. Caem de: Caranguejo de Rocha.,Gather 12x Crab pearl. Dropped by: Rock Crab.,Recoge 12x Perla de cangrejo. Caen de: Cangrejo de Roca.
+QUEST_CAVE_KILL_NAME,Cem Escavadores,A hundred Diggers,Cien Excavadores
+QUEST_CAVE_KILL_DESC,Elimine 100 monstros: Chifrudo Escavador.,Slay 100 monsters: Digging Hornling.,Elimina a 100 monstruos: Cornudo Excavador.
+QUEST_CAVE_COLLECT_ITEM,Brasa de xamã,Shaman ember,Brasa de chamán
+QUEST_CAVE_COLLECT_NAME,Brasas para a forja,Embers for the forge,Brasas para la forja
+QUEST_CAVE_COLLECT_DESC,Recolha 12x Brasa de xamã. Caem de: Xamã Chifrudo.,Gather 12x Shaman ember. Dropped by: Hornling Shaman.,Recoge 12x Brasa de chamán. Caen de: Chamán Cornudo.
+QUEST_THORNS_KILL_NAME,Teias no caminho,Webs on the path,Telarañas en el camino
+QUEST_THORNS_KILL_DESC,Elimine 120 monstros: Aranha Espinhosa.,Slay 120 monsters: Thorn Spider.,Elimina a 120 monstruos: Araña Espinosa.
+QUEST_THORNS_COLLECT_ITEM,Escama verde,Green scale,Escama verde
+QUEST_THORNS_COLLECT_NAME,Escamas de lagarto,Lizard scales,Escamas de lagarto
+QUEST_THORNS_COLLECT_DESC,Recolha 20x Escama verde. Caem de: Lagarto da Mata.,Gather 20x Green scale. Dropped by: Forest Lizard.,Recoge 20x Escama verde. Caen de: Lagarto del Bosque.
+QUEST_DESERT_KILL_NAME,Ferrões demais,Too many stingers,Demasiados aguijones
+QUEST_DESERT_KILL_DESC,Elimine 140 monstros: Escorpião das Dunas.,Slay 140 monsters: Dune Scorpion.,Elimina a 140 monstruos: Escorpión de las Dunas.
+QUEST_DESERT_COLLECT_ITEM,Âmbar da múmia,Mummy amber,Ámbar de momia
+QUEST_DESERT_COLLECT_NAME,Âmbar antigo,Ancient amber,Ámbar antiguo
+QUEST_DESERT_COLLECT_DESC,Recolha 18x Âmbar da múmia. Caem de: Múmia.,Gather 18x Mummy amber. Dropped by: Mummy.,Recoge 18x Ámbar de momia. Caen de: Momia.
+QUEST_CEMETERY_KILL_NAME,Descanso forçado,Forced rest,Descanso forzado
+QUEST_CEMETERY_KILL_DESC,Elimine 150 monstros: Esqueleto.,Slay 150 monsters: Skeleton.,Elimina a 150 monstruos: Esqueleto.
+QUEST_CEMETERY_COLLECT_ITEM,Eco de alma,Soul echo,Eco de alma
+QUEST_CEMETERY_COLLECT_NAME,Ecos na névoa,Echoes in the fog,Ecos en la niebla
+QUEST_CEMETERY_COLLECT_DESC,Recolha 20x Eco de alma. Caem de: Assombração.,Gather 20x Soul echo. Dropped by: Wraith.,Recoge 20x Eco de alma. Caen de: Espectro.
+QUEST_MINE_KILL_NAME,Voltem a ser minério,Back to ore,Vuelvan a ser mineral
+QUEST_MINE_KILL_DESC,Elimine 80 monstros: Colosso de Ferro.,Slay 80 monsters: Iron Colossus.,Elimina a 80 monstruos: Coloso de Hierro.
+QUEST_MINE_COLLECT_ITEM,Cristal vulcânico,Volcanic crystal,Cristal volcánico
+QUEST_MINE_COLLECT_NAME,Vinte cristais,Twenty crystals,Veinte cristales
+QUEST_MINE_COLLECT_DESC,Recolha 20x Cristal vulcânico. Caem de: Aranha de Cristal.,Gather 20x Volcanic crystal. Dropped by: Crystal Spider.,Recoge 20x Cristal volcánico. Caen de: Araña de Cristal.
+QUEST_SWAMP_KILL_NAME,Dreno do pântano,Draining the swamp,Drenaje del pantano
+QUEST_SWAMP_KILL_DESC,Elimine 150 monstros: Gosma Tóxica.,Slay 150 monsters: Toxic Slime.,Elimina a 150 monstruos: Baba Tóxica.
+QUEST_SWAMP_COLLECT_ITEM,Glândula de veneno,Venom gland,Glándula de veneno
+QUEST_SWAMP_COLLECT_NAME,Antídoto,Antidote,Antídoto
+QUEST_SWAMP_COLLECT_DESC,Recolha 25x Glândula de veneno. Caem de: Aranha Venenosa.,Gather 25x Venom gland. Dropped by: Venom Spider.,Recoge 25x Glándula de veneno. Caen de: Araña Venenosa.
+QUEST_FROST_KILL_NAME,A matilha branca,The white pack,La manada blanca
+QUEST_FROST_KILL_DESC,Elimine 200 monstros: Lobo do Gelo.,Slay 200 monsters: Frost Wolf.,Elimina a 200 monstruos: Lobo de Hielo.
+QUEST_FROST_COLLECT_ITEM,Lágrima gelada,Frozen tear,Lágrima helada
+QUEST_FROST_COLLECT_NAME,Lágrimas que não derretem,Tears that never melt,Lágrimas que no se derriten
+QUEST_FROST_COLLECT_DESC,Recolha 24x Lágrima gelada. Caem de: Lamento Gelado.,Gather 24x Frozen tear. Dropped by: Frozen Wail.,Recoge 24x Lágrima helada. Caen de: Lamento Helado.
+QUEST_INFERNAL_KILL_NAME,Asas cortadas,Clipped wings,Alas cortadas
+QUEST_INFERNAL_KILL_DESC,Elimine 250 monstros: Diabrete.,Slay 250 monsters: Imp.,Elimina a 250 monstruos: Diablillo.
+QUEST_INFERNAL_COLLECT_ITEM,Chifre em brasa,Burning horn,Cuerno en brasas
+QUEST_INFERNAL_COLLECT_NAME,Chifres em brasa,Burning horns,Cuernos en brasas
+QUEST_INFERNAL_COLLECT_DESC,Recolha 30x Chifre em brasa. Caem de: Chifrudo Infernal.,Gather 30x Burning horn. Dropped by: Infernal Hornling.,Recoge 30x Cuerno en brasas. Caen de: Cornudo Infernal.
+QUEST_CITADEL_KILL_NAME,Estátuas demais,Too many statues,Demasiadas estatuas
+QUEST_CITADEL_KILL_DESC,Elimine 260 monstros: Gárgula.,Slay 260 monsters: Gargoyle.,Elimina a 260 monstruos: Gárgola.
+QUEST_CITADEL_COLLECT_ITEM,Selo arcano,Arcane seal,Sello arcano
+QUEST_CITADEL_COLLECT_NAME,Selos proibidos,Forbidden seals,Sellos prohibidos
+QUEST_CITADEL_COLLECT_DESC,Recolha 28x Selo arcano. Caem de: Acólito.,Gather 28x Arcane seal. Dropped by: Acolyte.,Recoge 28x Sello arcano. Caen de: Acólito.
+QUEST_ABYSS_KILL_NAME,Fome por fome,Hunger for hunger,Hambre por hambre
+QUEST_ABYSS_KILL_DESC,Elimine 300 monstros: Sombra Faminta.,Slay 300 monsters: Hungry Shade.,Elimina a 300 monstruos: Sombra Hambrienta.
+QUEST_ABYSS_COLLECT_ITEM,Presa do vazio,Void fang,Colmillo del vacío
+QUEST_ABYSS_COLLECT_NAME,Presas do vazio,Void fangs,Colmillos del vacío
+QUEST_ABYSS_COLLECT_DESC,Recolha 30x Presa do vazio. Caem de: Cão do Abismo.,Gather 30x Void fang. Dropped by: Abyss Hound.,Recoge 30x Colmillo del vacío. Caen de: Sabueso del Abismo.
+QUEST_CEMETERY_BOSS_NAME,O coveiro,The gravedigger,El sepulturero
+QUEST_CEMETERY_BOSS_DESC,Algo come as almas daqui. Faça barulho suficiente e ele virá.,Something eats the souls here. Make enough noise and it will come.,Algo se come las almas de aquí. Haz suficiente ruido y vendrá.
+QUEST_MINE_BOSS_NAME,A montanha acorda,The mountain wakes,La montaña despierta
+QUEST_MINE_BOSS_DESC,Os mineradores falam de um colosso mais velho que a mina.,The miners speak of a colossus older than the mine.,Los mineros hablan de un coloso más viejo que la mina.
+QUEST_DESERT_BOSS_NAME,A coroa das dunas,The crown of the dunes,La corona de las dunas
+QUEST_DESERT_BOSS_DESC,Os escorpiões obedecem a alguém. Elimine muitos e ela aparece.,The scorpions obey someone. Slay enough of them and she appears.,Los escorpiones obedecen a alguien. Elimina a muchos y ella aparecerá.
+QUEST_SWAMP_BOSS_NAME,Reunião de família,Family reunion,Reunión familiar
+QUEST_SWAMP_BOSS_DESC,"As gosmas do pântano têm mãe, e ela não gosta de caçadores.","The swamp slimes have a mother, and she dislikes hunters.","Las babas del pantano tienen madre, y no le gustan los cazadores."
+QUEST_FROST_BOSS_NAME,O fim do inverno,The end of winter,El fin del invierno
+QUEST_FROST_BOSS_DESC,"Enquanto ele estiver de pé, a neve não para.","As long as he stands, the snow will not stop.","Mientras él siga en pie, la nieve no parará."
+QUEST_CITADEL_BOSS_NAME,A última aula,The last lesson,La última clase
+QUEST_CITADEL_BOSS_DESC,O Arquimago abriu a porta para o Abismo. Feche-a.,The Archmage opened the door to the Abyss. Close it.,El Archimago abrió la puerta al Abismo. Ciérrala.
+ACH_FIRST_HUNT_NAME,Pé na estrada,On the road,En camino
+ACH_FIRST_HUNT_DESC,Volte de uma área de caça.,Return from a hunting ground.,Vuelve de una zona de caza.
+ACH_HUNT_5000_NAME,Vida de caçador,Hunter's life,Vida de cazador
+ACH_HUNT_5000_DESC,Elimine 5.000 monstros nas áreas de caça.,"Slay 5,000 monsters in hunting grounds.",Elimina a 5.000 monstruos en las zonas de caza.
+ACH_QUESTS_10_NAME,Palavra cumprida,Word kept,Palabra cumplida
+ACH_QUESTS_10_DESC,Conclua 10 quests.,Complete 10 quests.,Completa 10 misiones.
+ACH_RIFTS_10_NAME,Entre mundos,Between worlds,Entre mundos
+ACH_RIFTS_10_DESC,Resista até o fim em 10 fendas.,Hold out in 10 rifts.,Resiste hasta el final en 10 grietas.
+ACH_SOULS_5_NAME,Estudioso,Scholar,Estudioso
+ACH_SOULS_5_DESC,Consiga 5 cartas do bestiário.,Earn 5 bestiary cards.,Consigue 5 cartas del bestiario.
+ACH_LEVEL_50_NAME,Lenda de Oliven,Legend of Oliven,Leyenda de Oliven
+ACH_LEVEL_50_DESC,Alcance o nível 50.,Reach level 50.,Alcanza el nivel 50.
+WAVE_HAUNT_NAME,Assombração,Haunting,Aparición
+WAVE_BRAMBLE_NAME,Espinheiral,Bramble,Zarzas
+WAVE_INFERNO_NAME,Inferno,Inferno,Infierno
+HUNT_TITLE,Áreas de caça,Hunting grounds,Zonas de caza
+HUNT_SIGN,Caçadora,Huntress,Cazadora
+HUNT_PROMPT,Sair para caçar,Go hunting,Salir a cazar
+HUNT_QUESTS,Quests,Quests,Misiones
+HUNT_GO,Ir caçar,Go hunt,Ir a cazar
+HUNT_ROW,{name}  ({low} a {high}),{name}  ({low} to {high}),{name}  ({low} a {high})
+HUNT_SPECIALTY,Especialidade: {text},Specialty: {text},Especialidad: {text}
+HUNT_FLOOR,"Andar {floor}, monstros de nível {level}","Floor {floor}, level {level} monsters","Piso {floor}, monstruos de nivel {level}"
+HUNT_FLOOR_CHOICE,Andar {floor} de {total},Floor {floor} of {total},Piso {floor} de {total}
+HUNT_MONSTER_LEVEL,Monstros de nível {level}. Você está no {own}.,Level {level} monsters. You are level {own}.,Monstruos de nivel {level}. Tú estás en el {own}.
+HUNT_CLOSED,Fechado. Conclua a quest: {quest}.,Closed. Complete the quest: {quest}.,Cerrado. Completa la misión: {quest}.
+HUNT_BOSS_CHARGE,{name}: {count}/{total} abates,{name}: {count}/{total} kills,{name}: {count}/{total} bajas
+HUNT_BOSS_WAKING,O chão treme,The ground shakes,El suelo tiembla
+HUNT_BOSS_DEFEATED,{name} caiu,{name} has fallen,{name} ha caído
+HUNT_RIFT_OPENED,Uma fenda se abriu por perto,A rift opened nearby,Se abrió una grieta cerca
+HUNT_HUD_PLACE,"{name}, andar {floor}","{name}, floor {floor}","{name}, piso {floor}"
+HUNT_BAG,Inventário: {used}/{size},Inventory: {used}/{size},Inventario: {used}/{size}
+HUNT_BAG_FULL,Inventário cheio: itens viram materiais,Inventory full: items become materials,Inventario lleno: los objetos se vuelven materiales
+HUNT_PROMPT_EXIT,Voltar para a cidade,Return to town,Volver a la ciudad
+HUNT_PROMPT_DOWN,Descer (nível {level}),Descend (level {level}),Bajar (nivel {level})
+HUNT_PROMPT_UP,Subir,Go up,Subir
+HUNT_PROMPT_RIFT,Entrar: {rift},Enter: {rift},Entrar: {rift}
+HUNT_PROMPT_TALK,Conversar,Talk,Hablar
+HUNT_PROMPT_HELP,Ajudar,Help,Ayudar
+HUNT_FOUND,Encontrado!,Found!,¡Encontrado!
+HUNT_RETRY,Caçar de novo,Hunt again,Cazar de nuevo
+HUNT_SUMMARY,"{area}, andar {floor}  |  Tempo {time}  |  Abates {kills}  |  Dano {damage}","{area}, floor {floor}  |  Time {time}  |  Kills {kills}  |  Damage {damage}","{area}, piso {floor}  |  Tiempo {time}  |  Bajas {kills}  |  Daño {damage}"
+JOURNAL_TITLE,Diário,Journal,Diario
+JOURNAL_BUTTON,Diário,Journal,Diario
+JOURNAL_EMPTY,Nenhuma quest em andamento. Fale com a Caçadora na vila ou nos acampamentos.,No active quests. Talk to the Huntress in the village or at the camps.,Ninguna misión en curso. Habla con la Cazadora en la aldea o en los campamentos.
+BESTIARY_TAB,Bestiário,Bestiary,Bestiario
+QUESTS_TAB,Quests,Quests,Misiones
+QUEST_TITLE,Quests,Quests,Misiones
+QUEST_NONE,Nada por enquanto. Volte mais tarde ou suba de nível.,Nothing for now. Come back later or level up.,Nada por ahora. Vuelve más tarde o sube de nivel.
+QUEST_ACCEPT,Aceitar,Accept,Aceptar
+QUEST_CLAIM,Entregar,Turn in,Entregar
+QUEST_ABANDON,Desistir,Abandon,Abandonar
+QUEST_ACCEPTED,Quest aceita. Acompanhe no diário.,Quest accepted. Follow it in the journal.,Misión aceptada. Síguela en el diario.
+QUEST_CLAIMED,Concluída: {name},Completed: {name},Completada: {name}
+QUEST_ANYWHERE,Em qualquer lugar,Anywhere,En cualquier lugar
+QUEST_PLACE_FLOOR,"{area}, andar {floor}","{area}, floor {floor}","{area}, piso {floor}"
+QUEST_XP,{count} de experiência,{count} experience,{count} de experiencia
+QUEST_REWARD,Recompensa: {list},Reward: {list},Recompensa: {list}
+QUEST_REWARD_ITEM,{slot} épico(a),epic {slot},{slot} de rareza épica
+QUEST_TRACK,{name}: {count}/{total},{name}: {count}/{total},{name}: {count}/{total}
+QUEST_TRACK_DONE,{name}: pronta para entregar,{name}: ready to turn in,{name}: lista para entregar
+BESTIARY_UNKNOWN,Desconhecido,Unknown,Desconocido
+BESTIARY_KILLS,"{kind}, {count} / {next} eliminações","{kind}, {count} / {next} kills","{kind}, {count} / {next} bajas"
+BESTIARY_INFO,Informações do monstro,Monster information,Información del monstruo
+BESTIARY_LOOT,Tabela de loot,Loot table,Tabla de botín
+BESTIARY_CARD,Carta exclusiva,Exclusive card,Carta exclusiva
+BESTIARY_BONUS,+{bonus}% de dano contra ele,+{bonus}% damage against it,+{bonus}% de daño contra él
+BESTIARY_TITLE,Título de exterminador e +{bonus}% de dano,Slayer title and +{bonus}% damage,Título de exterminador y +{bonus}% de daño
+BESTIARY_STATS,"No nível 1: {health} de vida, {damage} de dano, {speed} de velocidade, {xp} de experiência","At level 1: {health} health, {damage} damage, {speed} speed, {xp} experience","En el nivel 1: {health} de vida, {damage} de daño, {speed} de velocidad, {xp} de experiencia"
+BESTIARY_PHYSICAL,Resiste a {value}% do dano físico,Resists {value}% physical damage,Resiste el {value}% del daño físico
+BESTIARY_MAGIC,Resiste a {value}% do dano mágico,Resists {value}% magic damage,Resiste el {value}% del daño mágico
+BESTIARY_PLACES,Vive em: {list},Lives in: {list},Vive en: {list}
+BESTIARY_DROPS,"{area}: equipamento {item}%, carta {card}%, material {material}%, olivas {coins}%","{area}: gear {item}%, card {card}%, material {material}%, olives {coins}%","{area}: equipo {item}%, carta {card}%, material {material}%, olivas {coins}%"
+BESTIARY_UNIQUE,Item exclusivo: {name} ({chance}%),Exclusive item: {name} ({chance}%),Objeto exclusivo: {name} ({chance}%)
+BESTIARY_USE_TITLE,Usar título,Use title,Usar título
+BESTIARY_DROP_TITLE,Tirar título,Remove title,Quitar título
+TITLE_SLAYER,Exterminador: {name},Slayer: {name},Exterminador: {name}
+CARD_MONSTER_SOURCE,Vem do bestiário: elimine {count}x {name}.,From the bestiary: slay {count}x {name}.,Viene del bestiario: elimina {count}x {name}.
+CARD_WORLD_SOURCE,Só cai do world boss {boss} ({arena}): {chance}% por vitória.,Only drops from the world boss {boss} ({arena}): {chance}% per win.,Solo cae del jefe mundial {boss} ({arena}): {chance}% por victoria.
+TILE_BESTIARY,Bestiário,Bestiary,Bestiario
+LIBRARY_BESTIARY,Estude o monstro para conseguir,Study the monster to get it,Estudia al monstruo para conseguirla
+NPC_HUNTRESS_1,As áreas de caça não têm hora para acabar. Volte quando quiser.,Hunting grounds never close. Come back whenever you like.,Las zonas de caza no tienen hora de cierre. Vuelve cuando quieras.
+NPC_HUNTRESS_2,"Quanto mais fundo o andar, melhor o loot.","The deeper the floor, the better the loot.","Cuanto más profundo el piso, mejor el botín."
+NPC_HUNTRESS_3,"Viu uma fenda? Entre rápido, ela não espera.","Saw a rift? Go in fast, it will not wait.","¿Viste una grieta? Entra rápido, no espera."
+MONUMENT_HUNTS,Caçadas,Hunts,Cacerías
+MONUMENT_HUNT_TIME,Tempo caçando,Time hunting,Tiempo cazando
+MONUMENT_QUESTS,Quests concluídas,Quests completed,Misiones completadas
+MONUMENT_RIFTS,Fendas vencidas,Rifts survived,Grietas superadas
+HUD_WAVE_TITLE,Wave {number}: {name},Wave {number}: {name},Oleada {number}: {name}
+LANGUAGE_LABEL,Idioma,Language,Idioma

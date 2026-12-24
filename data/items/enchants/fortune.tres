@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="EnchantDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/items/item_power.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/items/enchant_definition.gd" id="e4"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.25)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e2")
+stat = 15
+operation = 0
+curve = SubResource("r1")
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.25)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e2")
+stat = 16
+operation = 0
+curve = SubResource("r3")
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e3")
+effects = Array[ExtResource("e2")]([SubResource("r2"), SubResource("r4")])
+special = 0
+
+[resource]
+script = ExtResource("e4")
+sort_order = 5
+power = SubResource("r5")
+slots = Array[int]([6, 5, 7, 0, 2])
+id = &"fortune"
+name_key = &"ENCHANT_FORTUNE_NAME"
+description_key = &"ENCHANT_FORTUNE_DESC"

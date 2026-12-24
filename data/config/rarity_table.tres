@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="RarityTable" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/rarity_table.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+appear_weights = PackedFloat32Array(50, 35, 25, 10)
+colors = PackedColorArray(0.67, 0.74, 0.7, 1, 0.36, 0.68, 0.94, 1, 0.75, 0.5, 0.95, 1, 1, 0.72, 0.28, 1)

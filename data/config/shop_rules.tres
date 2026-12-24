@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ShopRules" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/items/shop_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+maximum_rarity = 1
+prices = Array[int]([25, 60])
+sell_values = Array[int]([4, 10, 25, 70, 200, 600])
+growth_per_level = 0.05

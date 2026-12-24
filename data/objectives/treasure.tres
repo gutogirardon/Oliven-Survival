@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ObjectiveDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/objectives/treasure.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/objective_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+kind = 5
+min_wave = 2
+weight = 0.9
+duration = 28.0
+count = 4
+horde = 0.6
+reward_rolls = 0
+color = Color(1, 0.8, 0.36, 1)
+icon = ExtResource("e1")
+id = &"treasure"
+name_key = &"OBJECTIVE_TREASURE_NAME"
+description_key = &"OBJECTIVE_TREASURE_DESC"

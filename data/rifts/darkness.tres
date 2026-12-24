@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RiftDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/rift_definition.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e2"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e2")
+coin_amount = 1
+items = 1.7
+cards = 2.5
+materials = 2.5
+experience = 1.3
+
+[resource]
+script = ExtResource("e1")
+color = Color(0.6, 0.5, 0.9, 1)
+loot = SubResource("s1")
+is_dark = true
+id = &"darkness"
+name_key = &"RIFT_DARKNESS_NAME"
+description_key = &"RIFT_DARKNESS_DESC"

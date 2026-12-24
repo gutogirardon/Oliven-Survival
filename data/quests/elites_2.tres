@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/gloves_2.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 109
+kind = 4
+is_story = false
+giver = &"village"
+count = 30
+min_level = 20
+reward_experience = 5000
+reward_materials = Dictionary[StringName, int]({&"coins": 500, &"essence": 10})
+required_quest = &"elites_1"
+reward_item = ExtResource("e2")
+id = &"elites_2"
+name_key = &"QUEST_ELITES_2_NAME"
+description_key = &"QUEST_ELITES_2_DESC"

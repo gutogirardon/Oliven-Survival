@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/run/arena/fading_obstacle.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shadow.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/village/tree.png" id="3"]
+
+[sub_resource type="CircleShape2D" id="s0"]
+radius = 17.0
+
+[node name="OliveTree" type="StaticBody2D"]
+script = ExtResource("1")
+collision_layer = 1
+collision_mask = 0
+cover = Rect2(-66, -176, 131, 150)
+
+[node name="Shadow" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(6, -6)
+scale = Vector2(1.17, 1.27)
+texture = ExtResource("2")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+position = Vector2(0, -87.4)
+scale = Vector2(0.52, 0.52)
+texture = ExtResource("3")
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -17.0)
+shape = SubResource("s0")

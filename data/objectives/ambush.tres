@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ObjectiveDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/objectives/ambush.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/objective_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+kind = 6
+min_wave = 3
+weight = 1.0
+duration = 0.0
+count = 0
+horde = 0.8
+reward_rolls = 2
+color = Color(0.78, 0.94, 0.45, 1)
+icon = ExtResource("e1")
+id = &"ambush"
+name_key = &"OBJECTIVE_AMBUSH_NAME"
+description_key = &"OBJECTIVE_AMBUSH_DESC"

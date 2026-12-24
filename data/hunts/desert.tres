@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="HuntAreaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/hunt_area_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/enemies/scorpion.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/enemies/mummy.tres" id="e3"]
+[ext_resource type="Resource" path="res://data/enemies/cactus.tres" id="e4"]
+[ext_resource type="Resource" path="res://data/enemies/colossus_sand.tres" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e6"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e7"]
+[ext_resource type="Texture2D" path="res://assets/hunt/tiles_desert.png" id="e8"]
+[ext_resource type="Resource" path="res://data/hunts/props/cactus.tres" id="e9"]
+[ext_resource type="Resource" path="res://data/hunts/props/rock_desert.tres" id="e10"]
+[ext_resource type="Resource" path="res://data/hunts/props/skull_desert.tres" id="e11"]
+[ext_resource type="Resource" path="res://data/hunts/props/spire_desert.tres" id="e12"]
+[ext_resource type="Script" path="res://src/definitions/hunt/map_prop_definition.gd" id="e13"]
+[ext_resource type="Resource" path="res://data/world_bosses/scorpion_queen.tres" id="e14"]
+[ext_resource type="Resource" path="res://data/items/bases/unique_sting.tres" id="e15"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e7")
+coin_amount = 1
+experience = 1.45
+coin_chance = 0.07
+set_arena_id = &"ash"
+
+[resource]
+script = ExtResource("e1")
+sort_order = 4
+base_level = 22
+tint = Color(1, 0.98, 0.94, 1)
+atmosphere = 4
+music = "res://assets/audio/music/hunt_heat.ogg"
+ambience = "res://assets/audio/ambience/desert.ogg"
+step_sound = &"step_sand"
+ambient_sounds = Array[StringName]([&"amb_gust", &"amb_gust", &"amb_rocks"])
+music_breathes = true
+floor_levels = PackedInt32Array(22, 27, 32, 38)
+monsters = Array[ExtResource("e6")]([ExtResource("e2"), ExtResource("e3"), ExtResource("e4"), ExtResource("e5")])
+monster_weights = PackedFloat32Array(3, 3, 2, 1)
+loot = SubResource("s1")
+specialty_key = &"HUNT_DESERT_SPECIALTY"
+tiles = ExtResource("e8")
+props = Array[ExtResource("e13")]([ExtResource("e9"), ExtResource("e10"), ExtResource("e11"), ExtResource("e12")])
+map_seed = 1333
+map_size = Vector2i(66, 44)
+prop_count = 70
+wall_blocks = 6
+world_boss = ExtResource("e14")
+boss_kills = 200
+boss_item = ExtResource("e15")
+boss_item_chance = 0.18
+id = &"desert"
+name_key = &"HUNT_DESERT_NAME"
+description_key = &"HUNT_DESERT_DESC"

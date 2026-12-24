@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e4"]
+[ext_resource type="Texture2D" path="res://assets/cards/critical_damage.png" id="e5"]
+
+[sub_resource type="Resource" id="curve0"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.3, 0.6, 0.9, 1.2, 1.5)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="fx1"]
+script = ExtResource("e2")
+stat = 7
+operation = 0
+curve = SubResource("curve0")
+
+[resource]
+script = ExtResource("e4")
+icon = ExtResource("e5")
+category = 0
+rarity = 1
+max_level = 5
+required_tags = Array[StringName]([])
+effects = Array[ExtResource("e3")]([SubResource("fx1")])
+id = &"critical_damage"
+name_key = &"CARD_CRITICAL_DAMAGE_NAME"

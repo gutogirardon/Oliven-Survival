@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="HuntAreaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/hunt_area_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/enemies/slime_green.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/enemies/common.tres" id="e3"]
+[ext_resource type="Resource" path="res://data/enemies/runner.tres" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e6"]
+[ext_resource type="Texture2D" path="res://assets/hunt/tiles_meadow.png" id="e7"]
+[ext_resource type="Resource" path="res://data/hunts/props/tree_meadow.tres" id="e8"]
+[ext_resource type="Resource" path="res://data/hunts/props/rock_meadow.tres" id="e9"]
+[ext_resource type="Script" path="res://src/definitions/hunt/map_prop_definition.gd" id="e10"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e6")
+coin_amount = 1
+experience = 1.35
+coin_chance = 0.05
+
+[resource]
+script = ExtResource("e1")
+sort_order = 0
+base_level = 1
+tint = Color(1, 1, 0.96, 1)
+atmosphere = 1
+music = "res://assets/audio/music/hunt_fields.ogg"
+ambience = "res://assets/audio/ambience/meadow.ogg"
+step_sound = &"step_grass"
+ambient_sounds = Array[StringName]([&"amb_bird", &"amb_bird", &"amb_crow", &"amb_gust"])
+music_breathes = true
+floor_levels = PackedInt32Array(1, 4, 8)
+monsters = Array[ExtResource("e5")]([ExtResource("e2"), ExtResource("e3"), ExtResource("e4")])
+monster_weights = PackedFloat32Array(3, 3, 2)
+loot = SubResource("s1")
+specialty_key = &"HUNT_MEADOW_SPECIALTY"
+tiles = ExtResource("e7")
+props = Array[ExtResource("e10")]([ExtResource("e8"), ExtResource("e9")])
+map_seed = 1000
+map_size = Vector2i(66, 44)
+prop_count = 60
+wall_blocks = 4
+id = &"meadow"
+name_key = &"HUNT_MEADOW_NAME"
+description_key = &"HUNT_MEADOW_DESC"

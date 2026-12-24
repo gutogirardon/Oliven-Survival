@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/belt_2.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 118
+kind = 0
+is_story = false
+giver = &"thorns"
+count = 120
+min_level = 15
+reward_experience = 2600
+reward_materials = Dictionary[StringName, int]({&"coins": 180, &"scrap": 25})
+target_id = &"spider_thorn"
+reward_item = ExtResource("e2")
+id = &"thorns_kill"
+name_key = &"QUEST_THORNS_KILL_NAME"
+description_key = &"QUEST_THORNS_KILL_DESC"

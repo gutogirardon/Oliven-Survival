@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/bosses/spirit_stag.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+is_skill = true
+attack_kind = 1
+tags = Array[StringName]([&"projectile"])
+damage_type = 1
+base_damage = 30.0
+interval = 5.0
+attack_range = 520.0
+knockback = 160.0
+color = Color(0.5, 1, 0.7, 1)
+attack_sound = &"charge"
+projectile_speed = 430.0
+projectile_radius = 24.0
+pierce = 30
+projectile_texture = ExtResource("e1")
+id = &"set_stag"
+name_key = &"SKILL_ITEM"
+description_key = &"SKILL_ITEM"

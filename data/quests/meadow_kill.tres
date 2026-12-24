@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/helmet_1.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 112
+kind = 0
+is_story = false
+giver = &"meadow"
+count = 50
+min_level = 1
+reward_experience = 220
+reward_materials = Dictionary[StringName, int]({&"coins": 60})
+target_id = &"common"
+reward_item = ExtResource("e2")
+id = &"meadow_kill"
+name_key = &"QUEST_MEADOW_KILL_NAME"
+description_key = &"QUEST_MEADOW_KILL_DESC"

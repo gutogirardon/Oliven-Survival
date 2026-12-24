@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+is_skill = true
+attack_kind = 2
+tags = Array[StringName]([&"area", &"skill"])
+damage_type = 0
+base_damage = 46.0
+interval = 6.0
+attack_range = 200.0
+radius = 190.0
+knockback = 140.0
+color = Color(1, 0.76, 0.36, 1)
+attack_sound = &"slam"
+stun_time = 1.4
+id = &"guardian_fist"
+name_key = &"CARD_GUARDIAN_FIST_NAME"
+description_key = &"WEAPON_GUARDIAN_FIST_DESC"

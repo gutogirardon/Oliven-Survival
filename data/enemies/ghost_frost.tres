@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_frost.png" id="e2"]
+[ext_resource type="Resource" path="res://data/cards/monster/ghost_frost.tres" id="e3"]
+
+[resource]
+script = ExtResource("e1")
+max_health = 30.0
+move_speed = 82.0
+contact_damage = 6.0
+contact_interval = 0.8
+body_radius = 16.0
+experience = 7
+wave_cost = 7
+fps = 7.0
+texture = ExtResource("e2")
+frame_count = 6
+physical_resistance = 0.3
+magic_resistance = 0.0
+knockback_resistance = 0.0
+behavior = 1
+shot_range = 300.0
+retreat_range = 165.0
+shot_damage = 13.200000000000001
+shot_speed = 215.0
+shot_interval = 2.5
+shot_windup = 0.55
+category_key = &"CATEGORY_MONSTER_UNDEAD"
+card = ExtResource("e3")
+id = &"ghost_frost"
+name_key = &"ENEMY_GHOST_FROST_NAME"
+description_key = &"ENEMY_GHOST_FROST_DESC"

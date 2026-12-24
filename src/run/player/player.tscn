@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://src/run/player/player.gd" id="1"]
+[ext_resource type="Script" path="res://src/run/player/player_visual.gd" id="2"]
+[ext_resource type="Resource" path="res://data/config/player.tres" id="3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shadow.png" id="7"]
+[ext_resource type="Script" path="res://src/run/components/health_component.gd" id="8"]
+[ext_resource type="Script" path="res://src/run/weapons/weapon_mount.gd" id="9"]
+
+[sub_resource type="CircleShape2D" id="shape"]
+radius = 14.0
+
+[node name="Player" type="CharacterBody2D" groups=["player"]]
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("1")
+definition = ExtResource("3")
+
+[node name="Shadow" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(0, 1)
+scale = Vector2(0.72, 0.58)
+texture = ExtResource("7")
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -6)
+shape = SubResource("shape")
+
+[node name="Visual" type="Node2D" parent="."]
+unique_name_in_owner = true
+scale = Vector2(0.42, 0.42)
+script = ExtResource("2")
+
+[node name="Body" type="Sprite2D" parent="Visual"]
+unique_name_in_owner = true
+offset = Vector2(0, -73)
+hframes = 10
+vframes = 5
+
+[node name="Weapon" type="Sprite2D" parent="Visual/Body"]
+unique_name_in_owner = true
+offset = Vector2(0, -40)
+
+[node name="Health" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("8")
+
+[node name="Weapons" type="Node2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -14)
+z_index = 5
+script = ExtResource("9")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AffixDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/items/affix_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+stat = 8
+operation = 1
+min_value = 0.03
+max_value = 0.06
+growth = 0.015
+weight = 0.8
+slots = Array[int]([3, 4, 0])
+id = &"range"

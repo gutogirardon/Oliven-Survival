@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnchantDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/items/item_power.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/items/enchant_definition.gd" id="e3"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e2")
+effects = Array[ExtResource("e1")]([])
+special = 2
+
+[resource]
+script = ExtResource("e3")
+sort_order = 3
+power = SubResource("r1")
+slots = Array[int]([1, 7, 4])
+id = &"aegis"
+name_key = &"ENCHANT_AEGIS_NAME"
+description_key = &"ENCHANT_AEGIS_DESC"

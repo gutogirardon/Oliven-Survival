@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RiftDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/rift_definition.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e2"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e2")
+coin_amount = 1
+cards = 8.0
+
+[resource]
+script = ExtResource("e1")
+color = Color(0.55, 0.7, 1, 1)
+loot = SubResource("s1")
+id = &"arcane"
+name_key = &"RIFT_ARCANE_NAME"
+description_key = &"RIFT_ARCANE_DESC"

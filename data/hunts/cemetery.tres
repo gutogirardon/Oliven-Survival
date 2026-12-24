@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="HuntAreaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/hunt_area_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/enemies/skeleton.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/enemies/skeleton_archer.tres" id="e3"]
+[ext_resource type="Resource" path="res://data/enemies/ghost.tres" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e6"]
+[ext_resource type="Texture2D" path="res://assets/hunt/tiles_cemetery.png" id="e7"]
+[ext_resource type="Resource" path="res://data/hunts/props/tomb.tres" id="e8"]
+[ext_resource type="Resource" path="res://data/hunts/props/cross.tres" id="e9"]
+[ext_resource type="Resource" path="res://data/hunts/props/dead_tree.tres" id="e10"]
+[ext_resource type="Resource" path="res://data/hunts/props/statue.tres" id="e11"]
+[ext_resource type="Script" path="res://src/definitions/hunt/map_prop_definition.gd" id="e12"]
+[ext_resource type="Resource" path="res://data/world_bosses/devourer.tres" id="e13"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e6")
+coin_amount = 1
+materials = 3.0
+luck = 1.35
+cards = 2.2
+coin_chance = 0.05
+
+[resource]
+script = ExtResource("e1")
+sort_order = 5
+base_level = 25
+tint = Color(0.78, 0.84, 1, 1)
+atmosphere = 2
+music = "res://assets/audio/music/hunt_haunted.ogg"
+ambience = "res://assets/audio/ambience/cemetery.ogg"
+step_sound = &"step_dirt"
+ambient_sounds = Array[StringName]([&"amb_crow", &"amb_owl", &"amb_whisper", &"amb_howl"])
+music_breathes = true
+floor_levels = PackedInt32Array(25, 30, 35, 40)
+monsters = Array[ExtResource("e5")]([ExtResource("e2"), ExtResource("e3"), ExtResource("e4")])
+monster_weights = PackedFloat32Array(3, 2, 2)
+loot = SubResource("s1")
+specialty_key = &"HUNT_CEMETERY_SPECIALTY"
+tiles = ExtResource("e7")
+props = Array[ExtResource("e12")]([ExtResource("e8"), ExtResource("e9"), ExtResource("e10"), ExtResource("e11")])
+map_seed = 1111
+map_size = Vector2i(66, 44)
+prop_count = 90
+wall_blocks = 8
+world_boss = ExtResource("e13")
+boss_kills = 220
+id = &"cemetery"
+name_key = &"HUNT_CEMETERY_NAME"
+description_key = &"HUNT_CEMETERY_DESC"

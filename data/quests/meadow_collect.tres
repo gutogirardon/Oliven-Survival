@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/items/sap.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 113
+kind = 1
+is_story = false
+giver = &"meadow"
+count = 15
+min_level = 2
+reward_experience = 320
+reward_materials = Dictionary[StringName, int]({&"coins": 50, &"scrap": 8})
+area_id = &"meadow"
+floor_number = 1
+target_id = &"slime_green"
+collect_icon = ExtResource("e2")
+collect_name_key = &"QUEST_MEADOW_COLLECT_ITEM"
+collect_chance = 0.25
+id = &"meadow_collect"
+name_key = &"QUEST_MEADOW_COLLECT_NAME"
+description_key = &"QUEST_MEADOW_COLLECT_DESC"

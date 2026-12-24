@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 2
+kind = 3
+is_story = true
+giver = &"village"
+count = 1
+min_level = 8
+reward_experience = 900
+reward_materials = Dictionary[StringName, int]({&"coins": 120, &"scrap": 10, &"essence": 2})
+area_id = &"cave"
+floor_number = 2
+required_quest = &"story_1"
+id = &"story_2"
+name_key = &"QUEST_STORY_2_NAME"
+description_key = &"QUEST_STORY_2_DESC"

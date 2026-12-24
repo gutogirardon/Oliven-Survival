@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnchantDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/skills/enchant_frost.tres" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/items/item_power.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/items/enchant_definition.gd" id="e4"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e3")
+effects = Array[ExtResource("e1")]([])
+special = 0
+attack = ExtResource("e2")
+
+[resource]
+script = ExtResource("e4")
+sort_order = 1
+power = SubResource("r1")
+slots = Array[int]([3, 6, 4])
+id = &"frost"
+name_key = &"ENCHANT_FROST_NAME"
+description_key = &"ENCHANT_FROST_DESC"

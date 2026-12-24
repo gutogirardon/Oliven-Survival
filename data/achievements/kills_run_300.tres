@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+sort_order = 8
+metric = &"best_kills"
+target = 300
+reward_coins = 50
+id = &"kills_run_300"
+name_key = &"ACH_KILLS_RUN_300_NAME"
+description_key = &"ACH_KILLS_RUN_300_DESC"

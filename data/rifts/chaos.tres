@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="RiftDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/rift_definition.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e2"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e2")
+coin_amount = 1
+experience = 1.4
+items = 1.4
+
+[resource]
+script = ExtResource("e1")
+color = Color(1, 0.5, 0.95, 1)
+loot = SubResource("s1")
+random_skills = 3
+enemy_health = 1.5
+id = &"chaos"
+name_key = &"RIFT_CHAOS_NAME"
+description_key = &"RIFT_CHAOS_DESC"

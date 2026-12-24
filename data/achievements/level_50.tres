@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 28
+metric = &"level"
+target = 50
+reward_coins = 400
+id = &"level_50"
+name_key = &"ACH_LEVEL_50_NAME"
+description_key = &"ACH_LEVEL_50_DESC"

@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Resource" path="res://data/weapons/chi_fists.tres" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/grant_attack_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/attack_param_effect.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e6"]
+[ext_resource type="Texture2D" path="res://assets/cards/chi_fists.png" id="e7"]
+
+[sub_resource type="Resource" id="fx0"]
+script = ExtResource("e2")
+attack = ExtResource("e1")
+
+[sub_resource type="Resource" id="curve1"]
+script = ExtResource("e3")
+values = PackedFloat32Array(1, 1.35, 1.35, 1.8, 2.2)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="fx2"]
+script = ExtResource("e4")
+from_level = 1
+param = 0
+target_id = &"chi_fists"
+target_tag = &""
+curve = SubResource("curve1")
+
+[sub_resource type="Resource" id="curve3"]
+script = ExtResource("e3")
+values = PackedFloat32Array(1, 1, 0.75, 0.75, 0.6)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="fx4"]
+script = ExtResource("e4")
+from_level = 1
+param = 1
+target_id = &"chi_fists"
+target_tag = &""
+curve = SubResource("curve3")
+
+[resource]
+script = ExtResource("e6")
+icon = ExtResource("e7")
+category = 1
+rarity = 1
+max_level = 5
+required_tags = Array[StringName]([])
+effects = Array[ExtResource("e5")]([SubResource("fx0"), SubResource("fx2"), SubResource("fx4")])
+id = &"chi_fists"
+name_key = &"CARD_CHI_FISTS_NAME"

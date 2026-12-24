@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_sound = &"swing_heavy"
+tags = Array[StringName]([&"area"])
+attack_kind = 0
+damage_type = 0
+base_damage = 22.0
+interval = 1.15
+attack_range = 105.0
+knockback = 190.0
+color = Color(1, 0.87, 0.5, 1)
+arc_degrees = 150.0
+id = &"mace"
+name_key = &"WEAPON_MACE_NAME"
+description_key = &"WEAPON_MACE_DESC"

@@ -1,0 +1,165 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/hunt/hunt_panel.gd" id="1"]
+[ext_resource type="Script" path="res://src/ui/widgets/safe_area_container.gd" id="2"]
+
+[node name="HuntPanel" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.085, 0.095, 0.985)
+
+[node name="SafeArea" type="MarginContainer" parent="."]
+script = ExtResource("2")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+minimum_margin = 26
+
+[node name="Page" type="VBoxContainer" parent="SafeArea"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="HBoxContainer" parent="SafeArea/Page"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="SafeArea/Page/Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 46
+text = "HUNT_TITLE"
+theme_type_variation = &"DisplayLabel"
+
+[node name="OpenQuests" type="Button" parent="SafeArea/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(190, 58)
+theme_override_font_sizes/font_size = 24
+text = "HUNT_QUESTS"
+size_flags_vertical = 4
+
+[node name="Space" type="Control" parent="SafeArea/Page/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ClosePanel" type="Button" parent="SafeArea/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(130, 58)
+text = "PANEL_CLOSE"
+size_flags_vertical = 4
+
+[node name="Body" type="HBoxContainer" parent="SafeArea/Page"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="AreaScroll" type="ScrollContainer" parent="SafeArea/Page/Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(480, 0)
+horizontal_scroll_mode = 0
+scroll_deadzone = 10
+
+[node name="AreaList" type="VBoxContainer" parent="SafeArea/Page/Body/AreaScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/separation = 7
+
+[node name="Side" type="VBoxContainer" parent="SafeArea/Page/Body"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="AreaName" type="Label" parent="SafeArea/Page/Body/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_type_variation = &"DisplayLabel"
+
+[node name="AreaLevel" type="Label" parent="SafeArea/Page/Body/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 3
+
+[node name="AreaText" type="Label" parent="SafeArea/Page/Body/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+theme_override_colors/font_color = Color(0.82, 0.86, 0.83, 1)
+
+[node name="AreaMonsters" type="HBoxContainer" parent="SafeArea/Page/Body/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="BossRow" type="HBoxContainer" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="AreaBossIcon" type="TextureRect" parent="SafeArea/Page/Body/Side/BossRow"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(74, 74)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AreaBoss" type="Label" parent="SafeArea/Page/Body/Side/BossRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+size_flags_horizontal = 3
+autowrap_mode = 3
+theme_override_colors/font_color = Color(1, 0.72, 0.42, 1)
+
+[node name="Fill" type="Control" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Bottom" type="HBoxContainer" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="FloorUp" type="Button" parent="SafeArea/Page/Body/Side/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(62, 68)
+text = "−"
+theme_override_font_sizes/font_size = 30
+
+[node name="FloorText" type="Label" parent="SafeArea/Page/Body/Side/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(170, 0)
+horizontal_alignment = 1
+
+[node name="FloorDown" type="Button" parent="SafeArea/Page/Body/Side/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(62, 68)
+text = "+"
+theme_override_font_sizes/font_size = 30
+
+[node name="GoHunt" type="Button" parent="SafeArea/Page/Body/Side/Bottom"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 68)
+theme_type_variation = &"PrimaryButton"
+theme_override_font_sizes/font_size = 28
+text = "HUNT_GO"
+

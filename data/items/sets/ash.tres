@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="ItemSetDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/items/item_power.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/items/item_set_bonus.gd" id="e4"]
+[ext_resource type="Resource" path="res://data/skills/set_ash.tres" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/items/item_set_definition.gd" id="e6"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.12)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e2")
+stat = 4
+operation = 1
+curve = SubResource("r1")
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.12)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e2")
+stat = 5
+operation = 1
+curve = SubResource("r3")
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e3")
+effects = Array[ExtResource("e2")]([SubResource("r2"), SubResource("r4")])
+special = 0
+
+[sub_resource type="Resource" id="r6"]
+script = ExtResource("e4")
+pieces = 2
+description_key = &"SET_ASH_2"
+power = SubResource("r5")
+
+[sub_resource type="Resource" id="r7"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.08)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r8"]
+script = ExtResource("e2")
+stat = 6
+operation = 0
+curve = SubResource("r7")
+
+[sub_resource type="Resource" id="r9"]
+script = ExtResource("e3")
+effects = Array[ExtResource("e2")]([SubResource("r8")])
+special = 0
+
+[sub_resource type="Resource" id="r10"]
+script = ExtResource("e4")
+pieces = 3
+description_key = &"SET_ASH_3"
+power = SubResource("r9")
+
+[sub_resource type="Resource" id="r11"]
+script = ExtResource("e3")
+effects = Array[ExtResource("e2")]([])
+special = 0
+attack = ExtResource("e5")
+
+[sub_resource type="Resource" id="r12"]
+script = ExtResource("e4")
+pieces = 4
+description_key = &"SET_ASH_4"
+power = SubResource("r11")
+
+[resource]
+script = ExtResource("e6")
+bonuses = Array[ExtResource("e4")]([SubResource("r6"), SubResource("r10"), SubResource("r12")])
+id = &"ash"
+name_key = &"SET_ASH_NAME"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 23
+metric = &"hunts"
+target = 1
+reward_coins = 20
+id = &"first_hunt"
+name_key = &"ACH_FIRST_HUNT_NAME"
+description_key = &"ACH_FIRST_HUNT_DESC"

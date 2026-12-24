@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 139
+kind = 5
+is_story = false
+giver = &"swamp"
+count = 1
+min_level = 48
+reward_experience = 30000
+reward_materials = Dictionary[StringName, int]({&"coins": 900, &"core": 3})
+area_id = &"swamp"
+floor_number = 1
+target_id = &"slime_mother"
+required_quest = &"swamp_kill"
+id = &"swamp_boss"
+name_key = &"QUEST_SWAMP_BOSS_NAME"
+description_key = &"QUEST_SWAMP_BOSS_DESC"

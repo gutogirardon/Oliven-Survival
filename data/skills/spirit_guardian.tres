@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+is_skill = true
+attack_kind = 2
+tags = Array[StringName]([&"area"])
+damage_type = 0
+base_damage = 16.0
+interval = 1.6
+attack_range = 120.0
+radius = 78.0
+knockback = 90.0
+color = Color(0.6, 0.88, 1, 1)
+id = &"spirit_guardian"
+name_key = &"SKILL_ITEM"
+description_key = &"SKILL_ITEM"

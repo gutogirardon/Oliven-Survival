@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 137
+kind = 5
+is_story = false
+giver = &"mine"
+count = 1
+min_level = 38
+reward_experience = 22000
+reward_materials = Dictionary[StringName, int]({&"coins": 700, &"core": 3})
+area_id = &"mine"
+floor_number = 1
+target_id = &"titan"
+required_quest = &"mine_kill"
+id = &"mine_boss"
+name_key = &"QUEST_MINE_BOSS_NAME"
+description_key = &"QUEST_MINE_BOSS_DESC"

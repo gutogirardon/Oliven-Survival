@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="HuntAreaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/hunt_area_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/enemies/acolyte.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/enemies/tome.tres" id="e3"]
+[ext_resource type="Resource" path="res://data/enemies/gargoyle.tres" id="e4"]
+[ext_resource type="Resource" path="res://data/enemies/armor_living.tres" id="e5"]
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e6"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="e7"]
+[ext_resource type="Texture2D" path="res://assets/hunt/tiles_citadel.png" id="e8"]
+[ext_resource type="Resource" path="res://data/hunts/props/column.tres" id="e9"]
+[ext_resource type="Resource" path="res://data/hunts/props/column_broken.tres" id="e10"]
+[ext_resource type="Resource" path="res://data/hunts/props/shelf.tres" id="e11"]
+[ext_resource type="Resource" path="res://data/hunts/props/spire_citadel.tres" id="e12"]
+[ext_resource type="Script" path="res://src/definitions/hunt/map_prop_definition.gd" id="e13"]
+[ext_resource type="Resource" path="res://data/world_bosses/archmage.tres" id="e14"]
+[ext_resource type="Resource" path="res://data/items/bases/unique_arcane.tres" id="e15"]
+
+[sub_resource type="Resource" id="s1"]
+script = ExtResource("e7")
+coin_amount = 1
+cards = 6.0
+luck = 2.0
+coin_chance = 0.08
+set_arena_id = &"ruins"
+
+[resource]
+script = ExtResource("e1")
+sort_order = 10
+base_level = 72
+tint = Color(0.95, 0.93, 1, 1)
+atmosphere = 2
+music = "res://assets/audio/music/hunt_frost.ogg"
+ambience = "res://assets/audio/ambience/citadel.ogg"
+step_sound = &"step_stone"
+ambient_sounds = Array[StringName]([&"amb_arcane", &"amb_arcane", &"amb_whisper", &"amb_metal"])
+music_breathes = true
+floor_levels = PackedInt32Array(72, 78, 84, 90)
+monsters = Array[ExtResource("e6")]([ExtResource("e2"), ExtResource("e3"), ExtResource("e4"), ExtResource("e5")])
+monster_weights = PackedFloat32Array(2, 3, 3, 1)
+loot = SubResource("s1")
+specialty_key = &"HUNT_CITADEL_SPECIALTY"
+tiles = ExtResource("e8")
+props = Array[ExtResource("e13")]([ExtResource("e9"), ExtResource("e10"), ExtResource("e11"), ExtResource("e12")])
+map_seed = 1407
+map_size = Vector2i(66, 44)
+prop_count = 75
+wall_blocks = 16
+world_boss = ExtResource("e14")
+boss_kills = 260
+boss_item = ExtResource("e15")
+boss_item_chance = 0.18
+required_quest = &"story_5"
+id = &"citadel"
+name_key = &"HUNT_CITADEL_NAME"
+description_key = &"HUNT_CITADEL_DESC"

@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/items/item_card.gd" id="1"]
+
+[node name="ItemCard" type="VBoxContainer"]
+script = ExtResource("1")
+theme_override_constants/separation = 6
+
+[node name="Top" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ItemIcon" type="TextureRect" parent="Top"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(76, 76)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Names" type="VBoxContainer" parent="Top"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="ItemName" type="Label" parent="Top/Names"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+theme_type_variation = &"DisplayLabel"
+autowrap_mode = 3
+theme_override_constants/line_spacing = -10
+
+[node name="ItemKind" type="Label" parent="Top/Names"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+
+[node name="ItemMain" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+
+[node name="ItemLines" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 3

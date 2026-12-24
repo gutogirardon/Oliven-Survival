@@ -1,0 +1,244 @@
+[gd_resource type="Resource" script_class="BossDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/boss/charge_ability.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/boss/hazard_ability.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_ability.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_phase.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/boss/volley_ability.gd" id="e5"]
+[ext_resource type="Resource" path="res://data/enemies/runner.tres" id="e6"]
+[ext_resource type="Script" path="res://src/definitions/boss/summon_ability.gd" id="e7"]
+[ext_resource type="Resource" path="res://data/cards/skill/hungry_roots.tres" id="e8"]
+[ext_resource type="Script" path="res://src/definitions/boss/card_drop.gd" id="e9"]
+[ext_resource type="Resource" path="res://data/cards/skill/spirit_stag.tres" id="e10"]
+[ext_resource type="Texture2D" path="res://assets/bosses/stag_portrait.png" id="e11"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_definition.gd" id="e12"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+id = &"charge"
+weight = 3.0
+cooldown = 4.0
+min_range = 120.0
+windup = 0.8
+recovery = 0.9
+damage = 24.0
+speed = 680.0
+distance = 620.0
+width = 88.0
+repeats = 1
+stun_time = 2.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e2")
+id = &"roots"
+weight = 2.5
+cooldown = 4.0
+windup = 0.95
+recovery = 0.5
+damage = 18.0
+shape = 2
+pattern = 2
+count = 1
+length = 560.0
+width = 78.0
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e2")
+id = &"swipe"
+weight = 2.5
+cooldown = 3.0
+max_range = 190.0
+windup = 0.85
+recovery = 0.5
+damage = 20.0
+shape = 3
+pattern = 2
+count = 1
+radius = 185.0
+arc_degrees = 130.0
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e4")
+from_health = 1.0
+speed_multiplier = 1.0
+pause = 1.4
+is_enraged = false
+abilities = Array[ExtResource("e3")]([SubResource("r1"), SubResource("r2"), SubResource("r3")])
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e1")
+id = &"charge"
+weight = 3.0
+cooldown = 4.0
+min_range = 120.0
+windup = 0.8
+recovery = 0.9
+damage = 24.0
+speed = 680.0
+distance = 620.0
+width = 88.0
+repeats = 2
+stun_time = 2.0
+
+[sub_resource type="Resource" id="r6"]
+script = ExtResource("e5")
+id = &"spores"
+weight = 2.0
+cooldown = 5.0
+windup = 0.8
+recovery = 0.5
+damage = 11.0
+count = 14
+waves = 1
+speed = 165.0
+projectile_radius = 10.0
+
+[sub_resource type="Resource" id="r7"]
+script = ExtResource("e2")
+id = &"brambles"
+weight = 2.0
+cooldown = 6.0
+windup = 1.0
+recovery = 0.4
+damage = 14.0
+shape = 0
+pattern = 1
+count = 3
+stagger = 0.45
+radius = 78.0
+scatter = 130.0
+linger = 4.0
+linger_damage = 8.0
+
+[sub_resource type="Resource" id="r8"]
+script = ExtResource("e7")
+id = &"call"
+weight = 1.5
+cooldown = 14.0
+windup = 1.0
+recovery = 0.4
+damage = 0.0
+enemy = ExtResource("e6")
+count = 5
+distance = 160.0
+
+[sub_resource type="Resource" id="r9"]
+script = ExtResource("e4")
+from_health = 0.66
+speed_multiplier = 1.1
+pause = 1.15
+is_enraged = false
+abilities = Array[ExtResource("e3")]([SubResource("r5"), SubResource("r6"), SubResource("r7"), SubResource("r8")])
+
+[sub_resource type="Resource" id="r10"]
+script = ExtResource("e1")
+id = &"charge"
+weight = 3.0
+cooldown = 4.0
+min_range = 120.0
+windup = 0.8
+recovery = 0.9
+damage = 24.0
+speed = 680.0
+distance = 620.0
+width = 88.0
+repeats = 3
+stun_time = 2.0
+
+[sub_resource type="Resource" id="r11"]
+script = ExtResource("e2")
+id = &"thorns"
+weight = 2.0
+cooldown = 8.0
+windup = 1.35
+recovery = 0.6
+damage = 26.0
+shape = 1
+pattern = 0
+count = 1
+inner_radius = 125.0
+radius = 430.0
+
+[sub_resource type="Resource" id="r12"]
+script = ExtResource("e5")
+id = &"spores"
+weight = 2.0
+cooldown = 5.5
+windup = 0.8
+recovery = 0.5
+damage = 11.0
+count = 14
+waves = 3
+wave_interval = 0.5
+spin_degrees = 13.0
+speed = 165.0
+projectile_radius = 10.0
+
+[sub_resource type="Resource" id="r13"]
+script = ExtResource("e2")
+id = &"roots"
+weight = 2.0
+cooldown = 4.0
+windup = 0.95
+recovery = 0.4
+damage = 18.0
+shape = 2
+pattern = 2
+count = 5
+stagger = 0.12
+fan_degrees = 22.0
+length = 560.0
+width = 70.0
+
+[sub_resource type="Resource" id="r14"]
+script = ExtResource("e7")
+id = &"call"
+weight = 1.0
+cooldown = 16.0
+windup = 1.0
+recovery = 0.4
+damage = 0.0
+enemy = ExtResource("e6")
+count = 6
+distance = 160.0
+
+[sub_resource type="Resource" id="r15"]
+script = ExtResource("e4")
+from_health = 0.33
+speed_multiplier = 1.2
+pause = 0.9
+is_enraged = true
+abilities = Array[ExtResource("e3")]([SubResource("r10"), SubResource("r11"), SubResource("r12"), SubResource("r13"), SubResource("r14")])
+
+[sub_resource type="Resource" id="r16"]
+script = ExtResource("e9")
+card = ExtResource("e8")
+chance = 0.25
+
+[sub_resource type="Resource" id="r17"]
+script = ExtResource("e9")
+card = ExtResource("e10")
+chance = 0.08
+
+[resource]
+script = ExtResource("e12")
+max_health = 5400.0
+move_speed = 92.0
+contact_damage = 12.0
+contact_interval = 1.0
+body_radius = 46.0
+experience = 0
+knockback_resistance = 1.0
+style = 1
+accent = Color(0.45, 1, 0.68, 1)
+portrait = ExtResource("e11")
+sheet = "res://assets/bosses/stag.webp"
+rage_sheet = "res://assets/bosses/stag_rage.webp"
+sprite_scale = 0.62
+music = "res://assets/audio/music/boss_stag.ogg"
+roar_sound = &"roar_stag"
+phases = Array[ExtResource("e4")]([SubResource("r4"), SubResource("r9"), SubResource("r15")])
+drops = Array[ExtResource("e9")]([SubResource("r16"), SubResource("r17")])
+id = &"stag"
+name_key = &"BOSS_STAG_NAME"
+epithet_key = &"BOSS_STAG_EPITHET"

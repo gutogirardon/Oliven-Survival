@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="WaveRules" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/wave_rules.gd" id="rules"]
+[ext_resource type="Script" path="res://src/definitions/wave_template.gd" id="template"]
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="enemy"]
+[ext_resource type="Script" path="res://src/definitions/hunt/loot_profile.gd" id="loot_script"]
+[ext_resource type="Resource" path="res://data/enemies/common.tres" id="m_common"]
+[ext_resource type="Resource" path="res://data/enemies/ghost_swamp.tres" id="m_ghost_swamp"]
+[ext_resource type="Resource" path="res://data/enemies/ranged.tres" id="m_ranged"]
+[ext_resource type="Resource" path="res://data/enemies/runner.tres" id="m_runner"]
+[ext_resource type="Resource" path="res://data/enemies/runner_thorn.tres" id="m_runner_thorn"]
+[ext_resource type="Resource" path="res://data/enemies/slime_toxic.tres" id="m_slime_toxic"]
+[ext_resource type="Resource" path="res://data/enemies/spider_thorn.tres" id="m_spider_thorn"]
+[ext_resource type="Resource" path="res://data/enemies/tank.tres" id="m_tank"]
+[ext_resource type="Resource" path="res://data/enemies/thornling.tres" id="m_thornling"]
+[ext_resource type="Resource" path="res://data/bosses/stag.tres" id="boss"]
+[ext_resource type="Resource" path="res://data/bosses/brute_grove.tres" id="miniboss"]
+
+[sub_resource type="Resource" id="patrol"]
+script = ExtResource("template")
+min_wave = 1
+weight = 1.0
+group_size = 6
+enemies = Array[ExtResource("enemy")]([ExtResource("m_common"), ExtResource("m_runner"), ExtResource("m_thornling")])
+enemy_weights = PackedFloat32Array(3, 2, 1.5)
+id = &"patrol"
+name_key = &"WAVE_PATROL_NAME"
+
+[sub_resource type="Resource" id="swarm"]
+script = ExtResource("template")
+min_wave = 2
+weight = 1.4
+group_size = 12
+enemies = Array[ExtResource("enemy")]([ExtResource("m_runner"), ExtResource("m_spider_thorn"), ExtResource("m_runner_thorn")])
+enemy_weights = PackedFloat32Array(4, 3, 2)
+id = &"swarm"
+name_key = &"WAVE_SWARM_NAME"
+
+[sub_resource type="Resource" id="artillery"]
+script = ExtResource("template")
+min_wave = 3
+weight = 1.3
+group_size = 7
+enemies = Array[ExtResource("enemy")]([ExtResource("m_ranged"), ExtResource("m_ghost_swamp"), ExtResource("m_common")])
+enemy_weights = PackedFloat32Array(2, 1.2, 3)
+id = &"artillery"
+name_key = &"WAVE_ARTILLERY_NAME"
+
+[sub_resource type="Resource" id="ambush"]
+script = ExtResource("template")
+min_wave = 4
+weight = 1.6
+group_size = 12
+enemies = Array[ExtResource("enemy")]([ExtResource("m_runner"), ExtResource("m_runner_thorn"), ExtResource("m_ranged")])
+enemy_weights = PackedFloat32Array(3, 2.4, 1.4)
+id = &"ambush"
+name_key = &"WAVE_AMBUSH_NAME"
+
+[sub_resource type="Resource" id="bramble"]
+script = ExtResource("template")
+min_wave = 4
+weight = 1.2
+group_size = 7
+enemies = Array[ExtResource("enemy")]([ExtResource("m_thornling"), ExtResource("m_slime_toxic"), ExtResource("m_spider_thorn")])
+enemy_weights = PackedFloat32Array(4, 1.6, 2)
+id = &"bramble"
+name_key = &"WAVE_BRAMBLE_NAME"
+
+[sub_resource type="Resource" id="mixed"]
+script = ExtResource("template")
+min_wave = 6
+weight = 1.0
+group_size = 9
+enemies = Array[ExtResource("enemy")]([ExtResource("m_common"), ExtResource("m_thornling"), ExtResource("m_spider_thorn"), ExtResource("m_ranged"), ExtResource("m_slime_toxic"), ExtResource("m_tank")])
+enemy_weights = PackedFloat32Array(2, 2, 3, 1.6, 1, 0.6)
+id = &"mixed"
+name_key = &"WAVE_MIXED_NAME"
+
+[sub_resource type="Resource" id="loot"]
+script = ExtResource("loot_script")
+items = 1.0
+cards = 1.8
+materials = 1.5
+luck = 1.3
+
+[resource]
+script = ExtResource("rules")
+min_waves = 10
+max_waves = 10
+budgets = PackedInt32Array(58, 89, 121, 158, 100, 201, 238, 276, 315, 100)
+health_growth = 0.07
+damage_growth = 0.05
+speed_growth = 0.02
+intermission = 3.0
+group_interval = 1.1
+endless_limit = 105
+elite_chance = 0.7
+elite_growth = 0.35
+elite_min_wave = 2
+templates = Array[ExtResource("template")]([SubResource("patrol"), SubResource("swarm"), SubResource("artillery"), SubResource("ambush"), SubResource("bramble"), SubResource("mixed")])
+ambush_template = SubResource("ambush")
+miniboss_wave = 5
+miniboss = ExtResource("miniboss")
+boss = ExtResource("boss")
+loot = SubResource("loot")
+wave_luck = 0.12

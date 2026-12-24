@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/amulet_3.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 6
+kind = 5
+is_story = true
+giver = &"village"
+count = 1
+min_level = 60
+reward_experience = 60000
+reward_materials = Dictionary[StringName, int]({&"coins": 2500, &"essence": 30, &"core": 4})
+area_id = &"infernal"
+floor_number = 1
+target_id = &"dragon"
+required_quest = &"story_5"
+reward_item = ExtResource("e2")
+id = &"story_6"
+name_key = &"QUEST_STORY_6_NAME"
+description_key = &"QUEST_STORY_6_DESC"

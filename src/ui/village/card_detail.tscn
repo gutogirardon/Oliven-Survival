@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/card_detail.gd" id="1"]
+
+[node name="CardDetail" type="VBoxContainer"]
+script = ExtResource("1")
+theme_override_constants/separation = 10
+
+[node name="Top" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="DetailIcon" type="TextureRect" parent="Top"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(92, 92)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Names" type="VBoxContainer" parent="Top"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 2
+
+[node name="DetailName" type="Label" parent="Top/Names"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+theme_type_variation = &"DisplayLabel"
+autowrap_mode = 3
+theme_override_constants/line_spacing = -12
+
+[node name="DetailKind" type="Label" parent="Top/Names"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+
+[node name="Requirement" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+autowrap_mode = 3
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+
+[node name="LevelScroll" type="ScrollContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Levels" type="VBoxContainer" parent="LevelScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+is_skill = true
+attack_kind = 3
+tags = Array[StringName]([&"area", &"skill"])
+damage_type = 1
+base_damage = 6.0
+interval = 5.0
+attack_range = 360.0
+radius = 92.0
+duration = 4.0
+tick_interval = 0.5
+knockback = 0.0
+color = Color(0.62, 0.45, 0.3, 1)
+attack_sound = &"roots"
+slow = 0.5
+slow_time = 0.8
+id = &"hungry_roots"
+name_key = &"CARD_HUNGRY_ROOTS_NAME"
+description_key = &"WEAPON_HUNGRY_ROOTS_DESC"

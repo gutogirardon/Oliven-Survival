@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/runner_thorn.png" id="e2"]
+[ext_resource type="Resource" path="res://data/cards/monster/runner_thorn.tres" id="e3"]
+
+[resource]
+script = ExtResource("e1")
+max_health = 12.0
+move_speed = 190.0
+contact_damage = 6.0
+contact_interval = 0.7
+body_radius = 13.0
+experience = 2
+wave_cost = 2
+fps = 14.0
+texture = ExtResource("e2")
+frame_count = 6
+physical_resistance = 0.0
+magic_resistance = 0.0
+knockback_resistance = 0.0
+category_key = &"CATEGORY_MONSTER_BEAST"
+card = ExtResource("e3")
+id = &"runner_thorn"
+name_key = &"ENEMY_RUNNER_THORN_NAME"
+description_key = &"ENEMY_RUNNER_THORN_DESC"

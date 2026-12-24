@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="ClassDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/class_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://data/weapons/mace.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/title/hero_paladin.png" id="3"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="card"]
+[ext_resource type="Resource" path="res://data/cards/attribute/max_health.tres" id="c0"]
+[ext_resource type="Resource" path="res://data/cards/attribute/movement_speed.tres" id="c1"]
+[ext_resource type="Resource" path="res://data/cards/attribute/attack_speed.tres" id="c2"]
+[ext_resource type="Resource" path="res://data/cards/attribute/critical_chance.tres" id="c3"]
+[ext_resource type="Resource" path="res://data/cards/modifier/cooldown_reduction.tres" id="c4"]
+[ext_resource type="Resource" path="res://data/cards/attribute/physical_damage.tres" id="c5"]
+[ext_resource type="Resource" path="res://data/cards/attribute/health_regeneration.tres" id="c6"]
+[ext_resource type="Resource" path="res://data/cards/modifier/area_expansion.tres" id="c7"]
+[ext_resource type="Resource" path="res://data/cards/modifier/life_steal.tres" id="c8"]
+[ext_resource type="Resource" path="res://data/cards/weapon/war_hammer.tres" id="c9"]
+[ext_resource type="Resource" path="res://data/cards/skill/holy_nova.tres" id="c10"]
+[ext_resource type="Resource" path="res://data/cards/attribute/attack_range.tres" id="x_attack_range"]
+
+[resource]
+script = ExtResource("1")
+sort_order = 2
+color = Color(0.95, 0.82, 0.42, 1)
+portrait = ExtResource("3")
+run_sheet = "res://assets/sprites/heroes/paladin.png"
+run_weapon = "res://assets/sprites/heroes/weapon_paladin.png"
+starting_cards = Array[ExtResource("card")]([ExtResource("c0"), ExtResource("c1"), ExtResource("c2"), ExtResource("c3"), ExtResource("c4"), ExtResource("c5"), ExtResource("c6"), ExtResource("c7"), ExtResource("c8"), ExtResource("c9"), ExtResource("c10"), ExtResource("x_attack_range")])
+starting_weapon = ExtResource("2")
+id = &"paladin"
+name_key = &"CLASS_PALADIN_NAME"
+description_key = &"CLASS_PALADIN_DESC"

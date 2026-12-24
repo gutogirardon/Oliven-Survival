@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 140
+kind = 5
+is_story = false
+giver = &"frost"
+count = 1
+min_level = 56
+reward_experience = 46000
+reward_materials = Dictionary[StringName, int]({&"coins": 1200, &"core": 4})
+area_id = &"frost"
+floor_number = 1
+target_id = &"winter_lord"
+required_quest = &"frost_kill"
+id = &"frost_boss"
+name_key = &"QUEST_FROST_BOSS_NAME"
+description_key = &"QUEST_FROST_BOSS_DESC"

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_kind = 3
+is_skill = true
+tags = Array[StringName]([&"area", &"skill"])
+damage_type = 1
+base_damage = 5.0
+interval = 4.5
+attack_range = 320.0
+knockback = 0.0
+color = Color(0.6, 0.82, 0.3, 1)
+attack_sound = &"cast_poison"
+radius = 85.0
+duration = 4.0
+tick_interval = 0.5
+id = &"poison_cloud"
+name_key = &"WEAPON_POISON_CLOUD_NAME"
+description_key = &"WEAPON_POISON_CLOUD_DESC"

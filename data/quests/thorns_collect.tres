@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/items/mat_scrap.png" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 119
+kind = 1
+is_story = false
+giver = &"thorns"
+count = 20
+min_level = 16
+reward_experience = 3000
+reward_materials = Dictionary[StringName, int]({&"coins": 200, &"scrap": 30})
+area_id = &"thorns"
+floor_number = 1
+target_id = &"runner_thorn"
+collect_icon = ExtResource("e2")
+collect_name_key = &"QUEST_THORNS_COLLECT_ITEM"
+collect_chance = 0.25
+id = &"thorns_collect"
+name_key = &"QUEST_THORNS_COLLECT_NAME"
+description_key = &"QUEST_THORNS_COLLECT_DESC"

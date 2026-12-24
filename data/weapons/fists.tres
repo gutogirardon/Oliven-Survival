@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_sound = &"swing_fist"
+tags = Array[StringName]([&"area"])
+attack_kind = 0
+damage_type = 0
+base_damage = 10.0
+interval = 0.31
+attack_range = 100.0
+knockback = 95.0
+color = Color(1, 0.78, 0.5, 1)
+arc_degrees = 100.0
+id = &"fists"
+name_key = &"WEAPON_FISTS_NAME"
+description_key = &"WEAPON_FISTS_DESC"

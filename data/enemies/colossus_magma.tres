@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/colossus_magma.png" id="e2"]
+[ext_resource type="Resource" path="res://data/cards/monster/colossus_magma.tres" id="e3"]
+
+[resource]
+script = ExtResource("e1")
+max_health = 160.0
+move_speed = 56.0
+contact_damage = 24.0
+contact_interval = 1.1
+body_radius = 28.0
+experience = 14
+wave_cost = 13
+fps = 6.0
+texture = ExtResource("e2")
+frame_count = 6
+physical_resistance = 0.3
+magic_resistance = 0.1
+knockback_resistance = 0.85
+category_key = &"CATEGORY_MONSTER_CONSTRUCT"
+card = ExtResource("e3")
+id = &"colossus_magma"
+name_key = &"ENEMY_COLOSSUS_MAGMA_NAME"
+description_key = &"ENEMY_COLOSSUS_MAGMA_DESC"

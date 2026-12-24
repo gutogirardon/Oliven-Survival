@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 24
+metric = &"best_dungeon"
+target = 10
+reward_coins = 150
+id = &"dungeon_10"
+name_key = &"ACH_DUNGEON_10_NAME"
+description_key = &"ACH_DUNGEON_10_DESC"

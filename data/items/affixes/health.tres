@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AffixDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/items/affix_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+stat = 0
+operation = 0
+min_value = 8.0
+max_value = 16.0
+growth = 0.13
+weight = 1.4
+id = &"health"

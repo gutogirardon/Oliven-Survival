@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ExperienceCurve" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/experience_curve.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+base = 140.0
+step = 70.0
+square = 15.0

@@ -1,0 +1,190 @@
+[gd_resource type="Resource" script_class="BossDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/boss/hazard_ability.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_ability.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_phase.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/boss/card_drop.gd" id="e5"]
+[ext_resource type="Texture2D" path="res://assets/bosses/titan_portrait.png" id="e7"]
+[ext_resource type="Script" path="res://src/definitions/boss/boss_definition.gd" id="e8"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+id = &"slam"
+weight = 3.0
+cooldown = 3.5
+max_range = 200.0
+windup = 1.05
+recovery = 0.8
+damage = 26.0
+shape = 0
+pattern = 0
+radius = 155.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e1")
+id = &"rocks"
+weight = 2.0
+cooldown = 5.0
+windup = 1.0
+recovery = 0.5
+damage = 16.0
+shape = 0
+pattern = 1
+count = 4
+stagger = 0.35
+radius = 64.0
+scatter = 110.0
+falls = true
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e3")
+from_health = 1.0
+speed_multiplier = 1.0
+pause = 1.5
+is_enraged = false
+abilities = Array[ExtResource("e2")]([SubResource("r1"), SubResource("r2")])
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e1")
+id = &"slam"
+weight = 2.0
+cooldown = 4.0
+max_range = 200.0
+windup = 1.0
+recovery = 0.7
+damage = 26.0
+shape = 0
+pattern = 0
+radius = 160.0
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e1")
+id = &"fissure"
+weight = 2.5
+cooldown = 4.5
+windup = 1.0
+recovery = 0.6
+damage = 22.0
+shape = 2
+pattern = 2
+count = 3
+fan_degrees = 27.0
+length = 560.0
+width = 64.0
+
+[sub_resource type="Resource" id="r6"]
+script = ExtResource("e1")
+id = &"waves"
+weight = 2.0
+cooldown = 7.0
+windup = 1.05
+recovery = 0.6
+damage = 18.0
+shape = 1
+pattern = 0
+count = 3
+stagger = 0.5
+inner_radius = 60.0
+radius = 130.0
+radius_step = 110.0
+
+[sub_resource type="Resource" id="r7"]
+script = ExtResource("e3")
+from_health = 0.66
+speed_multiplier = 1.12
+pause = 1.2
+is_enraged = false
+abilities = Array[ExtResource("e2")]([SubResource("r4"), SubResource("r5"), SubResource("r6")])
+
+[sub_resource type="Resource" id="r8"]
+script = ExtResource("e1")
+id = &"slam"
+weight = 2.0
+cooldown = 4.0
+max_range = 210.0
+windup = 0.9
+recovery = 0.6
+damage = 28.0
+shape = 0
+pattern = 0
+radius = 165.0
+
+[sub_resource type="Resource" id="r9"]
+script = ExtResource("e1")
+id = &"star"
+weight = 2.5
+cooldown = 6.0
+windup = 1.05
+recovery = 0.6
+damage = 22.0
+shape = 2
+pattern = 3
+count = 8
+spin_degrees = 45.0
+length = 600.0
+width = 58.0
+
+[sub_resource type="Resource" id="r10"]
+script = ExtResource("e1")
+id = &"rain"
+weight = 2.5
+cooldown = 6.0
+windup = 1.0
+recovery = 0.5
+damage = 16.0
+shape = 0
+pattern = 1
+count = 9
+stagger = 0.2
+radius = 66.0
+scatter = 190.0
+falls = true
+
+[sub_resource type="Resource" id="r11"]
+script = ExtResource("e1")
+id = &"waves"
+weight = 1.5
+cooldown = 8.0
+windup = 1.0
+recovery = 0.5
+damage = 18.0
+shape = 1
+pattern = 0
+count = 5
+stagger = 0.42
+inner_radius = 60.0
+radius = 130.0
+radius_step = 110.0
+
+[sub_resource type="Resource" id="r12"]
+script = ExtResource("e3")
+from_health = 0.33
+speed_multiplier = 1.25
+pause = 0.95
+is_enraged = true
+abilities = Array[ExtResource("e2")]([SubResource("r8"), SubResource("r9"), SubResource("r10"), SubResource("r11")])
+
+[resource]
+script = ExtResource("e8")
+max_health = 6800.0
+move_speed = 64.0
+contact_damage = 12.0
+contact_interval = 1.0
+body_radius = 46.0
+experience = 220
+knockback_resistance = 1.0
+style = 0
+accent = Color(0.6, 0.85, 1, 1)
+portrait = ExtResource("e7")
+sheet = "res://assets/bosses/titan.webp"
+rage_sheet = "res://assets/bosses/titan_rage.webp"
+sprite_scale = 0.7
+music = "res://assets/audio/music/boss_guardian.ogg"
+roar_sound = &"roar_guardian"
+phases = Array[ExtResource("e3")]([SubResource("r3"), SubResource("r7"), SubResource("r12")])
+drops = Array[ExtResource("e5")]([])
+id = &"titan"
+name_key = &"BOSS_TITAN_NAME"
+epithet_key = &"BOSS_TITAN_EPITHET"
+physical_resistance = 0.1
+category_key = &"CATEGORY_MONSTER_ANCIENT"

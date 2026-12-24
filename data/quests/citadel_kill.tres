@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/amulet_3.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 132
+kind = 0
+is_story = false
+giver = &"citadel"
+count = 260
+min_level = 72
+reward_experience = 82000
+reward_materials = Dictionary[StringName, int]({&"coins": 2000, &"core": 4})
+target_id = &"gargoyle"
+reward_item = ExtResource("e2")
+id = &"citadel_kill"
+name_key = &"QUEST_CITADEL_KILL_NAME"
+description_key = &"QUEST_CITADEL_KILL_DESC"

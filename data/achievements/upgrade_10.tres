@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AchievementDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/achievement_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 22
+metric = &"best_upgrade"
+target = 10
+reward_coins = 200
+id = &"upgrade_10"
+name_key = &"ACH_UPGRADE_10_NAME"
+description_key = &"ACH_UPGRADE_10_DESC"

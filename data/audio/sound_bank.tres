@@ -1,0 +1,1117 @@
+[gd_resource type="Resource" script_class="SoundBank" format=3]
+
+[ext_resource type="Script" path="res://src/audio/sound_bank.gd" id="bank"]
+[ext_resource type="Script" path="res://src/audio/sound_cue.gd" id="cue"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_magic_1.wav" id="hit_magic_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_magic_2.wav" id="hit_magic_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_magic_3.wav" id="hit_magic_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enemy_death_1.wav" id="enemy_death_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enemy_death_2.wav" id="enemy_death_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enemy_death_3.wav" id="enemy_death_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/low_health.wav" id="low_health"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/spawn_warning.wav" id="spawn_warning"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/wave_start.wav" id="wave_start"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/wave_final.wav" id="wave_final"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/wave_clear.wav" id="wave_clear"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/victory.wav" id="victory"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/defeat.wav" id="defeat"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_move.wav" id="ui_move"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_select.wav" id="ui_select"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_confirm.wav" id="ui_confirm"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_back.wav" id="ui_back"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/ui_error.wav" id="ui_error"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/level_up.wav" id="level_up"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/card_pick.wav" id="card_pick"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/card_new.wav" id="card_new"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_holy.wav" id="cast_holy"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/buy.wav" id="buy"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/shatter.wav" id="shatter"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/page.wav" id="page"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/achievement.wav" id="achievement"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/portal.wav" id="portal"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/roar_guardian.wav" id="roar_guardian"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/roar_stag.wav" id="roar_stag"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/roar_king.wav" id="roar_king"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/slam.wav" id="slam"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/rumble.wav" id="rumble"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/roots.wav" id="roots"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/flame.wav" id="flame"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/charge.wav" id="charge"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/telegraph.wav" id="telegraph"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/boss_phase.wav" id="boss_phase"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/boss_death.wav" id="boss_death"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/loot_epic.wav" id="loot_epic"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/loot_legendary.wav" id="loot_legendary"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/drop_rare.wav" id="drop_rare"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/drop_legendary.wav" id="drop_legendary"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/pickup.wav" id="pickup"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/equip.wav" id="equip"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/anvil.wav" id="anvil"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/reforge.wav" id="reforge"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enchant.wav" id="enchant"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/objective_step.wav" id="objective_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/objective_fail.wav" id="objective_fail"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/barrier_up.wav" id="barrier_up"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/barrier_break.wav" id="barrier_break"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_demon_1.wav" id="voice_demon_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_demon_2.wav" id="voice_demon_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_demon_3.wav" id="voice_demon_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_demon_4.wav" id="voice_demon_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_demon_1.wav" id="hit_demon_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_demon_2.wav" id="hit_demon_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_demon_3.wav" id="hit_demon_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_demon_1.wav" id="death_demon_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_demon_2.wav" id="death_demon_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_demon_3.wav" id="death_demon_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_beast_1.wav" id="voice_beast_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_beast_2.wav" id="voice_beast_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_beast_3.wav" id="voice_beast_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_beast_4.wav" id="voice_beast_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_beast_1.wav" id="hit_beast_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_beast_2.wav" id="hit_beast_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_beast_3.wav" id="hit_beast_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_beast_1.wav" id="death_beast_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_beast_2.wav" id="death_beast_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_beast_3.wav" id="death_beast_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_slime_1.wav" id="voice_slime_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_slime_2.wav" id="voice_slime_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_slime_3.wav" id="voice_slime_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_slime_4.wav" id="voice_slime_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_slime_1.wav" id="hit_slime_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_slime_2.wav" id="hit_slime_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_slime_3.wav" id="hit_slime_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_slime_1.wav" id="death_slime_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_slime_2.wav" id="death_slime_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_slime_3.wav" id="death_slime_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_undead_1.wav" id="voice_undead_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_undead_2.wav" id="voice_undead_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_undead_3.wav" id="voice_undead_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_undead_4.wav" id="voice_undead_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_undead_1.wav" id="hit_undead_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_undead_2.wav" id="hit_undead_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_undead_3.wav" id="hit_undead_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_undead_1.wav" id="death_undead_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_undead_2.wav" id="death_undead_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_undead_3.wav" id="death_undead_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_plant_1.wav" id="voice_plant_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_plant_2.wav" id="voice_plant_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_plant_3.wav" id="voice_plant_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_plant_4.wav" id="voice_plant_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_plant_1.wav" id="hit_plant_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_plant_2.wav" id="hit_plant_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_plant_3.wav" id="hit_plant_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_plant_1.wav" id="death_plant_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_plant_2.wav" id="death_plant_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_plant_3.wav" id="death_plant_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_construct_1.wav" id="voice_construct_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_construct_2.wav" id="voice_construct_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_construct_3.wav" id="voice_construct_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_construct_4.wav" id="voice_construct_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_construct_1.wav" id="hit_construct_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_construct_2.wav" id="hit_construct_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_construct_3.wav" id="hit_construct_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_construct_1.wav" id="death_construct_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_construct_2.wav" id="death_construct_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_construct_3.wav" id="death_construct_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_mage_1.wav" id="voice_mage_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_mage_2.wav" id="voice_mage_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_mage_3.wav" id="voice_mage_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/voice_mage_4.wav" id="voice_mage_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_mage_1.wav" id="hit_mage_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_mage_2.wav" id="hit_mage_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_mage_3.wav" id="hit_mage_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_mage_1.wav" id="death_mage_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_mage_2.wav" id="death_mage_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/death_mage_3.wav" id="death_mage_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_light_1.wav" id="swing_light_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_light_2.wav" id="swing_light_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_light_3.wav" id="swing_light_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_light_4.wav" id="swing_light_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_heavy_1.wav" id="swing_heavy_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_heavy_2.wav" id="swing_heavy_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_heavy_3.wav" id="swing_heavy_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_fist_1.wav" id="swing_fist_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_fist_2.wav" id="swing_fist_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_fist_3.wav" id="swing_fist_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/swing_fist_4.wav" id="swing_fist_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_spark_1.wav" id="cast_spark_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_spark_2.wav" id="cast_spark_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_spark_3.wav" id="cast_spark_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_sprout_1.wav" id="cast_sprout_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_sprout_2.wav" id="cast_sprout_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_sprout_3.wav" id="cast_sprout_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_fire_1.wav" id="cast_fire_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_fire_2.wav" id="cast_fire_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_fire_3.wav" id="cast_fire_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_whirl_1.wav" id="cast_whirl_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_whirl_2.wav" id="cast_whirl_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_palm_1.wav" id="cast_palm_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_palm_2.wav" id="cast_palm_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_poison_1.wav" id="cast_poison_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/cast_poison_2.wav" id="cast_poison_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enemy_shot_1.wav" id="enemy_shot_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enemy_shot_2.wav" id="enemy_shot_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/enemy_shot_3.wav" id="enemy_shot_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/explosion_1.wav" id="explosion_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/explosion_2.wav" id="explosion_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_physical_1.wav" id="hit_physical_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_physical_2.wav" id="hit_physical_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_physical_3.wav" id="hit_physical_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_physical_4.wav" id="hit_physical_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_physical_5.wav" id="hit_physical_5"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_critical_1.wav" id="hit_critical_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_critical_2.wav" id="hit_critical_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/hit_critical_3.wav" id="hit_critical_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/player_hurt_1.wav" id="player_hurt_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/player_hurt_2.wav" id="player_hurt_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/player_hurt_3.wav" id="player_hurt_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_grass_1.wav" id="step_grass_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_grass_2.wav" id="step_grass_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_grass_3.wav" id="step_grass_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_grass_4.wav" id="step_grass_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_stone_1.wav" id="step_stone_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_stone_2.wav" id="step_stone_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_stone_3.wav" id="step_stone_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_stone_4.wav" id="step_stone_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_dirt_1.wav" id="step_dirt_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_dirt_2.wav" id="step_dirt_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_dirt_3.wav" id="step_dirt_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_dirt_4.wav" id="step_dirt_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_sand_1.wav" id="step_sand_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_sand_2.wav" id="step_sand_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_sand_3.wav" id="step_sand_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_sand_4.wav" id="step_sand_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_snow_1.wav" id="step_snow_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_snow_2.wav" id="step_snow_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_snow_3.wav" id="step_snow_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_snow_4.wav" id="step_snow_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_mud_1.wav" id="step_mud_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_mud_2.wav" id="step_mud_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_mud_3.wav" id="step_mud_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/step_mud_4.wav" id="step_mud_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bird_1.wav" id="amb_bird_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bird_2.wav" id="amb_bird_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bird_3.wav" id="amb_bird_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bird_4.wav" id="amb_bird_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_crow_1.wav" id="amb_crow_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_crow_2.wav" id="amb_crow_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_owl_1.wav" id="amb_owl_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_owl_2.wav" id="amb_owl_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_howl_1.wav" id="amb_howl_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_howl_2.wav" id="amb_howl_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_drip_1.wav" id="amb_drip_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_drip_2.wav" id="amb_drip_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_drip_3.wav" id="amb_drip_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_drip_4.wav" id="amb_drip_4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_rocks_1.wav" id="amb_rocks_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_rocks_2.wav" id="amb_rocks_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_gust_1.wav" id="amb_gust_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_gust_2.wav" id="amb_gust_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_frog_1.wav" id="amb_frog_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_frog_2.wav" id="amb_frog_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_frog_3.wav" id="amb_frog_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bubble_1.wav" id="amb_bubble_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bubble_2.wav" id="amb_bubble_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_bubble_3.wav" id="amb_bubble_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_whisper_1.wav" id="amb_whisper_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_whisper_2.wav" id="amb_whisper_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_ember_1.wav" id="amb_ember_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_ember_2.wav" id="amb_ember_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_metal_1.wav" id="amb_metal_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_metal_2.wav" id="amb_metal_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_surf_1.wav" id="amb_surf_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_surf_2.wav" id="amb_surf_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_gull_1.wav" id="amb_gull_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_gull_2.wav" id="amb_gull_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_ice_1.wav" id="amb_ice_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_ice_2.wav" id="amb_ice_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_arcane_1.wav" id="amb_arcane_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/amb_arcane_2.wav" id="amb_arcane_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/rift_open.wav" id="rift_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/stairs.wav" id="stairs"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/quest_accept.wav" id="quest_accept"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/quest_done.wav" id="quest_done"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/coins_1.wav" id="coins_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/coins_2.wav" id="coins_2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/coins_3.wav" id="coins_3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/elite_roar_1.wav" id="elite_roar_1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/elite_roar_2.wav" id="elite_roar_2"]
+
+[sub_resource type="Resource" id="c_hit_magic"]
+script = ExtResource("cue")
+id = &"hit_magic"
+streams = Array[AudioStream]([ExtResource("hit_magic_1"), ExtResource("hit_magic_2"), ExtResource("hit_magic_3")])
+volume_db = -9.0
+pitch_variation = 0.06
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_enemy_death"]
+script = ExtResource("cue")
+id = &"enemy_death"
+streams = Array[AudioStream]([ExtResource("enemy_death_1"), ExtResource("enemy_death_2"), ExtResource("enemy_death_3")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_low_health"]
+script = ExtResource("cue")
+id = &"low_health"
+streams = Array[AudioStream]([ExtResource("low_health")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.5
+
+[sub_resource type="Resource" id="c_spawn_warning"]
+script = ExtResource("cue")
+id = &"spawn_warning"
+streams = Array[AudioStream]([ExtResource("spawn_warning")])
+volume_db = -10.0
+pitch_variation = 0.0
+min_interval = 0.5
+
+[sub_resource type="Resource" id="c_wave_start"]
+script = ExtResource("cue")
+id = &"wave_start"
+streams = Array[AudioStream]([ExtResource("wave_start")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.5
+
+[sub_resource type="Resource" id="c_wave_final"]
+script = ExtResource("cue")
+id = &"wave_final"
+streams = Array[AudioStream]([ExtResource("wave_final")])
+volume_db = 0.0
+pitch_variation = 0.0
+min_interval = 0.5
+
+[sub_resource type="Resource" id="c_wave_clear"]
+script = ExtResource("cue")
+id = &"wave_clear"
+streams = Array[AudioStream]([ExtResource("wave_clear")])
+volume_db = -5.0
+pitch_variation = 0.0
+min_interval = 0.5
+
+[sub_resource type="Resource" id="c_victory"]
+script = ExtResource("cue")
+id = &"victory"
+streams = Array[AudioStream]([ExtResource("victory")])
+volume_db = -1.0
+pitch_variation = 0.0
+min_interval = 1.0
+
+[sub_resource type="Resource" id="c_defeat"]
+script = ExtResource("cue")
+id = &"defeat"
+streams = Array[AudioStream]([ExtResource("defeat")])
+volume_db = -1.0
+pitch_variation = 0.0
+min_interval = 1.0
+
+[sub_resource type="Resource" id="c_ui_move"]
+script = ExtResource("cue")
+id = &"ui_move"
+streams = Array[AudioStream]([ExtResource("ui_move")])
+volume_db = -4.0
+pitch_variation = 0.02
+min_interval = 0.04
+
+[sub_resource type="Resource" id="c_ui_select"]
+script = ExtResource("cue")
+id = &"ui_select"
+streams = Array[AudioStream]([ExtResource("ui_select")])
+volume_db = -4.0
+pitch_variation = 0.0
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_ui_confirm"]
+script = ExtResource("cue")
+id = &"ui_confirm"
+streams = Array[AudioStream]([ExtResource("ui_confirm")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_ui_back"]
+script = ExtResource("cue")
+id = &"ui_back"
+streams = Array[AudioStream]([ExtResource("ui_back")])
+volume_db = -4.0
+pitch_variation = 0.0
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_ui_error"]
+script = ExtResource("cue")
+id = &"ui_error"
+streams = Array[AudioStream]([ExtResource("ui_error")])
+volume_db = -4.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_level_up"]
+script = ExtResource("cue")
+id = &"level_up"
+streams = Array[AudioStream]([ExtResource("level_up")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_card_pick"]
+script = ExtResource("cue")
+id = &"card_pick"
+streams = Array[AudioStream]([ExtResource("card_pick")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_card_new"]
+script = ExtResource("cue")
+id = &"card_new"
+streams = Array[AudioStream]([ExtResource("card_new")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_cast_holy"]
+script = ExtResource("cue")
+id = &"cast_holy"
+streams = Array[AudioStream]([ExtResource("cast_holy")])
+volume_db = -7.0
+pitch_variation = 0.03
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_buy"]
+script = ExtResource("cue")
+id = &"buy"
+streams = Array[AudioStream]([ExtResource("buy")])
+volume_db = -3.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_shatter"]
+script = ExtResource("cue")
+id = &"shatter"
+streams = Array[AudioStream]([ExtResource("shatter")])
+volume_db = -4.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_page"]
+script = ExtResource("cue")
+id = &"page"
+streams = Array[AudioStream]([ExtResource("page")])
+volume_db = -5.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_achievement"]
+script = ExtResource("cue")
+id = &"achievement"
+streams = Array[AudioStream]([ExtResource("achievement")])
+volume_db = -2.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_portal"]
+script = ExtResource("cue")
+id = &"portal"
+streams = Array[AudioStream]([ExtResource("portal")])
+volume_db = -4.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_roar_guardian"]
+script = ExtResource("cue")
+id = &"roar_guardian"
+streams = Array[AudioStream]([ExtResource("roar_guardian")])
+volume_db = 0.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_roar_stag"]
+script = ExtResource("cue")
+id = &"roar_stag"
+streams = Array[AudioStream]([ExtResource("roar_stag")])
+volume_db = -2.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_roar_king"]
+script = ExtResource("cue")
+id = &"roar_king"
+streams = Array[AudioStream]([ExtResource("roar_king")])
+volume_db = 0.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_slam"]
+script = ExtResource("cue")
+id = &"slam"
+streams = Array[AudioStream]([ExtResource("slam")])
+volume_db = -2.0
+pitch_variation = 0.06
+min_interval = 0.07
+
+[sub_resource type="Resource" id="c_rumble"]
+script = ExtResource("cue")
+id = &"rumble"
+streams = Array[AudioStream]([ExtResource("rumble")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_roots"]
+script = ExtResource("cue")
+id = &"roots"
+streams = Array[AudioStream]([ExtResource("roots")])
+volume_db = -4.0
+pitch_variation = 0.06
+min_interval = 0.07
+
+[sub_resource type="Resource" id="c_flame"]
+script = ExtResource("cue")
+id = &"flame"
+streams = Array[AudioStream]([ExtResource("flame")])
+volume_db = -5.0
+pitch_variation = 0.06
+min_interval = 0.07
+
+[sub_resource type="Resource" id="c_charge"]
+script = ExtResource("cue")
+id = &"charge"
+streams = Array[AudioStream]([ExtResource("charge")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_telegraph"]
+script = ExtResource("cue")
+id = &"telegraph"
+streams = Array[AudioStream]([ExtResource("telegraph")])
+volume_db = -9.0
+pitch_variation = 0.0
+min_interval = 0.12
+
+[sub_resource type="Resource" id="c_boss_phase"]
+script = ExtResource("cue")
+id = &"boss_phase"
+streams = Array[AudioStream]([ExtResource("boss_phase")])
+volume_db = -1.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_boss_death"]
+script = ExtResource("cue")
+id = &"boss_death"
+streams = Array[AudioStream]([ExtResource("boss_death")])
+volume_db = 0.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_loot_epic"]
+script = ExtResource("cue")
+id = &"loot_epic"
+streams = Array[AudioStream]([ExtResource("loot_epic")])
+volume_db = -1.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_loot_legendary"]
+script = ExtResource("cue")
+id = &"loot_legendary"
+streams = Array[AudioStream]([ExtResource("loot_legendary")])
+volume_db = 0.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_drop_rare"]
+script = ExtResource("cue")
+id = &"drop_rare"
+streams = Array[AudioStream]([ExtResource("drop_rare")])
+volume_db = -4.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_drop_legendary"]
+script = ExtResource("cue")
+id = &"drop_legendary"
+streams = Array[AudioStream]([ExtResource("drop_legendary")])
+volume_db = 0.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_pickup"]
+script = ExtResource("cue")
+id = &"pickup"
+streams = Array[AudioStream]([ExtResource("pickup")])
+volume_db = -9.0
+pitch_variation = 0.07
+min_interval = 0.06
+
+[sub_resource type="Resource" id="c_equip"]
+script = ExtResource("cue")
+id = &"equip"
+streams = Array[AudioStream]([ExtResource("equip")])
+volume_db = -4.0
+pitch_variation = 0.0
+min_interval = 0.05
+
+[sub_resource type="Resource" id="c_anvil"]
+script = ExtResource("cue")
+id = &"anvil"
+streams = Array[AudioStream]([ExtResource("anvil")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_reforge"]
+script = ExtResource("cue")
+id = &"reforge"
+streams = Array[AudioStream]([ExtResource("reforge")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_enchant"]
+script = ExtResource("cue")
+id = &"enchant"
+streams = Array[AudioStream]([ExtResource("enchant")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_objective_step"]
+script = ExtResource("cue")
+id = &"objective_step"
+streams = Array[AudioStream]([ExtResource("objective_step")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="c_objective_fail"]
+script = ExtResource("cue")
+id = &"objective_fail"
+streams = Array[AudioStream]([ExtResource("objective_fail")])
+volume_db = -3.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_barrier_up"]
+script = ExtResource("cue")
+id = &"barrier_up"
+streams = Array[AudioStream]([ExtResource("barrier_up")])
+volume_db = -7.0
+pitch_variation = 0.0
+min_interval = 0.2
+
+[sub_resource type="Resource" id="c_barrier_break"]
+script = ExtResource("cue")
+id = &"barrier_break"
+streams = Array[AudioStream]([ExtResource("barrier_break")])
+volume_db = -4.0
+pitch_variation = 0.0
+min_interval = 0.1
+
+[sub_resource type="Resource" id="w_voice_demon"]
+script = ExtResource("cue")
+id = &"voice_demon"
+streams = Array[AudioStream]([ExtResource("voice_demon_1"), ExtResource("voice_demon_2"), ExtResource("voice_demon_3"), ExtResource("voice_demon_4")])
+volume_db = -13.0
+pitch_variation = 0.1
+min_interval = 0.35
+
+[sub_resource type="Resource" id="w_hit_demon"]
+script = ExtResource("cue")
+id = &"hit_demon"
+streams = Array[AudioStream]([ExtResource("hit_demon_1"), ExtResource("hit_demon_2"), ExtResource("hit_demon_3")])
+volume_db = -14.0
+pitch_variation = 0.12
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_demon"]
+script = ExtResource("cue")
+id = &"death_demon"
+streams = Array[AudioStream]([ExtResource("death_demon_1"), ExtResource("death_demon_2"), ExtResource("death_demon_3")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_voice_beast"]
+script = ExtResource("cue")
+id = &"voice_beast"
+streams = Array[AudioStream]([ExtResource("voice_beast_1"), ExtResource("voice_beast_2"), ExtResource("voice_beast_3"), ExtResource("voice_beast_4")])
+volume_db = -15.0
+pitch_variation = 0.12
+min_interval = 0.35
+
+[sub_resource type="Resource" id="w_hit_beast"]
+script = ExtResource("cue")
+id = &"hit_beast"
+streams = Array[AudioStream]([ExtResource("hit_beast_1"), ExtResource("hit_beast_2"), ExtResource("hit_beast_3")])
+volume_db = -14.0
+pitch_variation = 0.14
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_beast"]
+script = ExtResource("cue")
+id = &"death_beast"
+streams = Array[AudioStream]([ExtResource("death_beast_1"), ExtResource("death_beast_2"), ExtResource("death_beast_3")])
+volume_db = -10.0
+pitch_variation = 0.12
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_voice_slime"]
+script = ExtResource("cue")
+id = &"voice_slime"
+streams = Array[AudioStream]([ExtResource("voice_slime_1"), ExtResource("voice_slime_2"), ExtResource("voice_slime_3"), ExtResource("voice_slime_4")])
+volume_db = -13.0
+pitch_variation = 0.12
+min_interval = 0.35
+
+[sub_resource type="Resource" id="w_hit_slime"]
+script = ExtResource("cue")
+id = &"hit_slime"
+streams = Array[AudioStream]([ExtResource("hit_slime_1"), ExtResource("hit_slime_2"), ExtResource("hit_slime_3")])
+volume_db = -13.0
+pitch_variation = 0.14
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_slime"]
+script = ExtResource("cue")
+id = &"death_slime"
+streams = Array[AudioStream]([ExtResource("death_slime_1"), ExtResource("death_slime_2"), ExtResource("death_slime_3")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_voice_undead"]
+script = ExtResource("cue")
+id = &"voice_undead"
+streams = Array[AudioStream]([ExtResource("voice_undead_1"), ExtResource("voice_undead_2"), ExtResource("voice_undead_3"), ExtResource("voice_undead_4")])
+volume_db = -13.0
+pitch_variation = 0.08
+min_interval = 0.4
+
+[sub_resource type="Resource" id="w_hit_undead"]
+script = ExtResource("cue")
+id = &"hit_undead"
+streams = Array[AudioStream]([ExtResource("hit_undead_1"), ExtResource("hit_undead_2"), ExtResource("hit_undead_3")])
+volume_db = -13.0
+pitch_variation = 0.14
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_undead"]
+script = ExtResource("cue")
+id = &"death_undead"
+streams = Array[AudioStream]([ExtResource("death_undead_1"), ExtResource("death_undead_2"), ExtResource("death_undead_3")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_voice_plant"]
+script = ExtResource("cue")
+id = &"voice_plant"
+streams = Array[AudioStream]([ExtResource("voice_plant_1"), ExtResource("voice_plant_2"), ExtResource("voice_plant_3"), ExtResource("voice_plant_4")])
+volume_db = -12.0
+pitch_variation = 0.12
+min_interval = 0.35
+
+[sub_resource type="Resource" id="w_hit_plant"]
+script = ExtResource("cue")
+id = &"hit_plant"
+streams = Array[AudioStream]([ExtResource("hit_plant_1"), ExtResource("hit_plant_2"), ExtResource("hit_plant_3")])
+volume_db = -13.0
+pitch_variation = 0.14
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_plant"]
+script = ExtResource("cue")
+id = &"death_plant"
+streams = Array[AudioStream]([ExtResource("death_plant_1"), ExtResource("death_plant_2"), ExtResource("death_plant_3")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_voice_construct"]
+script = ExtResource("cue")
+id = &"voice_construct"
+streams = Array[AudioStream]([ExtResource("voice_construct_1"), ExtResource("voice_construct_2"), ExtResource("voice_construct_3"), ExtResource("voice_construct_4")])
+volume_db = -12.0
+pitch_variation = 0.08
+min_interval = 0.4
+
+[sub_resource type="Resource" id="w_hit_construct"]
+script = ExtResource("cue")
+id = &"hit_construct"
+streams = Array[AudioStream]([ExtResource("hit_construct_1"), ExtResource("hit_construct_2"), ExtResource("hit_construct_3")])
+volume_db = -13.0
+pitch_variation = 0.1
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_construct"]
+script = ExtResource("cue")
+id = &"death_construct"
+streams = Array[AudioStream]([ExtResource("death_construct_1"), ExtResource("death_construct_2"), ExtResource("death_construct_3")])
+volume_db = -7.0
+pitch_variation = 0.08
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_voice_mage"]
+script = ExtResource("cue")
+id = &"voice_mage"
+streams = Array[AudioStream]([ExtResource("voice_mage_1"), ExtResource("voice_mage_2"), ExtResource("voice_mage_3"), ExtResource("voice_mage_4")])
+volume_db = -13.0
+pitch_variation = 0.08
+min_interval = 0.4
+
+[sub_resource type="Resource" id="w_hit_mage"]
+script = ExtResource("cue")
+id = &"hit_mage"
+streams = Array[AudioStream]([ExtResource("hit_mage_1"), ExtResource("hit_mage_2"), ExtResource("hit_mage_3")])
+volume_db = -14.0
+pitch_variation = 0.12
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_death_mage"]
+script = ExtResource("cue")
+id = &"death_mage"
+streams = Array[AudioStream]([ExtResource("death_mage_1"), ExtResource("death_mage_2"), ExtResource("death_mage_3")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_swing_light"]
+script = ExtResource("cue")
+id = &"swing_light"
+streams = Array[AudioStream]([ExtResource("swing_light_1"), ExtResource("swing_light_2"), ExtResource("swing_light_3"), ExtResource("swing_light_4")])
+volume_db = -9.0
+pitch_variation = 0.08
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_swing_heavy"]
+script = ExtResource("cue")
+id = &"swing_heavy"
+streams = Array[AudioStream]([ExtResource("swing_heavy_1"), ExtResource("swing_heavy_2"), ExtResource("swing_heavy_3")])
+volume_db = -7.0
+pitch_variation = 0.06
+min_interval = 0.1
+
+[sub_resource type="Resource" id="w_swing_fist"]
+script = ExtResource("cue")
+id = &"swing_fist"
+streams = Array[AudioStream]([ExtResource("swing_fist_1"), ExtResource("swing_fist_2"), ExtResource("swing_fist_3"), ExtResource("swing_fist_4")])
+volume_db = -9.0
+pitch_variation = 0.1
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_cast_spark"]
+script = ExtResource("cue")
+id = &"cast_spark"
+streams = Array[AudioStream]([ExtResource("cast_spark_1"), ExtResource("cast_spark_2"), ExtResource("cast_spark_3")])
+volume_db = -10.0
+pitch_variation = 0.08
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_cast_sprout"]
+script = ExtResource("cue")
+id = &"cast_sprout"
+streams = Array[AudioStream]([ExtResource("cast_sprout_1"), ExtResource("cast_sprout_2"), ExtResource("cast_sprout_3")])
+volume_db = -9.0
+pitch_variation = 0.08
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_cast_fire"]
+script = ExtResource("cue")
+id = &"cast_fire"
+streams = Array[AudioStream]([ExtResource("cast_fire_1"), ExtResource("cast_fire_2"), ExtResource("cast_fire_3")])
+volume_db = -9.0
+pitch_variation = 0.07
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_cast_whirl"]
+script = ExtResource("cue")
+id = &"cast_whirl"
+streams = Array[AudioStream]([ExtResource("cast_whirl_1"), ExtResource("cast_whirl_2")])
+volume_db = -9.0
+pitch_variation = 0.06
+min_interval = 0.15
+
+[sub_resource type="Resource" id="w_cast_palm"]
+script = ExtResource("cue")
+id = &"cast_palm"
+streams = Array[AudioStream]([ExtResource("cast_palm_1"), ExtResource("cast_palm_2")])
+volume_db = -8.0
+pitch_variation = 0.06
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_cast_poison"]
+script = ExtResource("cue")
+id = &"cast_poison"
+streams = Array[AudioStream]([ExtResource("cast_poison_1"), ExtResource("cast_poison_2")])
+volume_db = -9.0
+pitch_variation = 0.07
+min_interval = 0.2
+
+[sub_resource type="Resource" id="w_enemy_shot"]
+script = ExtResource("cue")
+id = &"enemy_shot"
+streams = Array[AudioStream]([ExtResource("enemy_shot_1"), ExtResource("enemy_shot_2"), ExtResource("enemy_shot_3")])
+volume_db = -10.0
+pitch_variation = 0.1
+min_interval = 0.08
+
+[sub_resource type="Resource" id="w_explosion"]
+script = ExtResource("cue")
+id = &"explosion"
+streams = Array[AudioStream]([ExtResource("explosion_1"), ExtResource("explosion_2")])
+volume_db = -6.0
+pitch_variation = 0.06
+min_interval = 0.1
+
+[sub_resource type="Resource" id="w_hit_physical"]
+script = ExtResource("cue")
+id = &"hit_physical"
+streams = Array[AudioStream]([ExtResource("hit_physical_1"), ExtResource("hit_physical_2"), ExtResource("hit_physical_3"), ExtResource("hit_physical_4"), ExtResource("hit_physical_5")])
+volume_db = -8.0
+pitch_variation = 0.09
+min_interval = 0.045
+
+[sub_resource type="Resource" id="w_hit_critical"]
+script = ExtResource("cue")
+id = &"hit_critical"
+streams = Array[AudioStream]([ExtResource("hit_critical_1"), ExtResource("hit_critical_2"), ExtResource("hit_critical_3")])
+volume_db = -5.0
+pitch_variation = 0.06
+min_interval = 0.07
+
+[sub_resource type="Resource" id="w_player_hurt"]
+script = ExtResource("cue")
+id = &"player_hurt"
+streams = Array[AudioStream]([ExtResource("player_hurt_1"), ExtResource("player_hurt_2"), ExtResource("player_hurt_3")])
+volume_db = -2.0
+pitch_variation = 0.05
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_step_grass"]
+script = ExtResource("cue")
+id = &"step_grass"
+streams = Array[AudioStream]([ExtResource("step_grass_1"), ExtResource("step_grass_2"), ExtResource("step_grass_3"), ExtResource("step_grass_4")])
+volume_db = -17.0
+pitch_variation = 0.12
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_step_stone"]
+script = ExtResource("cue")
+id = &"step_stone"
+streams = Array[AudioStream]([ExtResource("step_stone_1"), ExtResource("step_stone_2"), ExtResource("step_stone_3"), ExtResource("step_stone_4")])
+volume_db = -17.0
+pitch_variation = 0.1
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_step_dirt"]
+script = ExtResource("cue")
+id = &"step_dirt"
+streams = Array[AudioStream]([ExtResource("step_dirt_1"), ExtResource("step_dirt_2"), ExtResource("step_dirt_3"), ExtResource("step_dirt_4")])
+volume_db = -17.0
+pitch_variation = 0.12
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_step_sand"]
+script = ExtResource("cue")
+id = &"step_sand"
+streams = Array[AudioStream]([ExtResource("step_sand_1"), ExtResource("step_sand_2"), ExtResource("step_sand_3"), ExtResource("step_sand_4")])
+volume_db = -18.0
+pitch_variation = 0.1
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_step_snow"]
+script = ExtResource("cue")
+id = &"step_snow"
+streams = Array[AudioStream]([ExtResource("step_snow_1"), ExtResource("step_snow_2"), ExtResource("step_snow_3"), ExtResource("step_snow_4")])
+volume_db = -16.0
+pitch_variation = 0.1
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_step_mud"]
+script = ExtResource("cue")
+id = &"step_mud"
+streams = Array[AudioStream]([ExtResource("step_mud_1"), ExtResource("step_mud_2"), ExtResource("step_mud_3"), ExtResource("step_mud_4")])
+volume_db = -17.0
+pitch_variation = 0.12
+min_interval = 0.12
+
+[sub_resource type="Resource" id="w_amb_bird"]
+script = ExtResource("cue")
+id = &"amb_bird"
+streams = Array[AudioStream]([ExtResource("amb_bird_1"), ExtResource("amb_bird_2"), ExtResource("amb_bird_3"), ExtResource("amb_bird_4")])
+volume_db = -16.0
+pitch_variation = 0.08
+min_interval = 1.0
+
+[sub_resource type="Resource" id="w_amb_crow"]
+script = ExtResource("cue")
+id = &"amb_crow"
+streams = Array[AudioStream]([ExtResource("amb_crow_1"), ExtResource("amb_crow_2")])
+volume_db = -15.0
+pitch_variation = 0.06
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_owl"]
+script = ExtResource("cue")
+id = &"amb_owl"
+streams = Array[AudioStream]([ExtResource("amb_owl_1"), ExtResource("amb_owl_2")])
+volume_db = -15.0
+pitch_variation = 0.03
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_howl"]
+script = ExtResource("cue")
+id = &"amb_howl"
+streams = Array[AudioStream]([ExtResource("amb_howl_1"), ExtResource("amb_howl_2")])
+volume_db = -14.0
+pitch_variation = 0.05
+min_interval = 3.0
+
+[sub_resource type="Resource" id="w_amb_drip"]
+script = ExtResource("cue")
+id = &"amb_drip"
+streams = Array[AudioStream]([ExtResource("amb_drip_1"), ExtResource("amb_drip_2"), ExtResource("amb_drip_3"), ExtResource("amb_drip_4")])
+volume_db = -15.0
+pitch_variation = 0.08
+min_interval = 0.5
+
+[sub_resource type="Resource" id="w_amb_rocks"]
+script = ExtResource("cue")
+id = &"amb_rocks"
+streams = Array[AudioStream]([ExtResource("amb_rocks_1"), ExtResource("amb_rocks_2")])
+volume_db = -15.0
+pitch_variation = 0.08
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_gust"]
+script = ExtResource("cue")
+id = &"amb_gust"
+streams = Array[AudioStream]([ExtResource("amb_gust_1"), ExtResource("amb_gust_2")])
+volume_db = -15.0
+pitch_variation = 0.08
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_frog"]
+script = ExtResource("cue")
+id = &"amb_frog"
+streams = Array[AudioStream]([ExtResource("amb_frog_1"), ExtResource("amb_frog_2"), ExtResource("amb_frog_3")])
+volume_db = -16.0
+pitch_variation = 0.12
+min_interval = 1.0
+
+[sub_resource type="Resource" id="w_amb_bubble"]
+script = ExtResource("cue")
+id = &"amb_bubble"
+streams = Array[AudioStream]([ExtResource("amb_bubble_1"), ExtResource("amb_bubble_2"), ExtResource("amb_bubble_3")])
+volume_db = -14.0
+pitch_variation = 0.12
+min_interval = 1.0
+
+[sub_resource type="Resource" id="w_amb_whisper"]
+script = ExtResource("cue")
+id = &"amb_whisper"
+streams = Array[AudioStream]([ExtResource("amb_whisper_1"), ExtResource("amb_whisper_2")])
+volume_db = -16.0
+pitch_variation = 0.06
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_ember"]
+script = ExtResource("cue")
+id = &"amb_ember"
+streams = Array[AudioStream]([ExtResource("amb_ember_1"), ExtResource("amb_ember_2")])
+volume_db = -16.0
+pitch_variation = 0.08
+min_interval = 1.0
+
+[sub_resource type="Resource" id="w_amb_metal"]
+script = ExtResource("cue")
+id = &"amb_metal"
+streams = Array[AudioStream]([ExtResource("amb_metal_1"), ExtResource("amb_metal_2")])
+volume_db = -16.0
+pitch_variation = 0.05
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_surf"]
+script = ExtResource("cue")
+id = &"amb_surf"
+streams = Array[AudioStream]([ExtResource("amb_surf_1"), ExtResource("amb_surf_2")])
+volume_db = -14.0
+pitch_variation = 0.05
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_gull"]
+script = ExtResource("cue")
+id = &"amb_gull"
+streams = Array[AudioStream]([ExtResource("amb_gull_1"), ExtResource("amb_gull_2")])
+volume_db = -17.0
+pitch_variation = 0.08
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_ice"]
+script = ExtResource("cue")
+id = &"amb_ice"
+streams = Array[AudioStream]([ExtResource("amb_ice_1"), ExtResource("amb_ice_2")])
+volume_db = -16.0
+pitch_variation = 0.06
+min_interval = 2.0
+
+[sub_resource type="Resource" id="w_amb_arcane"]
+script = ExtResource("cue")
+id = &"amb_arcane"
+streams = Array[AudioStream]([ExtResource("amb_arcane_1"), ExtResource("amb_arcane_2")])
+volume_db = -17.0
+pitch_variation = 0.03
+min_interval = 3.0
+
+[sub_resource type="Resource" id="w_rift_open"]
+script = ExtResource("cue")
+id = &"rift_open"
+streams = Array[AudioStream]([ExtResource("rift_open")])
+volume_db = -6.0
+pitch_variation = 0.02
+min_interval = 1.0
+
+[sub_resource type="Resource" id="w_stairs"]
+script = ExtResource("cue")
+id = &"stairs"
+streams = Array[AudioStream]([ExtResource("stairs")])
+volume_db = -8.0
+pitch_variation = 0.04
+min_interval = 0.5
+
+[sub_resource type="Resource" id="w_quest_accept"]
+script = ExtResource("cue")
+id = &"quest_accept"
+streams = Array[AudioStream]([ExtResource("quest_accept")])
+volume_db = -7.0
+pitch_variation = 0.02
+min_interval = 0.2
+
+[sub_resource type="Resource" id="w_quest_done"]
+script = ExtResource("cue")
+id = &"quest_done"
+streams = Array[AudioStream]([ExtResource("quest_done")])
+volume_db = -5.0
+pitch_variation = 0.02
+min_interval = 0.3
+
+[sub_resource type="Resource" id="w_coins"]
+script = ExtResource("cue")
+id = &"coins"
+streams = Array[AudioStream]([ExtResource("coins_1"), ExtResource("coins_2"), ExtResource("coins_3")])
+volume_db = -13.0
+pitch_variation = 0.08
+min_interval = 0.06
+
+[sub_resource type="Resource" id="w_elite_roar"]
+script = ExtResource("cue")
+id = &"elite_roar"
+streams = Array[AudioStream]([ExtResource("elite_roar_1"), ExtResource("elite_roar_2")])
+volume_db = -6.0
+pitch_variation = 0.06
+min_interval = 1.2
+
+[resource]
+script = ExtResource("bank")
+cues = Array[ExtResource("cue")]([SubResource("c_hit_magic"), SubResource("c_enemy_death"), SubResource("c_low_health"), SubResource("c_spawn_warning"), SubResource("c_wave_start"), SubResource("c_wave_final"), SubResource("c_wave_clear"), SubResource("c_victory"), SubResource("c_defeat"), SubResource("c_ui_move"), SubResource("c_ui_select"), SubResource("c_ui_confirm"), SubResource("c_ui_back"), SubResource("c_ui_error"), SubResource("c_level_up"), SubResource("c_card_pick"), SubResource("c_card_new"), SubResource("c_cast_holy"), SubResource("c_buy"), SubResource("c_shatter"), SubResource("c_page"), SubResource("c_achievement"), SubResource("c_portal"), SubResource("c_roar_guardian"), SubResource("c_roar_stag"), SubResource("c_roar_king"), SubResource("c_slam"), SubResource("c_rumble"), SubResource("c_roots"), SubResource("c_flame"), SubResource("c_charge"), SubResource("c_telegraph"), SubResource("c_boss_phase"), SubResource("c_boss_death"), SubResource("c_loot_epic"), SubResource("c_loot_legendary"), SubResource("c_drop_rare"), SubResource("c_drop_legendary"), SubResource("c_pickup"), SubResource("c_equip"), SubResource("c_anvil"), SubResource("c_reforge"), SubResource("c_enchant"), SubResource("c_objective_step"), SubResource("c_objective_fail"), SubResource("c_barrier_up"), SubResource("c_barrier_break"), SubResource("w_voice_demon"), SubResource("w_hit_demon"), SubResource("w_death_demon"), SubResource("w_voice_beast"), SubResource("w_hit_beast"), SubResource("w_death_beast"), SubResource("w_voice_slime"), SubResource("w_hit_slime"), SubResource("w_death_slime"), SubResource("w_voice_undead"), SubResource("w_hit_undead"), SubResource("w_death_undead"), SubResource("w_voice_plant"), SubResource("w_hit_plant"), SubResource("w_death_plant"), SubResource("w_voice_construct"), SubResource("w_hit_construct"), SubResource("w_death_construct"), SubResource("w_voice_mage"), SubResource("w_hit_mage"), SubResource("w_death_mage"), SubResource("w_swing_light"), SubResource("w_swing_heavy"), SubResource("w_swing_fist"), SubResource("w_cast_spark"), SubResource("w_cast_sprout"), SubResource("w_cast_fire"), SubResource("w_cast_whirl"), SubResource("w_cast_palm"), SubResource("w_cast_poison"), SubResource("w_enemy_shot"), SubResource("w_explosion"), SubResource("w_hit_physical"), SubResource("w_hit_critical"), SubResource("w_player_hurt"), SubResource("w_step_grass"), SubResource("w_step_stone"), SubResource("w_step_dirt"), SubResource("w_step_sand"), SubResource("w_step_snow"), SubResource("w_step_mud"), SubResource("w_amb_bird"), SubResource("w_amb_crow"), SubResource("w_amb_owl"), SubResource("w_amb_howl"), SubResource("w_amb_drip"), SubResource("w_amb_rocks"), SubResource("w_amb_gust"), SubResource("w_amb_frog"), SubResource("w_amb_bubble"), SubResource("w_amb_whisper"), SubResource("w_amb_ember"), SubResource("w_amb_metal"), SubResource("w_amb_surf"), SubResource("w_amb_gull"), SubResource("w_amb_ice"), SubResource("w_amb_arcane"), SubResource("w_rift_open"), SubResource("w_stairs"), SubResource("w_quest_accept"), SubResource("w_quest_done"), SubResource("w_coins"), SubResource("w_elite_roar")])

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/ring_3.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 128
+kind = 0
+is_story = false
+giver = &"frost"
+count = 200
+min_level = 52
+reward_experience = 33000
+reward_materials = Dictionary[StringName, int]({&"coins": 900, &"essence": 15})
+target_id = &"wolf_frost"
+reward_item = ExtResource("e2")
+id = &"frost_kill"
+name_key = &"QUEST_FROST_KILL_NAME"
+description_key = &"QUEST_FROST_KILL_DESC"

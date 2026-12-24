@@ -1,0 +1,78 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/achievement_row.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/village/medal.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/village/olive.png" id="3"]
+
+[node name="AchievementRow" type="PanelContainer"]
+script = ExtResource("1")
+theme_type_variation = &"RowPanel"
+mouse_filter = 1
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 16
+
+[node name="Medal" type="TextureRect" parent="Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(60, 60)
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+texture = ExtResource("2")
+
+[node name="Texts" type="VBoxContainer" parent="Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="AchievementName" type="Label" parent="Row/Texts"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+theme_type_variation = &"DisplayLabel"
+
+[node name="AchievementText" type="Label" parent="Row/Texts"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 3
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+
+[node name="Progress" type="VBoxContainer" parent="Row"]
+layout_mode = 2
+custom_minimum_size = Vector2(170, 0)
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="AchievementValue" type="Label" parent="Row/Progress"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 2
+
+[node name="AchievementBar" type="ProgressBar" parent="Row/Progress"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 10)
+show_percentage = false
+mouse_filter = 2
+
+[node name="RewardIcon" type="TextureRect" parent="Row"]
+layout_mode = 2
+texture = ExtResource("3")
+custom_minimum_size = Vector2(30, 30)
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Reward" type="Label" parent="Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.95, 0.82, 0.42, 1)

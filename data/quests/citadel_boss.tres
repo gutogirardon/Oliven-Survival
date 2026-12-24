@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 141
+kind = 5
+is_story = false
+giver = &"citadel"
+count = 1
+min_level = 76
+reward_experience = 105000
+reward_materials = Dictionary[StringName, int]({&"coins": 2600, &"core": 6})
+area_id = &"citadel"
+floor_number = 1
+target_id = &"archmage"
+required_quest = &"citadel_kill"
+id = &"citadel_boss"
+name_key = &"QUEST_CITADEL_BOSS_NAME"
+description_key = &"QUEST_CITADEL_BOSS_DESC"

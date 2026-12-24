@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/tank.png" id="2"]
+[ext_resource type="Resource" path="res://data/cards/monster/tank.tres" id="c"]
+
+[resource]
+script = ExtResource("1")
+max_health = 110.0
+move_speed = 52.0
+contact_damage = 18.0
+contact_interval = 1.1
+body_radius = 27.0
+experience = 5
+wave_cost = 9
+physical_resistance = 0.2
+knockback_resistance = 0.85
+fps = 6.0
+texture = ExtResource("2")
+frame_count = 6
+id = &"tank"
+name_key = &"ENEMY_TANK_NAME"
+description_key = &"ENEMY_TANK_DESC"
+category_key = &"CATEGORY_MONSTER_CONSTRUCT"
+card = ExtResource("c")

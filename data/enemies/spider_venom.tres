@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="EnemyDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/enemy_definition.gd" id="e1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/spider_venom.png" id="e2"]
+[ext_resource type="Resource" path="res://data/cards/monster/spider_venom.tres" id="e3"]
+
+[resource]
+script = ExtResource("e1")
+max_health = 22.0
+move_speed = 160.0
+contact_damage = 9.0
+contact_interval = 0.7
+body_radius = 15.0
+experience = 5
+wave_cost = 4
+fps = 14.0
+texture = ExtResource("e2")
+frame_count = 6
+physical_resistance = 0.0
+magic_resistance = 0.0
+knockback_resistance = 0.0
+category_key = &"CATEGORY_MONSTER_BEAST"
+card = ExtResource("e3")
+id = &"spider_venom"
+name_key = &"ENEMY_SPIDER_VENOM_NAME"
+description_key = &"ENEMY_SPIDER_VENOM_DESC"

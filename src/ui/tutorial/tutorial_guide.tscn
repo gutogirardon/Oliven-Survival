@@ -1,0 +1,98 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/tutorial/tutorial_guide.gd" id="1"]
+[ext_resource type="Shader" path="res://src/ui/tutorial/spotlight.gdshader" id="2"]
+[ext_resource type="Texture2D" path="res://assets/village/npc_hunter.png" id="3"]
+
+[sub_resource type="ShaderMaterial" id="m"]
+shader = ExtResource("2")
+
+[sub_resource type="AtlasTexture" id="face"]
+atlas = ExtResource("3")
+region = Rect2(60, 66, 136, 136)
+
+[node name="TutorialGuide" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="TutorialShade" type="ColorRect" parent="."]
+unique_name_in_owner = true
+show_behind_parent = true
+material = SubResource("m")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.03, 0.05, 0.06, 0.78)
+
+[node name="TutorialBox" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+theme_type_variation = &"NoticePanel"
+
+[node name="Rows" type="VBoxContainer" parent="TutorialBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Talk" type="HBoxContainer" parent="TutorialBox/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Face" type="TextureRect" parent="TutorialBox/Rows/Talk"]
+layout_mode = 2
+custom_minimum_size = Vector2(92, 92)
+size_flags_vertical = 0
+texture = SubResource("face")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Texts" type="VBoxContainer" parent="TutorialBox/Rows/Talk"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="TutorialTitle" type="Label" parent="TutorialBox/Rows/Talk/Texts"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(1, 0.84, 0.35, 1)
+
+[node name="TutorialText" type="Label" parent="TutorialBox/Rows/Talk/Texts"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+autowrap_mode = 3
+
+[node name="Actions" type="HBoxContainer" parent="TutorialBox/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TutorialSkip" type="Button" parent="TutorialBox/Rows/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(170, 54)
+theme_type_variation = &"FilterButton"
+theme_override_font_sizes/font_size = 20
+text = "TUTORIAL_SKIP"
+
+[node name="TutorialCount" type="Label" parent="TutorialBox/Rows/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+
+[node name="TutorialNext" type="Button" parent="TutorialBox/Rows/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(190, 58)
+theme_type_variation = &"PrimaryButton"
+theme_override_font_sizes/font_size = 25
+text = "TUTORIAL_NEXT"

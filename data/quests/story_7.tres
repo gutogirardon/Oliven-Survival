@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/armor_3.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 7
+kind = 2
+is_story = true
+giver = &"village"
+count = 1
+min_level = 85
+reward_experience = 150000
+reward_materials = Dictionary[StringName, int]({&"coins": 6000, &"essence": 60, &"core": 10})
+area_id = &"abyss"
+floor_number = 4
+required_quest = &"story_6"
+reward_item = ExtResource("e2")
+id = &"story_7"
+name_key = &"QUEST_STORY_7_NAME"
+description_key = &"QUEST_STORY_7_DESC"

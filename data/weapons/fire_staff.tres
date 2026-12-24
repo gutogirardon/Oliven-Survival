@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WeaponDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/weapon_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+attack_kind = 1
+tags = Array[StringName]([&"projectile"])
+damage_type = 1
+base_damage = 17.0
+interval = 1.25
+attack_range = 360.0
+knockback = 60.0
+color = Color(1, 0.6, 0.28, 1)
+attack_sound = &"cast_fire"
+projectile_speed = 380.0
+projectile_radius = 10.0
+id = &"fire_staff"
+name_key = &"WEAPON_FIRE_STAFF_NAME"
+description_key = &"WEAPON_FIRE_STAFF_DESC"

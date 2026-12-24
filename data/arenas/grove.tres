@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ArenaDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/arena_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://data/waves/grove.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/arenas/thumbs/grove.png" id="3"]
+
+[resource]
+script = ExtResource("1")
+sort_order = 1
+difficulty = 2
+base_level = 4
+scene = "res://src/run/arena/arena_grove.tscn"
+wave_rules = ExtResource("2")
+thumbnail = ExtResource("3")
+tint = Color(0.94, 0.98, 1, 1)
+atmosphere = 2
+music = "res://assets/audio/music/grove.ogg"
+ambience = "res://assets/audio/ambience/grove.ogg"
+id = &"grove"
+name_key = &"ARENA_GROVE_NAME"
+description_key = &"ARENA_GROVE_DESC"
+step_sound = &"step_grass"
+ambient_sounds = Array[StringName]([&"amb_owl", &"amb_gust", &"amb_frog"])

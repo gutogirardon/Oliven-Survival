@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AffixDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/items/affix_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+stat = 7
+operation = 0
+min_value = 0.08
+max_value = 0.18
+growth = 0.04
+weight = 1.0
+id = &"crit_damage"

@@ -1,0 +1,615 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://src/ui/widgets/language_picker.tscn" id="lang"]
+[ext_resource type="Script" path="res://src/ui/title/title_screen.gd" id="1"]
+[ext_resource type="Script" path="res://src/ui/title/camp_stage.gd" id="2"]
+[ext_resource type="Script" path="res://src/ui/title/watching_eyes.gd" id="3"]
+[ext_resource type="Script" path="res://src/ui/widgets/safe_area_container.gd" id="4"]
+[ext_resource type="Script" path="res://src/ui/title/stat_bar.gd" id="5"]
+[ext_resource type="Script" path="res://src/ui/title/login_panel.gd" id="6"]
+[ext_resource type="Script" path="res://src/ui/title/roster_panel.gd" id="7"]
+[ext_resource type="Script" path="res://src/ui/title/creation_panel.gd" id="8"]
+[ext_resource type="Script" path="res://src/ui/title/sound_dialog.gd" id="10"]
+[ext_resource type="PackedScene" path="res://src/ui/widgets/volume_controls.tscn" id="11"]
+[ext_resource type="Texture2D" path="res://assets/title/camp.png" id="camp"]
+[ext_resource type="Texture2D" path="res://assets/title/fire.png" id="fire"]
+[ext_resource type="Texture2D" path="res://assets/title/glow.png" id="glow"]
+[ext_resource type="Texture2D" path="res://assets/title/leaf.png" id="leaf"]
+[ext_resource type="PackedScene" path="res://src/ui/village/ask_dialog.tscn" id="td"]
+
+[sub_resource type="CanvasItemMaterial" id="add"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="ember"]
+offsets = PackedFloat32Array(0, 0.6, 1)
+colors = PackedColorArray(1, 0.85, 0.5, 1, 1, 0.5, 0.25, 0.9, 0.8, 0.25, 0.15, 0)
+
+[sub_resource type="Gradient" id="leaf_fade"]
+offsets = PackedFloat32Array(0, 0.1, 0.85, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="shade"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(0.06, 0.09, 0.1, 0, 0.06, 0.09, 0.1, 0.72, 0.06, 0.09, 0.1, 0.94)
+
+[sub_resource type="GradientTexture2D" id="shade_tex"]
+gradient = SubResource("shade")
+width = 8
+height = 128
+fill_to = Vector2(0, 1)
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Stage" type="Node2D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2")
+
+[node name="Camp" type="Sprite2D" parent="Stage"]
+texture = ExtResource("camp")
+centered = false
+
+[node name="Eyes" type="Node2D" parent="Stage"]
+script = ExtResource("3")
+places = PackedVector3Array(712, 664, 7, 838, 690, 6, 960, 668, 7, 1168, 684, 6, 1345, 668, 7, 1470, 690, 6, 1532, 662, 5, 1795, 682, 7, 1880, 668, 5)
+
+[node name="Glow" type="Sprite2D" parent="Stage"]
+unique_name_in_owner = true
+modulate = Color(1, 0.66, 0.32, 0.6)
+material = SubResource("add")
+position = Vector2(1250, 775)
+scale = Vector2(3, 2.1)
+texture = ExtResource("glow")
+
+[node name="Heroes" type="Node2D" parent="Stage"]
+unique_name_in_owner = true
+y_sort_enabled = true
+
+[node name="Fire" type="Sprite2D" parent="Stage/Heroes"]
+unique_name_in_owner = true
+position = Vector2(1250, 818)
+scale = Vector2(0.72, 0.72)
+texture = ExtResource("fire")
+offset = Vector2(0, -92)
+hframes = 6
+
+[node name="Embers" type="CPUParticles2D" parent="Stage"]
+unique_name_in_owner = true
+position = Vector2(1250, 770)
+amount = 12
+lifetime = 2.6
+preprocess = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(22, 6)
+direction = Vector2(0, -1)
+spread = 22.0
+gravity = Vector2(8, -24)
+initial_velocity_min = 30.0
+initial_velocity_max = 70.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color_ramp = SubResource("ember")
+
+[node name="Leaves" type="CPUParticles2D" parent="Stage"]
+position = Vector2(1460, 300)
+amount = 9
+texture = ExtResource("leaf")
+lifetime = 9.0
+preprocess = 9.0
+emission_shape = 3
+emission_rect_extents = Vector2(420, 40)
+direction = Vector2(-1, 0.4)
+spread = 20.0
+gravity = Vector2(-3, 7)
+initial_velocity_min = 18.0
+initial_velocity_max = 42.0
+angular_velocity_min = -70.0
+angular_velocity_max = 70.0
+angle_min = -180.0
+angle_max = 180.0
+scale_amount_min = 0.5
+scale_amount_max = 0.8
+color_ramp = SubResource("leaf_fade")
+
+[node name="Login" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("6")
+
+[node name="SafeArea" type="MarginContainer" parent="Login"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("4")
+minimum_margin = 40
+
+[node name="Form" type="VBoxContainer" parent="Login/SafeArea"]
+custom_minimum_size = Vector2(352, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="Login/SafeArea/Form"]
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 104
+text = "Oliven\nSurvival"
+
+[node name="Gap" type="Control" parent="Login/SafeArea/Form"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+
+[node name="EmailLabel" type="Label" parent="Login/SafeArea/Form"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "LOGIN_EMAIL"
+
+[node name="Email" type="LineEdit" parent="Login/SafeArea/Form"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+virtual_keyboard_type = 5
+placeholder_text = "LOGIN_EMAIL_HINT"
+
+[node name="PasswordRow" type="HBoxContainer" parent="Login/SafeArea/Form"]
+layout_mode = 2
+
+[node name="PasswordLabel" type="Label" parent="Login/SafeArea/Form/PasswordRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "LOGIN_PASSWORD"
+size_flags_horizontal = 3
+size_flags_vertical = 8
+
+[node name="ShowPassword" type="Button" parent="Login/SafeArea/Form/PasswordRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"LinkButtonFlat"
+text = "LOGIN_SHOW_PASSWORD"
+toggle_mode = true
+theme_override_font_sizes/font_size = 20
+
+[node name="Password" type="LineEdit" parent="Login/SafeArea/Form"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+virtual_keyboard_type = 6
+secret = true
+
+[node name="Gap2" type="Control" parent="Login/SafeArea/Form"]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="Enter" type="Button" parent="Login/SafeArea/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "LOGIN_ENTER"
+custom_minimum_size = Vector2(0, 72)
+
+[node name="CreateAccount" type="Button" parent="Login/SafeArea/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"LinkButtonFlat"
+text = "LOGIN_CREATE_ACCOUNT"
+custom_minimum_size = Vector2(0, 52)
+
+[node name="Corner" type="HBoxContainer" parent="Login/SafeArea"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_constants/separation = 12
+
+[node name="Benchmark" type="Button" parent="Login/SafeArea/Corner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"LinkButtonFlat"
+text = "BENCH_BUTTON"
+theme_override_font_sizes/font_size = 18
+
+[node name="LoginSound" type="Button" parent="Login/SafeArea/Corner"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 52)
+layout_mode = 2
+text = "SOUND_TITLE"
+
+[node name="Creation" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("8")
+
+[node name="Shade" type="TextureRect" parent="Creation"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -290.0
+mouse_filter = 2
+texture = SubResource("shade_tex")
+expand_mode = 1
+
+[node name="SafeArea" type="MarginContainer" parent="Creation"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("4")
+minimum_margin = 40
+
+[node name="Heading" type="Label" parent="Creation/SafeArea"]
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 52
+text = "CREATE_TITLE"
+size_flags_vertical = 0
+
+[node name="CancelCreation" type="Button" parent="Creation/SafeArea"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CREATE_CANCEL"
+custom_minimum_size = Vector2(120, 60)
+size_flags_horizontal = 8
+size_flags_vertical = 0
+focus_mode = 0
+
+[node name="NameBox" type="VBoxContainer" parent="Creation/SafeArea"]
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="NameField" type="LineEdit" parent="Creation/SafeArea/NameBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+placeholder_text = "CREATE_NAME_HINT"
+alignment = 1
+
+[node name="NameError" type="Label" parent="Creation/SafeArea/NameBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.79, 0.68, 1)
+theme_override_colors/font_outline_color = Color(0.06, 0.09, 0.1, 0.95)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+
+[node name="Details" type="HBoxContainer" parent="Creation/SafeArea"]
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_constants/separation = 48
+
+[node name="Class" type="VBoxContainer" parent="Creation/SafeArea/Details"]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="ClassName" type="Label" parent="Creation/SafeArea/Details/Class"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 84
+
+[node name="ClassDescription" type="Label" parent="Creation/SafeArea/Details/Class"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+autowrap_mode = 3
+
+[node name="Weapon" type="VBoxContainer" parent="Creation/SafeArea/Details"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_constants/separation = 5
+
+[node name="WeaponName" type="Label" parent="Creation/SafeArea/Details/Weapon"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.89, 0.74, 0.33, 1)
+
+[node name="WeaponDescription" type="Label" parent="Creation/SafeArea/Details/Weapon"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+
+[node name="DamageBar" type="HBoxContainer" parent="Creation/SafeArea/Details/Weapon"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+script = ExtResource("5")
+label_key = &"STAT_DAMAGE"
+
+[node name="Label" type="Label" parent="Creation/SafeArea/Details/Weapon/DamageBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+custom_minimum_size = Vector2(104, 0)
+
+[node name="Bar" type="ProgressBar" parent="Creation/SafeArea/Details/Weapon/DamageBar"]
+custom_minimum_size = Vector2(220, 12)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="SpeedBar" type="HBoxContainer" parent="Creation/SafeArea/Details/Weapon"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+script = ExtResource("5")
+label_key = &"STAT_SPEED"
+
+[node name="Label" type="Label" parent="Creation/SafeArea/Details/Weapon/SpeedBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+custom_minimum_size = Vector2(104, 0)
+
+[node name="Bar" type="ProgressBar" parent="Creation/SafeArea/Details/Weapon/SpeedBar"]
+custom_minimum_size = Vector2(220, 12)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="RangeBar" type="HBoxContainer" parent="Creation/SafeArea/Details/Weapon"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+script = ExtResource("5")
+label_key = &"STAT_RANGE"
+
+[node name="Label" type="Label" parent="Creation/SafeArea/Details/Weapon/RangeBar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+custom_minimum_size = Vector2(104, 0)
+
+[node name="Bar" type="ProgressBar" parent="Creation/SafeArea/Details/Weapon/RangeBar"]
+custom_minimum_size = Vector2(220, 12)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="Create" type="Button" parent="Creation/SafeArea/Details"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PrimaryButton"
+text = "CREATE_CONFIRM"
+custom_minimum_size = Vector2(300, 92)
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 32
+
+[node name="Roster" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("7")
+
+[node name="Shade" type="TextureRect" parent="Roster"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -240.0
+mouse_filter = 2
+texture = SubResource("shade_tex")
+expand_mode = 1
+
+[node name="SafeArea" type="MarginContainer" parent="Roster"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("4")
+minimum_margin = 40
+
+[node name="Heading" type="Label" parent="Roster/SafeArea"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 52
+text = "ROSTER_TITLE"
+
+[node name="Top" type="HBoxContainer" parent="Roster/SafeArea"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="RosterSound" type="Button" parent="Roster/SafeArea/Top"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(110, 60)
+layout_mode = 2
+focus_mode = 0
+text = "SOUND_TITLE"
+
+[node name="RosterExit" type="Button" parent="Roster/SafeArea/Top"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 60)
+layout_mode = 2
+focus_mode = 0
+text = "SELECT_EXIT"
+
+[node name="Details" type="HBoxContainer" parent="Roster/SafeArea"]
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_constants/separation = 32
+
+[node name="Text" type="VBoxContainer" parent="Roster/SafeArea/Details"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="CharacterName" type="Label" parent="Roster/SafeArea/Details/Text"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 80
+
+[node name="CharacterClass" type="Label" parent="Roster/SafeArea/Details/Text"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+
+[node name="DeleteCharacter" type="Button" parent="Roster/SafeArea/Details"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 64)
+layout_mode = 2
+size_flags_vertical = 8
+theme_type_variation = &"LinkButtonFlat"
+text = "ROSTER_DELETE"
+
+[node name="RosterAction" type="Button" parent="Roster/SafeArea/Details"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 92)
+layout_mode = 2
+size_flags_vertical = 8
+theme_type_variation = &"PrimaryButton"
+theme_override_font_sizes/font_size = 34
+
+[node name="DeleteDialog" type="ColorRect" parent="Roster"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.06, 0.07, 0.78)
+
+[node name="Box" type="VBoxContainer" parent="Roster/DeleteDialog"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+theme_override_constants/separation = 14
+
+[node name="DeleteQuestion" type="Label" parent="Roster/DeleteDialog/Box"]
+unique_name_in_owner = true
+auto_translate_mode = 2
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 60
+horizontal_alignment = 1
+
+[node name="Warning" type="Label" parent="Roster/DeleteDialog/Box"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "DELETE_WARNING"
+horizontal_alignment = 1
+
+[node name="Buttons" type="HBoxContainer" parent="Roster/DeleteDialog/Box"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 20
+
+[node name="CancelDelete" type="Button" parent="Roster/DeleteDialog/Box/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(230, 80)
+layout_mode = 2
+text = "DELETE_CANCEL"
+
+[node name="ConfirmDelete" type="Button" parent="Roster/DeleteDialog/Box/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(230, 80)
+layout_mode = 2
+theme_type_variation = &"DangerButton"
+text = "ROSTER_DELETE"
+
+[node name="SoundDialog" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.06, 0.07, 0.82)
+script = ExtResource("10")
+
+[node name="Box" type="VBoxContainer" parent="SoundDialog"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+theme_override_constants/separation = 24
+
+[node name="Title" type="Label" parent="SoundDialog/Box"]
+layout_mode = 2
+theme_type_variation = &"DisplayLabel"
+theme_override_font_sizes/font_size = 72
+text = "SOUND_TITLE"
+horizontal_alignment = 1
+
+[node name="Volume" parent="SoundDialog/Box" instance=ExtResource("11")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Language" parent="SoundDialog/Box" instance=ExtResource("lang")]
+layout_mode = 2
+
+[node name="CloseSound" type="Button" parent="SoundDialog/Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"PrimaryButton"
+text = "SOUND_CLOSE"
+
+[node name="TutorialDialog" parent="." instance=ExtResource("td")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Fade" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.05, 0.07, 0.08, 0)

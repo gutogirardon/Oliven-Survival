@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/items/amulet_t1.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/items/item_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+slot = 4
+icon = ExtResource("e1")
+stat = 0
+base_value = 10.0
+value_per_level = 2.2
+min_level = 1
+weight = 1.0
+id = &"amulet_1"
+name_key = &"ITEM_AMULET_1_NAME"

@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Resource" path="res://data/skills/meteor_rain.tres" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/grant_attack_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/attack_param_effect.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e5"]
+[ext_resource type="Texture2D" path="res://assets/cards/meteor_rain.png" id="e6"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e7"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e2")
+attack = ExtResource("e1")
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e3")
+values = PackedFloat32Array(1, 1.25, 1.25, 1.6, 2.1)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e4")
+from_level = 1
+param = 0
+target_id = &"meteor_rain"
+target_tag = &""
+curve = SubResource("r2")
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e3")
+values = PackedFloat32Array(0, 1, 2, 3, 4)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e4")
+from_level = 1
+param = 3
+target_id = &"meteor_rain"
+target_tag = &""
+curve = SubResource("r4")
+
+[sub_resource type="Resource" id="r6"]
+script = ExtResource("e3")
+values = PackedFloat32Array(1, 1, 0.92, 0.92, 0.8)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r7"]
+script = ExtResource("e4")
+from_level = 1
+param = 1
+target_id = &"meteor_rain"
+target_tag = &""
+curve = SubResource("r6")
+
+[resource]
+script = ExtResource("e7")
+icon = ExtResource("e6")
+category = 2
+rarity = 2
+max_level = 5
+required_tags = Array[StringName]([])
+is_exclusive = true
+effects = Array[ExtResource("e5")]([SubResource("r1"), SubResource("r3"), SubResource("r5"), SubResource("r7")])
+id = &"meteor_rain"
+name_key = &"CARD_METEOR_RAIN_NAME"

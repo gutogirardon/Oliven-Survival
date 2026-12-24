@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/items/item_slot.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/village/lock.png" id="2"]
+
+[node name="ItemSlot" type="Button"]
+script = ExtResource("1")
+custom_minimum_size = Vector2(82, 82)
+mouse_filter = 1
+theme_type_variation = &"CardFrameButton"
+
+[node name="Frame" type="Panel" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Icon" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9
+offset_top = 7
+offset_right = -9
+offset_bottom = -11
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Upgrade" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -44
+offset_right = -6
+offset_top = 2
+offset_bottom = 26
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.95, 0.82, 0.42, 1)
+horizontal_alignment = 2
+theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.08, 1)
+theme_override_constants/outline_size = 7
+mouse_filter = 2
+
+[node name="Lock" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 5
+offset_top = 5
+offset_right = 25
+offset_bottom = 25
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+texture = ExtResource("2")
+
+[node name="Tag" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -25
+offset_bottom = -3
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.08, 1)
+theme_override_constants/outline_size = 7
+mouse_filter = 2

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ObjectiveDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/objectives/boss.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/objective_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+kind = 9
+min_wave = 1
+weight = 0.0
+duration = 0.0
+count = 0
+horde = 1.0
+reward_rolls = 0
+color = Color(1, 0.72, 0.28, 1)
+icon = ExtResource("e1")
+id = &"boss"
+name_key = &"OBJECTIVE_BOSS_NAME"
+description_key = &"OBJECTIVE_BOSS_DESC"

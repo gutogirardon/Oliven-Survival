@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/gloves_2.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 122
+kind = 0
+is_story = false
+giver = &"cemetery"
+count = 150
+min_level = 25
+reward_experience = 6500
+reward_materials = Dictionary[StringName, int]({&"coins": 300, &"essence": 6})
+target_id = &"skeleton"
+reward_item = ExtResource("e2")
+id = &"cemetery_kill"
+name_key = &"QUEST_CEMETERY_KILL_NAME"
+description_key = &"QUEST_CEMETERY_KILL_DESC"

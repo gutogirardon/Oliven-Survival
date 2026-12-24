@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 111
+kind = 6
+is_story = false
+giver = &"village"
+count = 5
+min_level = 15
+reward_experience = 4000
+reward_materials = Dictionary[StringName, int]({&"coins": 400, &"essence": 8, &"core": 1})
+required_quest = &"rift_1"
+id = &"rift_5"
+name_key = &"QUEST_RIFT_5_NAME"
+description_key = &"QUEST_RIFT_5_DESC"

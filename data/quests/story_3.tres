@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+[ext_resource type="Resource" path="res://data/items/bases/ring_2.tres" id="e2"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 3
+kind = 5
+is_story = true
+giver = &"village"
+count = 1
+min_level = 12
+reward_experience = 2600
+reward_materials = Dictionary[StringName, int]({&"coins": 250, &"essence": 6})
+area_id = &"cave"
+floor_number = 1
+target_id = &"horned_king"
+required_quest = &"story_2"
+reward_item = ExtResource("e2")
+id = &"story_3"
+name_key = &"QUEST_STORY_3_NAME"
+description_key = &"QUEST_STORY_3_DESC"

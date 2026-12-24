@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/hunt/quest_definition.gd" id="e1"]
+
+[resource]
+script = ExtResource("e1")
+sort_order = 108
+kind = 4
+is_story = false
+giver = &"village"
+count = 5
+min_level = 3
+reward_experience = 350
+reward_materials = Dictionary[StringName, int]({&"coins": 90, &"scrap": 8})
+id = &"elites_1"
+name_key = &"QUEST_ELITES_1_NAME"
+description_key = &"QUEST_ELITES_1_DESC"

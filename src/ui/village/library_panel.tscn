@@ -1,0 +1,197 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/library_panel.gd" id="1"]
+[ext_resource type="Script" path="res://src/ui/widgets/safe_area_container.gd" id="2"]
+[ext_resource type="PackedScene" path="res://src/ui/village/card_browser.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://src/ui/village/card_detail.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://src/ui/village/ask_dialog.tscn" id="5"]
+
+[node name="LibraryPanel" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.05, 0.085, 0.095, 0.985)
+
+[node name="SafeArea" type="MarginContainer" parent="."]
+script = ExtResource("2")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+minimum_margin = 26
+
+[node name="Page" type="VBoxContainer" parent="SafeArea"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Header" type="HBoxContainer" parent="SafeArea/Page"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Title" type="Label" parent="SafeArea/Page/Header"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "LIBRARY_TITLE"
+theme_type_variation = &"DisplayLabel"
+
+[node name="CollectionCount" type="Label" parent="SafeArea/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+size_flags_vertical = 4
+
+[node name="Space" type="Control" parent="SafeArea/Page/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OnlyDeck" type="Button" parent="SafeArea/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+custom_minimum_size = Vector2(190, 50)
+text = "LIBRARY_ONLY_DECK"
+theme_type_variation = &"FilterButton"
+toggle_mode = true
+size_flags_vertical = 4
+
+[node name="LibraryHint" type="Label" parent="SafeArea/Page"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+theme_override_colors/font_color = Color(0.74, 0.79, 0.76, 1)
+text = "LIBRARY_HINT"
+autowrap_mode = 3
+
+[node name="Body" type="HBoxContainer" parent="SafeArea/Page"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="Browser" parent="SafeArea/Page/Body" instance=ExtResource("3")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Side" type="VBoxContainer" parent="SafeArea/Page/Body"]
+layout_mode = 2
+custom_minimum_size = Vector2(392, 0)
+theme_override_constants/separation = 12
+
+[node name="DeckRow" type="HBoxContainer" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PreviousDeck" type="Button" parent="SafeArea/Page/Body/Side/DeckRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+custom_minimum_size = Vector2(54, 54)
+text = "<"
+
+[node name="DeckName" type="Label" parent="SafeArea/Page/Body/Side/DeckRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_type_variation = &"DisplayLabel"
+size_flags_horizontal = 3
+horizontal_alignment = 1
+text_overrun_behavior = 3
+clip_text = true
+
+[node name="NextDeck" type="Button" parent="SafeArea/Page/Body/Side/DeckRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+custom_minimum_size = Vector2(54, 54)
+text = ">"
+
+[node name="DeckStatus" type="Label" parent="SafeArea/Page/Body/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+horizontal_alignment = 1
+
+[node name="DeckTools" type="HBoxContainer" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NewDeck" type="Button" parent="SafeArea/Page/Body/Side/DeckTools"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+custom_minimum_size = Vector2(0, 48)
+text = "DECK_NEW"
+theme_type_variation = &"FilterButton"
+size_flags_horizontal = 3
+
+[node name="RenameDeck" type="Button" parent="SafeArea/Page/Body/Side/DeckTools"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+custom_minimum_size = Vector2(0, 48)
+text = "DECK_RENAME"
+theme_type_variation = &"FilterButton"
+size_flags_horizontal = 3
+
+[node name="DeleteDeck" type="Button" parent="SafeArea/Page/Body/Side/DeckTools"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+custom_minimum_size = Vector2(0, 48)
+text = "DECK_DELETE"
+theme_type_variation = &"FilterButton"
+size_flags_horizontal = 3
+
+[node name="Line" type="HSeparator" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+
+[node name="Detail" parent="SafeArea/Page/Body/Side" instance=ExtResource("4")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CardTools" type="HBoxContainer" parent="SafeArea/Page/Body/Side"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BreakCard" type="Button" parent="SafeArea/Page/Body/Side/CardTools"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"FilterButton"
+theme_override_font_sizes/font_size = 18
+custom_minimum_size = Vector2(0, 50)
+
+[node name="UpgradeCard" type="Button" parent="SafeArea/Page/Body/Side/CardTools"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"FilterButton"
+theme_override_font_sizes/font_size = 19
+custom_minimum_size = Vector2(0, 50)
+
+[node name="ToggleCard" type="Button" parent="SafeArea/Page/Body/Side"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+custom_minimum_size = Vector2(0, 68)
+theme_type_variation = &"PrimaryButton"
+
+[node name="ClosePanel" type="Button" parent="SafeArea/Page/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+custom_minimum_size = Vector2(130, 58)
+text = "PANEL_CLOSE"
+size_flags_vertical = 4
+
+[node name="AskDialog" parent="." instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1

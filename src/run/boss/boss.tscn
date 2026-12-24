@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/run/boss/boss.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shadow.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/title/glow.png" id="3"]
+[ext_resource type="Script" path="res://src/run/components/health_component.gd" id="4"]
+
+[node name="Boss" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Shadow" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+z_index = -1
+position = Vector2(0, 2)
+scale = Vector2(2.6, 1.5)
+texture = ExtResource("2")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+
+[node name="StarsHolder" type="Node2D" parent="."]
+position = Vector2(0, -172)
+scale = Vector2(1, 0.42)
+
+[node name="Stars" type="Node2D" parent="StarsHolder"]
+unique_name_in_owner = true
+visible = false
+
+[node name="Star0" type="Sprite2D" parent="StarsHolder/Stars"]
+position = Vector2(40.0, 0.0)
+scale = Vector2(0.16, 0.34)
+modulate = Color(1, 0.9, 0.45, 1)
+texture = ExtResource("3")
+
+[node name="Star1" type="Sprite2D" parent="StarsHolder/Stars"]
+position = Vector2(-20.0, 34.6)
+scale = Vector2(0.16, 0.34)
+modulate = Color(1, 0.9, 0.45, 1)
+texture = ExtResource("3")
+
+[node name="Star2" type="Sprite2D" parent="StarsHolder/Stars"]
+position = Vector2(-20.0, -34.6)
+scale = Vector2(0.16, 0.34)
+modulate = Color(1, 0.9, 0.45, 1)
+texture = ExtResource("3")
+
+[node name="Health" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("4")

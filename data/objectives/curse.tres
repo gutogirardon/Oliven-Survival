@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ObjectiveDefinition" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/objectives/curse.png" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/objective_definition.gd" id="e2"]
+
+[resource]
+script = ExtResource("e2")
+kind = 7
+min_wave = 4
+weight = 1.0
+duration = 0.0
+count = 0
+horde = 0.85
+reward_rolls = 2
+color = Color(0.78, 0.55, 1, 1)
+icon = ExtResource("e1")
+id = &"curse"
+name_key = &"OBJECTIVE_CURSE_NAME"
+description_key = &"OBJECTIVE_CURSE_DESC"

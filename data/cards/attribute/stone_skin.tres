@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/stat_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e3"]
+[ext_resource type="Texture2D" path="res://assets/cards/stone_skin.png" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e5"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.08, 0.15, 0.21, 0.26, 0.3)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e2")
+stat = 11
+operation = 0
+curve = SubResource("r1")
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e1")
+values = PackedFloat32Array(0.08, 0.14, 0.2, 0.26, 0.32)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e2")
+stat = 0
+operation = 1
+curve = SubResource("r3")
+
+[resource]
+script = ExtResource("e5")
+icon = ExtResource("e4")
+category = 0
+rarity = 2
+max_level = 5
+required_tags = Array[StringName]([])
+is_exclusive = true
+effects = Array[ExtResource("e3")]([SubResource("r2"), SubResource("r4")])
+id = &"stone_skin"
+name_key = &"CARD_STONE_SKIN_NAME"

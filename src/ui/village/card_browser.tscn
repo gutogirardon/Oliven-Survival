@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/ui/village/card_browser.gd" id="1"]
+
+[node name="CardBrowser" type="VBoxContainer"]
+script = ExtResource("1")
+theme_override_constants/separation = 12
+
+[node name="Filters" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Tools" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Search" type="LineEdit" parent="Tools"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 50)
+placeholder_text = "LIBRARY_SEARCH"
+clear_button_enabled = true
+max_length = 30
+theme_override_font_sizes/font_size = 22
+
+[node name="RarityFilter" type="Button" parent="Tools"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+custom_minimum_size = Vector2(230, 50)
+theme_type_variation = &"FilterButton"
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+scroll_deadzone = 10
+
+[node name="Grid" type="HFlowContainer" parent="Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 11
+theme_override_constants/v_separation = 11
+mouse_filter = 1
+
+[node name="EmptyMessage" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "LIBRARY_EMPTY"
+visible = false
+size_flags_vertical = 3
+horizontal_alignment = 1

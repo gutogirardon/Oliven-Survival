@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="CardDefinition" format=3]
+
+[ext_resource type="Resource" path="res://data/skills/ember_heart.tres" id="e1"]
+[ext_resource type="Script" path="res://src/definitions/grant_attack_effect.gd" id="e2"]
+[ext_resource type="Script" path="res://src/definitions/level_curve.gd" id="e3"]
+[ext_resource type="Script" path="res://src/definitions/attack_param_effect.gd" id="e4"]
+[ext_resource type="Script" path="res://src/definitions/card_effect.gd" id="e5"]
+[ext_resource type="Texture2D" path="res://assets/cards/ember_heart.png" id="e6"]
+[ext_resource type="Script" path="res://src/definitions/card_definition.gd" id="e7"]
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("e2")
+attack = ExtResource("e1")
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("e3")
+values = PackedFloat32Array(1, 1.5, 2, 2.7, 3.6)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r3"]
+script = ExtResource("e4")
+from_level = 1
+param = 0
+target_id = &"ember_heart"
+target_tag = &""
+curve = SubResource("r2")
+
+[sub_resource type="Resource" id="r4"]
+script = ExtResource("e3")
+values = PackedFloat32Array(1, 1.1, 1.2, 1.35, 1.5)
+step_beyond_last = 0.0
+
+[sub_resource type="Resource" id="r5"]
+script = ExtResource("e4")
+from_level = 1
+param = 2
+target_id = &"ember_heart"
+target_tag = &""
+curve = SubResource("r4")
+
+[resource]
+script = ExtResource("e7")
+icon = ExtResource("e6")
+category = 3
+rarity = 3
+max_level = 5
+required_tags = Array[StringName]([])
+is_exclusive = true
+effects = Array[ExtResource("e5")]([SubResource("r1"), SubResource("r3"), SubResource("r5")])
+id = &"ember_heart"
+name_key = &"CARD_EMBER_HEART_NAME"
