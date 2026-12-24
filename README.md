@@ -1,3 +1,5 @@
+🌐 **Available languages:** English | [Português (Brasil)](https://github.com/gutogirardon/Oliven-Survival/blob/main/README-PTBR.md)
+
 # Oliven Survival
 
 A top-down 2D action RPG built with Godot 4.8 and GDScript. Choose a class, venture outside the village to hunt monsters, explore dungeons, and build your character with equipment and passive cards. Attacks are automatic: your job is to position yourself, dodge incoming attacks, and decide which build to bring into battle.
