@@ -1,103 +1,105 @@
 # Oliven Survival
 
-RPG de ação 2D com visão de cima, feito em Godot 4.8 e GDScript. Escolha uma classe, saia da vila para caçar, enfrente masmorras e monte seu personagem com equipamentos e cartas passivas. Os ataques são automáticos: o seu trabalho é se posicionar, desviar e decidir com que build entrar.
+A top-down 2D action RPG built with Godot 4.8 and GDScript. Choose a class, venture outside the village to hunt monsters, explore dungeons, and build your character with equipment and passive cards. Attacks are automatic: your job is to position yourself, dodge incoming attacks, and decide which build to bring into battle.
 
-Para um jogador, em português do Brasil, inglês e espanhol. Roda no desktop, no navegador, no Android e no iOS, sempre em paisagem.
+A single-player experience available in Brazilian Portuguese, English, and Spanish. Runs on desktop, web browsers, Android, and iOS, always in landscape mode.
 
-![Batalha contra o Guardião Partido, boss das Ruínas de Oliven](docs/media/dungeon_boss.gif)
+![Battle against the Shattered Guardian, boss of the Oliven Ruins](docs/media/dungeon_boss.gif)
 
-## O jogo
+## The Game
 
-### Cinco classes
+### Five Classes
 
-Druida, Feiticeiro, Paladino, Cavaleiro e Monge, cada um com arma, atributos e deck inicial próprios. São três vagas de personagem.
+Druid, Sorcerer, Paladin, Knight, and Monk, each with unique weapons, attributes, and starting decks. Three character slots are available.
 
-![Criação de personagem, com a escolha da classe](docs/media/character_creation.gif)
+![Character creation and class selection](docs/media/character_creation.gif)
 
-### Áreas de caça
+### Hunting Areas
 
-Doze áreas, do nível 1 ao 120, sem limite de tempo. Os andares ficam mais fortes conforme você desce, e cada área tem monstros, música e especialidade de loot próprios.
+Twelve hunting areas, ranging from level 1 to 120, with no time limit. Floors become increasingly challenging as you descend, and each area features its own monsters, music, and specialized loot.
 
-- 43 monstros comuns e 9 world bosses, registrados no bestiário.
-- 41 quests, entre história e tarefas de cada área.
-- Fendas que se abrem durante a caça, cada uma com sua regra.
+- 43 regular monsters and 9 world bosses, all recorded in the bestiary.
+- 41 quests, including storyline quests and area-specific tasks.
+- Rifts that open during hunts, each with its own rules.
 
-![Caçada nos Arredores de Oliven](docs/media/hunting.gif)
+![Hunting in the Oliven Outskirts](docs/media/hunting.gif)
 
-### Masmorras
+### Dungeons
 
-Três masmorras de dez waves, com objetivos variados: sobreviver, proteger o cristal, purificar áreas, caçar elites. A quinta wave é um miniboss e a décima, um boss em fases, com golpes avisados no chão. Cada wave vencida melhora a raridade dos itens.
+Three dungeons with ten waves each, featuring different objectives: survive, protect the crystal, purify areas, and hunt elite monsters. The fifth wave features a miniboss, while the tenth introduces a multi-phase boss with ground-telegraphed attacks. Each completed wave improves loot rarity.
 
-### Progressão
+### Progression
 
-- **Equipamentos:** oito espaços, seis raridades, conjuntos com bônus e itens únicos dos world bosses.
-- **Cartas:** 74 passivas que caem dos monstros e formam o seu deck.
-- **Ferreira:** aprimorar, reciclar, reforjar, encantar e fabricar.
-- **Vila:** biblioteca, mercador, ferreira, monumento de conquistas e o portão de caça.
+- **Equipment:** Eight equipment slots, six rarity tiers, equipment sets with bonuses, and unique items dropped by world bosses.
+- **Cards:** 74 passive cards dropped by monsters that can be used to build your deck.
+- **Blacksmith:** Upgrade, recycle, reforge, enchant, and craft equipment.
+- **Village:** Library, merchant, blacksmith, achievement monument, and hunting gate.
 
-## Controles
+## Controls
 
-| Ação | Teclado | Toque |
+| Action | Keyboard | Touch |
 |---|---|---|
-| Andar | WASD ou setas | Arrastar o dedo na tela |
-| Interagir | E | Botão na tela |
-| Personagem | I | Botão na tela |
-| Diário | J | Botão na tela |
-| Pausa e configurações | Esc | Botão na tela |
+| Movement | WASD or arrow keys | Drag your finger across the screen |
+| Interact | E | On-screen button |
+| Character | I | On-screen button |
+| Journal | J | On-screen button |
+| Pause and settings | Esc | On-screen button |
 
-## Como rodar
+## Getting Started
 
-Você precisa do [Godot 4.8](https://godotengine.org/download).
+You will need [Godot 4.8](https://godotengine.org/download).
 
-1. Clone o repositório.
-2. No Godot, importe o arquivo `project.godot`.
-3. Aperte F5.
+1. Clone the repository.
+2. Import the `project.godot` file into Godot.
+3. Press F5 to run the game.
 
-### Versão web
+### Web Version
 
-Instale os modelos de exportação do Godot 4.8 (Editor > Gerenciar modelos de exportação) e rode:
+Install the Godot 4.8 export templates (Editor > Manage Export Templates) and run:
 
 ```bash
 tools/export_web.sh
 tools/serve_web.sh
 ```
 
-O jogo abre em `http://localhost:8060`.
+The game will be available at `http://localhost:8060`.
 
-### Testes
+### Tests
 
 ```bash
 tools/run_tests.sh
 ```
 
-No macOS os scripts procuram o Godot em `/Applications`. Em outro lugar, informe o caminho:
+On macOS, the scripts look for Godot in `/Applications`. If Godot is installed elsewhere, specify its path:
 
 ```bash
-GODOT=/caminho/do/godot tools/run_tests.sh
+GODOT=/path/to/godot tools/run_tests.sh
 ```
 
-## Estrutura
+## Project Structure
 
 ```
-src/core/         regras puras, sem depender de cenas
-src/definitions/  formatos dos dados (Resources)
-src/run/          partida: combate, waves, caça, bosses, loot
-src/village/      vila e moradores
-src/meta/         personagens, progresso e gravação
-src/ui/           telas e HUD
-src/audio/        música, ambiente e efeitos
-data/             conteúdo: monstros, cartas, itens, áreas, quests
-assets/           arte, sons, fontes e traduções
-tests/            testes automatizados (GUT)
+src/core/         Pure game logic, independent of scenes
+src/definitions/  Data definitions (Resources)
+src/run/          Gameplay: combat, waves, hunting, bosses, loot
+src/village/      Village and NPCs
+src/meta/         Characters, progression, and save system
+src/ui/           Screens and HUD
+src/audio/        Music, ambient audio, and sound effects
+data/             Content: monsters, cards, items, areas, quests
+assets/           Artwork, sounds, fonts, and translations
+tests/            Automated tests (GUT)
 ```
 
-O conteúdo e o balanceamento ficam em arquivos `.tres` dentro de `data/`: dá para criar um monstro, uma carta ou uma área sem mexer no código. O design completo está em [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md) e a arquitetura, em [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md).
+Game content and balancing are managed through `.tres` files inside `data/`, allowing new monsters, cards, and areas to be created without modifying the source code.
 
-## Situação
+The complete game design is available in [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md), and the architecture is documented in [docs/DEVELOPMENT_PLAN.md](docs/DEVELOPMENT_PLAN.md).
 
-Em desenvolvimento. Todo o ciclo principal já é jogável; contas e login ainda são provisórios.
+## Development Status
 
-## Créditos
+Currently in active development. The entire core gameplay loop is already playable, while account management and authentication are still provisional implementations.
 
-- [GUT](https://github.com/bitwes/Gut), usado nos testes, licença MIT.
-- Fontes Alegreya Sans e Grenze Gotisch, licença SIL Open Font License.
+## Credits
+
+- [GUT](https://github.com/bitwes/Gut), used for automated testing, licensed under the MIT License.
+- Alegreya Sans and Grenze Gotisch fonts, licensed under the SIL Open Font License.
